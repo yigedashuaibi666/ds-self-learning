@@ -1,6 +1,9 @@
 site_name: DS自学指南
-site_description: 一份面向数据科学自学者的开源科班词典与开放技能树路线图
+site_description: 一份面向数据科学自学者的开源科班词典与学习路线参考
 site_author: Jacob
+repo_url: https://github.com/yigedashuaibi666/ds-self-learning
+repo_name: yigedashuaibi666/ds-self-learning
+edit_uri: edit/main/docs/
 
 theme:
   name: material
@@ -19,11 +22,18 @@ theme:
         icon: material/brightness-7
         name: 切换至深色模式
   features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.path
     - navigation.top
     - navigation.footer
     - search.suggest
     - search.highlight
     - content.code.copy
+    - content.tabs.link
+    - content.action.edit
   icon:
     logo: material/chart-scatter-plot
 
@@ -36,6 +46,7 @@ plugins:
 
 markdown_extensions:
   - admonition
+  - attr_list
   - pymdownx.details
   - pymdownx.highlight:
       anchor_linenums: true
@@ -60,122 +71,142 @@ extra_javascript:
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 nav:
-  - 前言: 'index.md'
-  - 如何使用这本书: '如何使用这本书.md'
-  - 一个仅供参考的DS学习规划: 'DS学习规划.md'
-  - 必学工具:
-    - '检索一手资料与网络环境': '必学工具/检索与网络.md'
-    - 'Shell 与命令行工作流': '必学工具/Shell.md'
-    - 'Git 与 GitHub': '必学工具/Git.md'
-    - 'Python 环境管理 (uv & Conda)': '必学工具/Python环境管理.md'
-    - 'Jupyter 与 VS Code 协同': '必学工具/Jupyter与VSCode.md'
-    - 'Markdown、Quarto 与 LaTeX': '必学工具/文档与排版.md'
-    - 'Docker 容器基础': '必学工具/Docker.md'
-    - 'AI 辅助数据科学工作流': '必学工具/AI辅助工作流.md'
-  - 好书推荐: '好书推荐.md'
-  - 名校培养方案与学科标准:
-    - '全景总览与五大流派对比': '培养方案与学科标准/总览与对比.md'
-    - '29 校官方链接与原版文献库': '培养方案与学科标准/官方链接与文献原件.md'
-    - 'UC Berkeley (CDSS)': '培养方案与学科标准/UC-Berkeley.md'
-    - 'Stanford (B.S. & B.A.)': '培养方案与学科标准/Stanford.md'
-    - 'MIT (Course 6-14 & IDSS)': '培养方案与学科标准/MIT.md'
-    - 'CMU (StatML)': '培养方案与学科标准/CMU.md'
-    - 'NYU · Columbia · Harvard · Cornell': '培养方案与学科标准/NYU-Columbia-Harvard-Cornell.md'
-    - 'UMich · UW · Waterloo': '培养方案与学科标准/UMich-UW-Waterloo.md'
-    - 'ETH Zürich & EPFL': '培养方案与学科标准/ETH-EPFL.md'
-    - '英国名校 (Oxford · Imperial · UCL · LSE · Edinburgh)': '培养方案与学科标准/UK-Top-Universities.md'
-    - '亚洲名校 (NUS · HKUST · HKU)': '培养方案与学科标准/Asia-NUS-HKUST-HKU.md'
-    - '北京大学 (元培 · 数院 · 信科)': '培养方案与学科标准/PKU.md'
-    - '复旦大学 (大数据学院 2+X)': '培养方案与学科标准/Fudan.md'
-    - '中国人民大学 (统计 · 高瓴 · 信息)': '培养方案与学科标准/RUC.md'
-    - '清华大学 & 中国科学技术大学': '培养方案与学科标准/Tsinghua-USTC.md'
-    - '浙大 · 上交 · 南大 (国内八校对比)': '培养方案与学科标准/ZJU-SJTU-NJU.md'
-    - 'ACM 2021 本科 DS 课程标准': '培养方案与学科标准/ACM-2021.md'
-    - 'NASEM 国家科学院 & ASA-PCMI 指南': '培养方案与学科标准/NASEM-ASA-PCMI.md'
-    - 'Donoho 六大分野与学科边界大讨论': '培养方案与学科标准/Donoho-Foundations.md'
-    - '全球教育研讨会与 AI 时代新趋势': '培养方案与学科标准/Global-Symposia-AI-Era.md'
-  - 数学基础:
-    - 'MIT 18.01/18.02: Calculus': '数学基础/MIT-Calculus.md'
-    - 'MIT 18.06: Linear Algebra': '数学基础/MIT1806.md'
-  - 概率论:
-    - 'Harvard Stat 110: Introduction to Probability': '概率论/Stat110.md'
-    - 'UCB Data 140: Probability for Data Science': '概率论/Data140.md'
-    - 'Stanford CS109: Probability for Computer Scientists': '概率论/CS109.md'
-  - 数理统计:
-    - 'MIT 18.650: Statistics for Applications': '数理统计/MIT18650.md'
-    - 'UCB Stat 135: Concepts of Statistics': '数理统计/Stat135.md'
-    - 'CMU 36-350 / PKU: Statistical Computing': '数理统计/Statistical-Computing.md'
-  - 最优化与运筹:
-    - 'MIT 15.053 / Stanford MS&E 111: Optimization & OR': '最优化与运筹/MSE111-15053.md'
-    - 'Stanford EE364A: Convex Optimization': '最优化与运筹/EE364A.md'
-    - 'PKU 00130630: 最优化方法 (文再文团队)': '最优化与运筹/PKU-Optimization.md'
-  - 数学进阶:
-    - 'MIT 18.065: Matrix Methods in Data Analysis': '数学进阶/MIT18065.md'
-    - 'UCB CS70: Discrete Math and Probability Theory': '数学进阶/CS70.md'
-    - 'MIT 18.330 / 数值线性代数与科学计算': '数学进阶/Numerical-Analysis.md'
-    - '应用随机过程与信息论基础': '数学进阶/Stochastic-Information.md'
-  - 编程入门:
-    - 'MIT-Missing-Semester': '编程入门/Missing-Semester.md'
-    - 'Harvard CS50P: Programming with Python': '编程入门/CS50P.md'
-    - 'UCB CS61A: Structure and Interpretation of Computer Programs': '编程入门/CS61A.md'
-  - 数据科学导论:
-    - 'UCB Data 8: Foundations of Data Science': '数据科学导论/Data8.md'
-    - 'UCB Data 100: Principles and Techniques of Data Science': '数据科学导论/Data100.md'
-    - 'CMU 15-388: Practical Data Science': '数据科学导论/CMU-PracticalDS.md'
-  - 数据结构与算法:
-    - 'UCB CS61B: Data Structures': '数据结构与算法/CS61B.md'
-    - 'Coursera: Algorithms I & II (Princeton)': '数据结构与算法/Princeton-Algo.md'
-    - 'UCB CS170 / 海量数据算法 (Sketching & LSH)': '数据结构与算法/CS170-BigDataAlgo.md'
-  - 软件工程:
-    - 'MIT 6.031: Software Construction': '软件工程/MIT6031.md'
-    - 'Harvard AC 207 / 可复现数据科学软件工程': '软件工程/Data-SWE-Reproducibility.md'
-  - 数据库系统:
-    - 'UCB Data 101: Data Engineering': '数据库系统/Data101.md'
-    - 'UCB CS186: Introduction to Database Systems': '数据库系统/CS186.md'
-    - 'CMU 15-445: Database Systems': '数据库系统/CMU15445.md'
-  - 并行与分布式数据系统:
-    - 'MIT 6.5840: Distributed Systems': '并行与分布式数据系统/MIT65840.md'
-    - '现代大规模数据栈 (DuckDB / Polars / Spark / Ray)': '并行与分布式数据系统/Modern-Data-Systems.md'
-  - 数据可视化:
-    - 'UW CSE 442: Data Visualization': '数据可视化/UWCSE442.md'
-    - 'MIT 6.C85 / 6.859: Interactive Data Visualization': '数据可视化/MIT6859.md'
-  - 回归与统计建模:
-    - 'Stanford STATS 191: Introduction to Applied Statistics': '回归与统计建模/STATS191.md'
-    - 'CMU 36-401 & 36-402: Modern Regression & Advanced Data Analysis': '回归与统计建模/CMU36401-402.md'
-    - 'UCB Stat 153 / FPP3: Time Series Analysis': '回归与统计建模/Time-Series.md'
-  - 贝叶斯统计:
-    - 'Statistical Rethinking (Richard McElreath)': '贝叶斯统计/Statistical-Rethinking.md'
-    - 'Aalto CS-E5710: Bayesian Data Analysis (BDA3)': '贝叶斯统计/Aalto-BDA3.md'
-  - 因果推断与实验设计:
-    - 'UCB Data 102: Data, Inference, and Decisions': '因果推断与实验设计/Data102.md'
-    - 'UCB Stat 156 / Brady Neal: Causal Inference': '因果推断与实验设计/Causal-Inference.md'
-    - '在线对照实验与 A/B Testing 专题': '因果推断与实验设计/AB-Testing.md'
-  - 机器学习:
-    - 'Stanford STATS 202 / ISLP: Statistical Learning': '机器学习/ISLP.md'
-    - 'Stanford CS229: Machine Learning': '机器学习/CS229.md'
-    - 'UCB CS189: Introduction to Machine Learning': '机器学习/CS189.md'
-  - 深度学习:
-    - 'UMich EECS 498-007: Deep Learning for Computer Vision': '深度学习/EECS498.md'
-    - 'Dive into Deep Learning (动手学深度学习 D2L)': '深度学习/D2L.md'
-    - 'UCB CS182: Deep Neural Networks': '深度学习/CS182.md'
-  - 自然语言处理与大模型:
-    - 'Stanford CS224N: NLP with Deep Learning': '自然语言处理与大模型/CS224N.md'
-    - 'Stanford CS336: Language Modeling from Scratch': '自然语言处理与大模型/CS336.md'
-    - 'LLM 评测、RAG 与 Data-Centric AI': '自然语言处理与大模型/LLM-Data-Engineering.md'
-  - 计算机视觉与生成模型:
-    - 'Stanford CS231N: Deep Learning for Computer Vision': '计算机视觉与生成模型/CS231N.md'
-    - 'Stanford CS236: Deep Generative Models': '计算机视觉与生成模型/CS236.md'
-  - 图数据科学与网络分析:
-    - 'Stanford CS224W: Machine Learning with Graphs': '图数据科学与网络分析/CS224W.md'
-    - 'Network Science (复杂网络科学)': '图数据科学与网络分析/Network-Science.md'
-  - 强化学习与序列决策:
-    - 'UCB CS285: Deep Reinforcement Learning': '强化学习与序列决策/CS285.md'
-    - 'Multi-Armed Bandits & Online Decision Making': '强化学习与序列决策/Bandits.md'
-  - 机器学习系统:
-    - 'CMU 10-414 / 714: Deep Learning Systems': '机器学习系统/CMU10414.md'
-    - 'Full Stack Deep Learning & MLOps': '机器学习系统/FSDL.md'
+  - 首页:
+    - 前言: 'index.md'
+    - 如何使用这本书: '如何使用这本书.md'
+    - 一个仅供参考的DS学习规划: 'DS学习规划.md'
+
+  - 名校培养方案:
+    - 总览与原始文献:
+      - '全景总览与五大流派对比': '培养方案与学科标准/总览与对比.md'
+      - '29 校官方链接与原版文献库': '培养方案与学科标准/官方链接与文献原件.md'
+    - 北美名校:
+      - 'UC Berkeley (CDSS)': '培养方案与学科标准/UC-Berkeley.md'
+      - 'Stanford (B.S. & B.A.)': '培养方案与学科标准/Stanford.md'
+      - 'MIT (Course 6-14 & IDSS)': '培养方案与学科标准/MIT.md'
+      - 'CMU (StatML)': '培养方案与学科标准/CMU.md'
+      - 'NYU · Columbia · Harvard · Cornell': '培养方案与学科标准/NYU-Columbia-Harvard-Cornell.md'
+      - 'UMich · UW · Waterloo': '培养方案与学科标准/UMich-UW-Waterloo.md'
+    - 欧亚名校:
+      - 'ETH Zürich & EPFL': '培养方案与学科标准/ETH-EPFL.md'
+      - '英国名校 (Oxford · Imperial · UCL · LSE · Edinburgh)': '培养方案与学科标准/UK-Top-Universities.md'
+      - '亚洲名校 (NUS · HKUST · HKU)': '培养方案与学科标准/Asia-NUS-HKUST-HKU.md'
+    - 中国高校:
+      - '北京大学 (元培 · 数院 · 信科)': '培养方案与学科标准/PKU.md'
+      - '复旦大学 (大数据学院 2+X)': '培养方案与学科标准/Fudan.md'
+      - '中国人民大学 (统计 · 高瓴 · 信息)': '培养方案与学科标准/RUC.md'
+      - '清华大学 & 中国科学技术大学': '培养方案与学科标准/Tsinghua-USTC.md'
+      - '浙大 · 上交 · 南大 (国内八校对比)': '培养方案与学科标准/ZJU-SJTU-NJU.md'
+    - 学科标准与前沿研讨:
+      - 'ACM 2021 本科 DS 课程标准': '培养方案与学科标准/ACM-2021.md'
+      - 'NASEM 国家科学院 & ASA-PCMI 指南': '培养方案与学科标准/NASEM-ASA-PCMI.md'
+      - 'Donoho 六大分野与学科边界大讨论': '培养方案与学科标准/Donoho-Foundations.md'
+      - '全球教育研讨会与 AI 时代新趋势': '培养方案与学科标准/Global-Symposia-AI-Era.md'
+
+  - 核心课程:
+    - 数理与优化基础:
+      - 数学基础:
+        - 'MIT 18.01/18.02: Calculus': '数学基础/MIT-Calculus.md'
+        - 'MIT 18.06: Linear Algebra': '数学基础/MIT1806.md'
+      - 概率论:
+        - 'Harvard Stat 110: Introduction to Probability': '概率论/Stat110.md'
+        - 'UCB Data 140: Probability for Data Science': '概率论/Data140.md'
+        - 'Stanford CS109: Probability for Computer Scientists': '概率论/CS109.md'
+      - 数理统计:
+        - 'MIT 18.650: Statistics for Applications': '数理统计/MIT18650.md'
+        - 'UCB Stat 135: Concepts of Statistics': '数理统计/Stat135.md'
+        - 'CMU 36-350 / PKU: Statistical Computing': '数理统计/Statistical-Computing.md'
+      - 最优化与运筹:
+        - 'MIT 15.053 / Stanford MS&E 111: Optimization & OR': '最优化与运筹/MSE111-15053.md'
+        - 'Stanford EE364A: Convex Optimization': '最优化与运筹/EE364A.md'
+        - 'PKU 00130630: 最优化方法 (文再文团队)': '最优化与运筹/PKU-Optimization.md'
+      - 数学进阶:
+        - 'MIT 18.065: Matrix Methods in Data Analysis': '数学进阶/MIT18065.md'
+        - 'UCB CS70: Discrete Math and Probability Theory': '数学进阶/CS70.md'
+        - 'MIT 18.330 / 数值线性代数与科学计算': '数学进阶/Numerical-Analysis.md'
+        - '应用随机过程与信息论基础': '数学进阶/Stochastic-Information.md'
+    - 计算与数据系统:
+      - 编程入门:
+        - 'MIT-Missing-Semester': '编程入门/Missing-Semester.md'
+        - 'Harvard CS50P: Programming with Python': '编程入门/CS50P.md'
+        - 'UCB CS61A: Structure and Interpretation of Computer Programs': '编程入门/CS61A.md'
+      - 数据科学导论:
+        - 'UCB Data 8: Foundations of Data Science': '数据科学导论/Data8.md'
+        - 'UCB Data 100: Principles and Techniques of Data Science': '数据科学导论/Data100.md'
+        - 'CMU 15-388: Practical Data Science': '数据科学导论/CMU-PracticalDS.md'
+      - 数据结构与算法:
+        - 'UCB CS61B: Data Structures': '数据结构与算法/CS61B.md'
+        - 'Coursera: Algorithms I & II (Princeton)': '数据结构与算法/Princeton-Algo.md'
+        - 'UCB CS170 / 海量数据算法 (Sketching & LSH)': '数据结构与算法/CS170-BigDataAlgo.md'
+      - 软件工程:
+        - 'MIT 6.031: Software Construction': '软件工程/MIT6031.md'
+        - 'Harvard AC 207 / 可复现数据科学软件工程': '软件工程/Data-SWE-Reproducibility.md'
+      - 数据库系统:
+        - 'UCB Data 101: Data Engineering': '数据库系统/Data101.md'
+        - 'UCB CS186: Introduction to Database Systems': '数据库系统/CS186.md'
+        - 'CMU 15-445: Database Systems': '数据库系统/CMU15445.md'
+      - 并行与分布式数据系统:
+        - 'MIT 6.5840: Distributed Systems': '并行与分布式数据系统/MIT65840.md'
+        - '现代大规模数据栈 (DuckDB / Polars / Spark / Ray)': '并行与分布式数据系统/Modern-Data-Systems.md'
+    - 统计建模与因果:
+      - 数据可视化:
+        - 'UW CSE 442: Data Visualization': '数据可视化/UWCSE442.md'
+        - 'MIT 6.C85 / 6.859: Interactive Data Visualization': '数据可视化/MIT6859.md'
+      - 回归与统计建模:
+        - 'Stanford STATS 191: Introduction to Applied Statistics': '回归与统计建模/STATS191.md'
+        - 'CMU 36-401 & 36-402: Modern Regression & Advanced Data Analysis': '回归与统计建模/CMU36401-402.md'
+        - 'UCB Stat 153 / FPP3: Time Series Analysis': '回归与统计建模/Time-Series.md'
+      - 贝叶斯统计:
+        - 'Statistical Rethinking (Richard McElreath)': '贝叶斯统计/Statistical-Rethinking.md'
+        - 'Aalto CS-E5710: Bayesian Data Analysis (BDA3)': '贝叶斯统计/Aalto-BDA3.md'
+      - 因果推断与实验设计:
+        - 'UCB Data 102: Data, Inference, and Decisions': '因果推断与实验设计/Data102.md'
+        - 'UCB Stat 156 / Brady Neal: Causal Inference': '因果推断与实验设计/Causal-Inference.md'
+        - '在线对照实验与 A/B Testing 专题': '因果推断与实验设计/AB-Testing.md'
+    - 机器学习与人工智能:
+      - 机器学习:
+        - 'Stanford STATS 202 / ISLP: Statistical Learning': '机器学习/ISLP.md'
+        - 'Stanford CS229: Machine Learning': '机器学习/CS229.md'
+        - 'UCB CS189: Introduction to Machine Learning': '机器学习/CS189.md'
+      - 深度学习:
+        - 'UMich EECS 498-007: Deep Learning for Computer Vision': '深度学习/EECS498.md'
+        - 'Dive into Deep Learning (动手学深度学习 D2L)': '深度学习/D2L.md'
+        - 'UCB CS182: Deep Neural Networks': '深度学习/CS182.md'
+      - 自然语言处理与大模型:
+        - 'Stanford CS224N: NLP with Deep Learning': '自然语言处理与大模型/CS224N.md'
+        - 'Stanford CS336: Language Modeling from Scratch': '自然语言处理与大模型/CS336.md'
+        - 'LLM 评测、RAG 与 Data-Centric AI': '自然语言处理与大模型/LLM-Data-Engineering.md'
+      - 计算机视觉与生成模型:
+        - 'Stanford CS231N: Deep Learning for Computer Vision': '计算机视觉与生成模型/CS231N.md'
+        - 'Stanford CS236: Deep Generative Models': '计算机视觉与生成模型/CS236.md'
+      - 图数据科学与网络分析:
+        - 'Stanford CS224W: Machine Learning with Graphs': '图数据科学与网络分析/CS224W.md'
+        - 'Network Science (复杂网络科学)': '图数据科学与网络分析/Network-Science.md'
+      - 强化学习与序列决策:
+        - 'UCB CS285: Deep Reinforcement Learning': '强化学习与序列决策/CS285.md'
+        - 'Multi-Armed Bandits & Online Decision Making': '强化学习与序列决策/Bandits.md'
+      - 机器学习系统:
+        - 'CMU 10-414 / 714: Deep Learning Systems': '机器学习系统/CMU10414.md'
+        - 'Full Stack Deep Learning & MLOps': '机器学习系统/FSDL.md'
+
   - 领域数据科学:
-    - 'MIT 18.S191: Introduction to Computational Thinking': '领域数据科学/MIT18S191.md'
-    - 'MIT 14.310x: Data Analysis for Social Scientists': '领域数据科学/MIT14310x.md'
-    - 'MIT 18.S096: Mathematics with Applications in Finance': '领域数据科学/MIT18S096.md'
-    - 'MIT 6.047 / 计算生物学与生物统计导论': '领域数据科学/CompBio.md'
+    - 科学计算与 AI4S:
+      - 'MIT 18.S191: Introduction to Computational Thinking': '领域数据科学/MIT18S191.md'
+    - 计算社科与政策:
+      - 'MIT 14.310x: Data Analysis for Social Scientists': '领域数据科学/MIT14310x.md'
+    - 量化金融:
+      - 'MIT 18.S096: Mathematics with Applications in Finance': '领域数据科学/MIT18S096.md'
+    - 生物信息与医疗:
+      - 'MIT 6.047 / 计算生物学与生物统计导论': '领域数据科学/CompBio.md'
+
+  - 工具与书单:
+    - 必学工具:
+      - '检索一手资料与网络环境': '必学工具/检索与网络.md'
+      - 'Shell 与命令行工作流': '必学工具/Shell.md'
+      - 'Git 与 GitHub': '必学工具/Git.md'
+      - 'Python 环境管理 (uv & Conda)': '必学工具/Python环境管理.md'
+      - 'Jupyter 与 VS Code 协同': '必学工具/Jupyter与VSCode.md'
+      - 'Markdown、Quarto 与 LaTeX': '必学工具/文档与排版.md'
+      - 'Docker 容器基础': '必学工具/Docker.md'
+      - 'AI 辅助数据科学工作流': '必学工具/AI辅助工作流.md'
+    - 好书推荐: '好书推荐.md'
