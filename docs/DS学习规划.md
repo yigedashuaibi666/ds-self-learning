@@ -292,17 +292,20 @@ flowchart TB
 
 | 专题方向 | 站内代表课程（点击直达） | 主要前置依赖 |
 | :--- | :--- | :--- |
-| **数据可视化** | [UW CSE 442](./数据可视化/UWCSE442.md) · [MIT 6.C85 / 6.859](./数据可视化/MIT6859.md) | 编程基础、探索性数据分析经验 |
-| **回归建模与时间序列** | [Stanford STATS 191](./回归与统计建模/STATS191.md) · [CMU 36-401/402](./回归与统计建模/CMU36401-402.md) · [UCB Stat 153 / FPP3](./回归与统计建模/Time-Series.md) | 线性代数、概率论、数理统计 |
-| **贝叶斯统计** | [Statistical Rethinking](./贝叶斯统计/Statistical-Rethinking.md) · [Aalto BDA3](./贝叶斯统计/Aalto-BDA3.md) | 概率论、数理统计、统计计算（MCMC） |
-| **深度学习** | [UMich EECS 498-007](./深度学习/EECS498.md) · [D2L 动手学深度学习](./深度学习/D2L.md) · [UCB CS182](./深度学习/CS182.md) | 线性代数、多元微积分、概率论、机器学习基础 |
-| **自然语言处理与大模型** | [Stanford CS224N](./自然语言处理与大模型/CS224N.md) · [Stanford CS336](./自然语言处理与大模型/CS336.md) · [LLM 评测与 Data-Centric AI](./自然语言处理与大模型/LLM-Data-Engineering.md) | 深度学习、扎实的 Python / PyTorch 工程基础 |
-| **计算机视觉与生成模型** | [Stanford CS231N](./计算机视觉与生成模型/CS231N.md) · [Stanford CS236](./计算机视觉与生成模型/CS236.md) | 深度学习、概率推断与变分思想 |
-| **图数据科学与网络分析** | [Stanford CS224W](./图数据科学与网络分析/CS224W.md) · [Network Science](./图数据科学与网络分析/Network-Science.md) | 数据结构与图算法、线性代数、机器学习 / 深度学习 |
-| **强化学习与序列决策** | [UCB CS285](./强化学习与序列决策/CS285.md) · [Multi-Armed Bandits](./强化学习与序列决策/Bandits.md) | 概率与马尔可夫过程、最优化、深度学习 |
-| **并行与分布式数据系统** | [MIT 6.5840](./并行与分布式数据系统/MIT65840.md) · [现代大规模数据栈](./并行与分布式数据系统/Modern-Data-Systems.md) | 数据结构与算法、数据库系统、系统编程基础 |
-| **机器学习系统 (MLSys)** | [CMU 10-414 / 714](./机器学习系统/CMU10414.md) · [Full Stack DL & MLOps](./机器学习系统/FSDL.md) | 深度学习、软件工程（具备计算机系统基础更佳） |
-| **领域数据科学** | [MIT 18.S191 科学计算](./领域数据科学/MIT18S191.md) · [MIT 14.310x 计算社科](./领域数据科学/MIT14310x.md) · [MIT 18.S096 量化金融](./领域数据科学/MIT18S096.md) · [MIT 6.047 计算生物学](./领域数据科学/CompBio.md) | 完成最小共识基础后按兴趣切入，并同步补充对应领域导论 |
+| **数据可视化** | [抽屉导览](./数据可视化/index.md) ｜ [UW CSE 442](./数据可视化/UWCSE442.md) · [MIT 6.C85 / 6.859](./数据可视化/MIT6859.md) · [统计图形与图形语法](./数据可视化/Statistical-Graphics.md) | 编程基础、探索性数据分析经验 |
+| **回归建模与时间序列** | [抽屉导览](./回归与统计建模/index.md) ｜ [Stanford STATS 191](./回归与统计建模/STATS191.md) · [CMU 36-401/402](./回归与统计建模/CMU36401-402.md) · [UCB Stat 153 / FPP3](./回归与统计建模/Time-Series.md) | 线性代数、概率论、数理统计 |
+| **贝叶斯统计** | [抽屉导览](./贝叶斯统计/index.md) ｜ [Statistical Rethinking](./贝叶斯统计/Statistical-Rethinking.md) · [Aalto BDA3](./贝叶斯统计/Aalto-BDA3.md) | 概率论、数理统计、统计计算（MCMC） |
+| **因果推断与实验设计** | [抽屉导览](./因果推断与实验设计/index.md) ｜ [UCB Data 102](./因果推断与实验设计/Data102.md) · [UCB Stat 156 / Brady Neal](./因果推断与实验设计/Causal-Inference.md) · [A/B Testing](./因果推断与实验设计/AB-Testing.md) · [抽样与实验设计](./因果推断与实验设计/Sampling-DOE.md) | 概率论、数理统计、线性回归基础 |
+| **数据伦理、隐私与可解释性** | [抽屉导览](./数据伦理与隐私/index.md) ｜ [UCB Data 104](./数据伦理与隐私/Data104.md) · [NYU DS-UA 202](./数据伦理与隐私/NYU-RDS.md) · [Harvard CS 208](./数据伦理与隐私/Harvard-CS208.md) | 数据科学导论（`CS 208` 另需概率论与基础算法） |
+| **深度学习** | [抽屉导览](./深度学习/index.md) ｜ [UMich EECS 498-007](./深度学习/EECS498.md) · [D2L 动手学深度学习](./深度学习/D2L.md) · [UCB CS182](./深度学习/CS182.md) | 线性代数、多元微积分、概率论、机器学习基础 |
+| **自然语言处理与大模型** | [抽屉导览](./自然语言处理与大模型/index.md) ｜ [Stanford CS224N](./自然语言处理与大模型/CS224N.md) · [Stanford CS336](./自然语言处理与大模型/CS336.md) · [LLM 评测与 Data-Centric AI](./自然语言处理与大模型/LLM-Data-Engineering.md) | 深度学习、扎实的 Python / PyTorch 工程基础 |
+| **计算机视觉与生成模型** | [抽屉导览](./计算机视觉与生成模型/index.md) ｜ [Stanford CS231N](./计算机视觉与生成模型/CS231N.md) · [Stanford CS236](./计算机视觉与生成模型/CS236.md) · [MIT 6.S184](./计算机视觉与生成模型/MIT6S184.md) | 深度学习、概率推断与变分思想 |
+| **图数据科学与网络分析** | [抽屉导览](./图数据科学与网络分析/index.md) ｜ [Stanford CS224W](./图数据科学与网络分析/CS224W.md) · [Network Science](./图数据科学与网络分析/Network-Science.md) · [Cornell INFO 2040](./图数据科学与网络分析/INFO2040.md) | 数据结构与图算法、线性代数、机器学习 / 深度学习 |
+| **强化学习与序列决策** | [抽屉导览](./强化学习与序列决策/index.md) ｜ [David Silver RL](./强化学习与序列决策/David-Silver-RL.md) · [UCB CS285](./强化学习与序列决策/CS285.md) · [Multi-Armed Bandits](./强化学习与序列决策/Bandits.md) | 概率与马尔可夫过程、最优化、深度学习 |
+| **数据挖掘、信息检索与推荐系统** | [抽屉导览](./数据挖掘与信息检索/index.md) ｜ [Stanford CS246](./数据挖掘与信息检索/CS246.md) · [Stanford CS276](./数据挖掘与信息检索/CS276.md) · [推荐系统专题](./数据挖掘与信息检索/RecSys.md) | 数据结构与算法、概率论、机器学习基础 |
+| **并行与分布式数据系统** | [抽屉导览](./并行与分布式数据系统/index.md) ｜ [MIT 6.5840](./并行与分布式数据系统/MIT65840.md) · [现代大规模数据栈](./并行与分布式数据系统/Modern-Data-Systems.md) | 数据结构与算法、数据库系统、系统编程基础 |
+| **机器学习系统 (MLSys)** | [抽屉导览](./机器学习系统/index.md) ｜ [CMU 10-414 / 714](./机器学习系统/CMU10414.md) · [Stanford CS329S](./机器学习系统/CS329S.md) · [Full Stack DL & MLOps](./机器学习系统/FSDL.md) | 深度学习、软件工程（具备计算机系统基础更佳） |
+| **领域数据科学（六大子方向）** | [领域总览](./领域数据科学/index.md) ｜ 社科政策（[14.310x](./领域数据科学/MIT14310x.md) · [Bit by Bit](./领域数据科学/BitByBit-CSS.md) · [14.32](./领域数据科学/MIT1432.md)） · 量化金融（[18.S096](./领域数据科学/MIT18S096.md) · [QuantEcon](./领域数据科学/QuantEcon.md) · [ML4T](./领域数据科学/GT-CS7646-ML4T.md)） · 生信医疗（[6.047](./领域数据科学/CompBio.md) · [PH525x](./领域数据科学/Harvard-PH525x.md) · [ML4H](./领域数据科学/MIT-ML4H.md)） · 科学智能（[18.S191](./领域数据科学/MIT18S191.md) · [UW](./领域数据科学/UW-DataDrivenSci.md) · [Neuromatch](./领域数据科学/Neuromatch-CompNeuro.md)） · 商业运筹（[15.071](./领域数据科学/MIT15071-AnalyticsEdge.md) · [供应链运筹](./领域数据科学/SupplyChain-OperationsAnalytics.md)） · 地理城市（[GDS](./领域数据科学/GDS-Python.md) · [城市计算](./领域数据科学/Urban-Geocomputation.md)） | 完成最小共识基础后按兴趣选 1～2 个子方向切入，并同步补充对应领域导论 |
 
 ---
 

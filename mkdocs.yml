@@ -230,14 +230,29 @@ nav:
         - 'Full Stack Deep Learning & MLOps': '机器学习系统/FSDL.md'
 
   - 领域数据科学:
-    - 科学计算与 AI4S:
-      - 'MIT 18.S191: Introduction to Computational Thinking': '领域数据科学/MIT18S191.md'
-    - 计算社科与政策:
+    - '领域数据科学/index.md'
+    - 计算社会科学与经济政策:
       - 'MIT 14.310x: Data Analysis for Social Scientists': '领域数据科学/MIT14310x.md'
-    - 量化金融:
+      - 'Bit by Bit & SICSS: 计算社会科学导论': '领域数据科学/BitByBit-CSS.md'
+      - 'MIT 14.32: Econometrics (计量经济学与因果实证)': '领域数据科学/MIT1432.md'
+    - 量化金融与金融计量:
       - 'MIT 18.S096: Mathematics with Applications in Finance': '领域数据科学/MIT18S096.md'
-    - 生物信息与医疗:
-      - 'MIT 6.047 / 计算生物学与生物统计导论': '领域数据科学/CompBio.md'
+      - 'QuantEcon: 定量经济与金融计算讲义': '领域数据科学/QuantEcon.md'
+      - 'GT CS7646: Machine Learning for Trading': '领域数据科学/GT-CS7646-ML4T.md'
+    - 生物信息、生物统计与医疗健康:
+      - 'MIT 6.047 / 6.878: Computational Biology': '领域数据科学/CompBio.md'
+      - 'Harvard PH525x: Data Analysis for the Life Sciences': '领域数据科学/Harvard-PH525x.md'
+      - 'MIT 6.S897: Machine Learning for Healthcare': '领域数据科学/MIT-ML4H.md'
+    - 科学智能与科学计算 (AI4S):
+      - 'MIT 18.S191: Introduction to Computational Thinking': '领域数据科学/MIT18S191.md'
+      - 'UW: Data-Driven Science and Engineering': '领域数据科学/UW-DataDrivenSci.md'
+      - 'Neuromatch Academy: Computational Neuroscience': '领域数据科学/Neuromatch-CompNeuro.md'
+    - 商业分析、运筹与增长:
+      - 'MIT 15.071: The Analytics Edge': '领域数据科学/MIT15071-AnalyticsEdge.md'
+      - '商业定价、需求预测与供应链运筹专题': '领域数据科学/SupplyChain-OperationsAnalytics.md'
+    - 地理空间与城市数据科学:
+      - 'Geographic Data Science with Python': '领域数据科学/GDS-Python.md'
+      - '城市计算与时空地理建模专题': '领域数据科学/Urban-Geocomputation.md'
 
   - 工具与书单:
     - 必学工具:
