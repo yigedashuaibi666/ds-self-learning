@@ -1,0 +1,21 @@
+name: Weekly External Link Check
+
+on:
+  schedule:
+    # 每周一 UTC 03:00（北京时间 11:00）自动巡检一次
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check external course and textbook URLs
+        run: python scripts/check_external_links.py --summary "$GITHUB_STEP_SUMMARY" --fail-on-broken

@@ -14,7 +14,7 @@
 | `#02` | P0 | `[x]` | 编写零依赖自动化文档体检脚本 | `scripts/audit_docs.py` | 可检出站内断链、无效尖括号路径、AI 禁用词、草稿元叙述、课程字段缺失与陈旧域名 | 直接创建并跑通基线 |
 | `#03` | P0 | `[x]` | 改造 `mkdocs.yml`：启用 Material 顶部 5 大区 Tab 与 GitHub 仓库入口 | `mkdocs.yml` | 顶部 5 Tab（`首页` / `名校培养方案` / `核心课程` / `领域数据科学` / `工具与书单`）层次清晰，`mkdocs build --strict` 零报错 | 直接修改并预览 |
 | `#04` | P1 | `[x]` | 修复明显基础隐患：`AI辅助工作流.md` 失效链接 + `.obsidian/` 误追踪 | `docs/必学工具/AI辅助工作流.md`、`.gitignore` | 无效尖括号链接归零；`git status` 不再追踪 `.obsidian/` 且本地文件完整保留 | 直接修复 |
-| `#05` | P2 | `[ ]` | 决定 `research/` 与 `docs/培养方案与学科标准/` 双份冗余（约 9.3 MB 重复 PDF/HTML/草稿）去留 | `research/`、`docs/培养方案与学科标准/` | 与维护者确认策略（移除重复 PDF / 迁出归档 / 仅保留 `docs/` 为唯一源），避免双份内容漂移 | 待维护者拍板 |
+| `#05` | P2 | `[x]` | 决定 `research/` 与 `docs/培养方案与学科标准/` 双份冗余（约 9.3 MB 重复 PDF/HTML/草稿）去留 | `research/`、`docs/培养方案与学科标准/` | 已从 Git 索引移除 `research/` 并加入 `.gitignore`（本地原稿与 `.obsidian` 完整保留），仅以 `docs/培养方案与学科标准/` 为仓库唯一真相源 | `git rm -r --cached research` |
 
 ---
 
@@ -61,4 +61,4 @@
 
 | ID | 优先级 | 状态 | 任务简述 | 涉及文件 | 验收标准（DoD） | 执行方式 |
 | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| `#17` | P2 | `[ ]` | 在 GitHub Actions 中加入 `mkdocs build --strict` 与外链巡检工作流 | `.github/workflows/ci.yml` | 每次 Push 自动执行严格构建检查；按周/按月定期巡检外部课程 URL 存活状态 | M2/M3 稳定后接入 |
+| `#17` | P2 | `[x]` | 在 GitHub Actions 中加入 `mkdocs build --strict` 与外链巡检工作流 | `.github/workflows/ci.yml`、`.github/workflows/link-check.yml`、`scripts/check_external_links.py` | 每次 Push / PR 自动执行 `audit_docs.py --strict` 与 `mkdocs build --strict`（仅非 PR 分支部署）；每周一定期巡检外部课程 URL 存活状态 | CI 门禁 + 独立巡检工作流 |
