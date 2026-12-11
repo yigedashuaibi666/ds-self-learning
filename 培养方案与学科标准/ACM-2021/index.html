@@ -1,0 +1,8167 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="一份面向数据科学自学者的开源科班词典与学习路线参考">
+      
+      
+        <meta name="author" content="Jacob">
+      
+      
+      
+        <link rel="prev" href="../ZJU-SJTU-NJU/">
+      
+      
+        <link rel="next" href="../NASEM-ASA-PCMI/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>ACM 2021 本科 DS 课程标准 - DS自学指南</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#acm-2021" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="DS自学指南" class="md-header__button md-logo" aria-label="DS自学指南" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2 2h2v18h18v2H2zm7 8a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m4-8a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m5 10a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            DS自学指南
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              ACM 2021 本科 DS 课程标准
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="切换至浅色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换至浅色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="切换至深色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换至深色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/yigedashuaibi666/ds-self-learning" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    yigedashuaibi666/ds-self-learning
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../.." class="md-tabs__link">
+          
+  
+  
+    
+  
+  首页
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../%E6%80%BB%E8%A7%88%E4%B8%8E%E5%AF%B9%E6%AF%94/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  名校培养方案
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  核心课程
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  领域数据科学
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  工具与书单
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="DS自学指南" class="md-nav__button md-logo" aria-label="DS自学指南" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2 2h2v18h18v2H2zm7 8a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m4-8a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m5 10a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3"/></svg>
+
+    </a>
+    DS自学指南
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/yigedashuaibi666/ds-self-learning" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    yigedashuaibi666/ds-self-learning
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../.." class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_1" id="__nav_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    首页
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%BF%99%E6%9C%AC%E4%B9%A6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    如何使用这本书
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../DS%E5%AD%A6%E4%B9%A0%E8%A7%84%E5%88%92/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    一个仅供参考的DS学习规划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    名校培养方案
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    名校培养方案
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    总览与原始文献
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    总览与原始文献
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%80%BB%E8%A7%88%E4%B8%8E%E5%AF%B9%E6%AF%94/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    全景总览与五大流派对比
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E5%AE%98%E6%96%B9%E9%93%BE%E6%8E%A5%E4%B8%8E%E6%96%87%E7%8C%AE%E5%8E%9F%E4%BB%B6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    29 校官方链接与原版文献库
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    北美名校
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    北美名校
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UC-Berkeley/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UC Berkeley (CDSS)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Stanford/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford (B.S. & B.A.)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MIT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT (Course 6-14 & IDSS)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CMU/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CMU (StatML)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../NYU-Columbia-Harvard-Cornell/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NYU · Columbia · Harvard · Cornell
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UMich-UW-Waterloo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UMich · UW · Waterloo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    欧亚名校
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    欧亚名校
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ETH-EPFL/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ETH Zürich & EPFL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UK-Top-Universities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    英国名校 (Oxford · Imperial · UCL · LSE · Edinburgh)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Asia-NUS-HKUST-HKU/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    亚洲名校 (NUS · HKUST · HKU)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中国高校
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    中国高校
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PKU/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    北京大学 (元培 · 数院 · 信科)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Fudan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    复旦大学 (大数据学院 2+X)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../RUC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中国人民大学 (统计 · 高瓴 · 信息)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Tsinghua-USTC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    清华大学 & 中国科学技术大学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ZJU-SJTU-NJU/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    浙大 · 上交 · 南大 (国内八校对比)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    学科标准与前沿研讨
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    学科标准与前沿研讨
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ACM 2021 本科 DS 课程标准
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ACM 2021 本科 DS 课程标准
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一、 制定背景与历史定位
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cc2020" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        二、 方法论框架：CC2020 三维胜任力模型
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-knowledge-areas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        三、 11 大计算知识域（Knowledge Areas）完整解析
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="三、 11 大计算知识域（Knowledge Areas）完整解析">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 11 大知识域总览与站内映射
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-t1-t2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 各知识域完整子域列表与 T1 / T2 边界
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        四、 隐含前提与“计算视角”的边界审视
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        五、 对自学者的直接参考
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        六、 文献引用与精读导航
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../NASEM-ASA-PCMI/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NASEM 国家科学院 & ASA-PCMI 指南
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Donoho-Foundations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Donoho 六大分野与学科边界大讨论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Global-Symposia-AI-Era/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    全球教育研讨会与 AI 时代新趋势
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    核心课程
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    核心课程
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理与优化基础
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数理与优化基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数学基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_1_1" id="__nav_3_1_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数学基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MIT-Calculus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 18.01/18.02: Calculus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MIT1806/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 18.06: Linear Algebra
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MML/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mathematics for Machine Learning (MML)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%A6%82%E7%8E%87%E8%AE%BA/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概率论
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_1_2" id="__nav_3_1_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    概率论
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%A6%82%E7%8E%87%E8%AE%BA/Stat110/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Harvard Stat 110: Introduction to Probability
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%A6%82%E7%8E%87%E8%AE%BA/Data140/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB Data 140: Probability for Data Science
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%A6%82%E7%8E%87%E8%AE%BA/CS109/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford CS109: Probability for Computer Scientists
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理统计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_1_3" id="__nav_3_1_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数理统计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/MIT18650/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 18.650: Statistics for Applications
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/Stat135/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB Stat 135: Concepts of Statistics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/Statistical-Computing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CMU 36-350 / PKU: Statistical Computing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%9C%80%E4%BC%98%E5%8C%96%E4%B8%8E%E8%BF%90%E7%AD%B9/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    最优化与运筹
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_1_4" id="__nav_3_1_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    最优化与运筹
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%80%E4%BC%98%E5%8C%96%E4%B8%8E%E8%BF%90%E7%AD%B9/MSE111-15053/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 15.053 / Stanford MS&E 111: Optimization & OR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%80%E4%BC%98%E5%8C%96%E4%B8%8E%E8%BF%90%E7%AD%B9/EE364A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford EE364A: Convex Optimization
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%80%E4%BC%98%E5%8C%96%E4%B8%8E%E8%BF%90%E7%AD%B9/PKU-Optimization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PKU 00130630: 最优化方法 (文再文团队)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数学进阶
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_1_5" id="__nav_3_1_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数学进阶
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/MIT18065/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 18.065: Matrix Methods in Data Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/CS70/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB CS70: Discrete Math and Probability Theory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/Numerical-Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 18.330 / 数值线性代数与科学计算
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/Stochastic-Information/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    应用随机过程与信息论基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算与数据系统
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算与数据系统
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    编程入门
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2_1" id="__nav_3_2_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    编程入门
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/CS50P/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Harvard CS50P: Programming with Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/CS61A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB CS61A: Structure and Interpretation of Computer Programs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Missing-Semester/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT-Missing-Semester
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数据科学导论
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2_2" id="__nav_3_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数据科学导论
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA/Data8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB Data 8: Foundations of Data Science
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA/Data100/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB Data 100: Principles and Techniques of Data Science
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA/CMU-PracticalDS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CMU 15-388: Practical Data Science
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数据结构与算法
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2_3" id="__nav_3_2_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数据结构与算法
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/CS61B/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB CS61B: Data Structures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/Princeton-Algo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Coursera: Algorithms I & II (Princeton)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/CS170-BigDataAlgo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB CS170 / 海量数据算法 (Sketching & LSH)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    软件工程
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2_4" id="__nav_3_2_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    软件工程
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/MIT6031/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 6.031: Software Construction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Data-SWE-Reproducibility/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Harvard AC 207 / 可复现数据科学软件工程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数据库系统
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2_5" id="__nav_3_2_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数据库系统
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/Data101/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB Data 101: Data Engineering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CS186/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB CS186: Introduction to Database Systems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CMU15445/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CMU 15-445: Database Systems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E5%B9%B6%E8%A1%8C%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E6%95%B0%E6%8D%AE%E7%B3%BB%E7%BB%9F/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    并行与分布式数据系统
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2_6" id="__nav_3_2_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    并行与分布式数据系统
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%B9%B6%E8%A1%8C%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E6%95%B0%E6%8D%AE%E7%B3%BB%E7%BB%9F/MIT65840/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 6.5840: Distributed Systems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%B9%B6%E8%A1%8C%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E6%95%B0%E6%8D%AE%E7%B3%BB%E7%BB%9F/Modern-Data-Systems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    现代大规模数据栈 (DuckDB / Polars / Spark / Ray)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    统计建模与因果
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    统计建模与因果
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数据可视化
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3_1" id="__nav_3_3_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数据可视化
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96/UWCSE442/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UW CSE 442: Data Visualization
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96/MIT6859/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 6.C85 / 6.859: Interactive Data Visualization
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96/Statistical-Graphics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    统计图形与图形语法 (CMU 36-315 / Wilke)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E5%9B%9E%E5%BD%92%E4%B8%8E%E7%BB%9F%E8%AE%A1%E5%BB%BA%E6%A8%A1/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    回归与统计建模
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3_2" id="__nav_3_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    回归与统计建模
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%9E%E5%BD%92%E4%B8%8E%E7%BB%9F%E8%AE%A1%E5%BB%BA%E6%A8%A1/STATS191/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford STATS 191: Introduction to Applied Statistics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%9E%E5%BD%92%E4%B8%8E%E7%BB%9F%E8%AE%A1%E5%BB%BA%E6%A8%A1/CMU36401-402/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CMU 36-401 & 36-402: Modern Regression & Advanced Data Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%9E%E5%BD%92%E4%B8%8E%E7%BB%9F%E8%AE%A1%E5%BB%BA%E6%A8%A1/Time-Series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB Stat 153 / FPP3: Time Series Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E8%B4%9D%E5%8F%B6%E6%96%AF%E7%BB%9F%E8%AE%A1/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    贝叶斯统计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3_3" id="__nav_3_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    贝叶斯统计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%B4%9D%E5%8F%B6%E6%96%AF%E7%BB%9F%E8%AE%A1/Statistical-Rethinking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Statistical Rethinking (Richard McElreath)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%B4%9D%E5%8F%B6%E6%96%AF%E7%BB%9F%E8%AE%A1/Aalto-BDA3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Aalto CS-E5710: Bayesian Data Analysis (BDA3)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    因果推断与实验设计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3_4" id="__nav_3_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    因果推断与实验设计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/Data102/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB Data 102: Data, Inference, and Decisions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/Causal-Inference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB Stat 156 / Brady Neal: Causal Inference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/AB-Testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    在线对照实验与 A/B Testing 专题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/Sampling-DOE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    抽样调查与经典实验设计 (STAT 503/506 & Stat 152/158)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%95%B0%E6%8D%AE%E4%BC%A6%E7%90%86%E4%B8%8E%E9%9A%90%E7%A7%81/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数据伦理、隐私与可解释性
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3_5" id="__nav_3_3_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数据伦理、隐私与可解释性
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E4%BC%A6%E7%90%86%E4%B8%8E%E9%9A%90%E7%A7%81/Data104/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB Data 104: Human Contexts and Ethics of Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E4%BC%A6%E7%90%86%E4%B8%8E%E9%9A%90%E7%A7%81/NYU-RDS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NYU DS-UA 202: Responsible Data Science
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E4%BC%A6%E7%90%86%E4%B8%8E%E9%9A%90%E7%A7%81/Harvard-CS208/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Harvard CS 208: Applied Privacy for Data Science
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    机器学习与人工智能
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    机器学习与人工智能
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    机器学习
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4_1" id="__nav_3_4_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    机器学习
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/ISLP/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford STATS 202 / ISLP: Statistical Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CS229/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford CS229: Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CMU10301/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CMU 10-301 / 10-601: Introduction to Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CS189/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB CS189: Introduction to Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    深度学习
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4_2" id="__nav_3_4_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    深度学习
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/EECS498/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UMich EECS 498-007: Deep Learning for Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/D2L/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dive into Deep Learning (动手学深度学习 D2L)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS182/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB CS182: Deep Neural Networks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    自然语言处理与大模型
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4_3" id="__nav_3_4_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    自然语言处理与大模型
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B/CS224N/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford CS224N: NLP with Deep Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B/CS336/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford CS336: Language Modeling from Scratch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B/LLM-Data-Engineering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LLM 评测、RAG 与 Data-Centric AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89%E4%B8%8E%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机视觉与生成模型
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4_4" id="__nav_3_4_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算机视觉与生成模型
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89%E4%B8%8E%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/CS231N/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford CS231N: Deep Learning for Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89%E4%B8%8E%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/CS236/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford CS236: Deep Generative Models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89%E4%B8%8E%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B/MIT6S184/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 6.S184: Flow Matching and Diffusion Models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E5%9B%BE%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E7%BD%91%E7%BB%9C%E5%88%86%E6%9E%90/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    图数据科学与网络分析
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4_5" id="__nav_3_4_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    图数据科学与网络分析
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%BE%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E7%BD%91%E7%BB%9C%E5%88%86%E6%9E%90/CS224W/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford CS224W: Machine Learning with Graphs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%BE%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E7%BD%91%E7%BB%9C%E5%88%86%E6%9E%90/Network-Science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network Science (复杂网络科学)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%BE%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E7%BD%91%E7%BB%9C%E5%88%86%E6%9E%90/INFO2040/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cornell INFO 2040: Networks, Crowds, and Markets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%BA%8F%E5%88%97%E5%86%B3%E7%AD%96/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    强化学习与序列决策
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4_6" id="__nav_3_4_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    强化学习与序列决策
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%BA%8F%E5%88%97%E5%86%B3%E7%AD%96/David-Silver-RL/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCL / DeepMind: David Silver RL & Sutton-Barto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%BA%8F%E5%88%97%E5%86%B3%E7%AD%96/CS285/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UCB CS285: Deep Reinforcement Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%BA%8F%E5%88%97%E5%86%B3%E7%AD%96/Bandits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Multi-Armed Bandits & Online Decision Making
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98%E4%B8%8E%E4%BF%A1%E6%81%AF%E6%A3%80%E7%B4%A2/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数据挖掘、信息检索与推荐系统
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4_7" id="__nav_3_4_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数据挖掘、信息检索与推荐系统
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98%E4%B8%8E%E4%BF%A1%E6%81%AF%E6%A3%80%E7%B4%A2/CS246/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford CS246: Mining Massive Data Sets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98%E4%B8%8E%E4%BF%A1%E6%81%AF%E6%A3%80%E7%B4%A2/CS276/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford CS276: Information Retrieval and Web Search
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98%E4%B8%8E%E4%BF%A1%E6%81%AF%E6%A3%80%E7%B4%A2/RecSys/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    推荐系统专题 (UMN LensKit & Personalized ML)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    机器学习系统
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4_8" id="__nav_3_4_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    机器学习系统
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CMU10414/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CMU 10-414 / 714: Deep Learning Systems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CS329S/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stanford CS329S: Machine Learning Systems Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/FSDL/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full Stack Deep Learning & MLOps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    领域数据科学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    领域数据科学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算社会科学与经济政策
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算社会科学与经济政策
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/MIT14310x/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 14.310x: Data Analysis for Social Scientists
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/BitByBit-CSS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bit by Bit & SICSS: 计算社会科学导论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/MIT1432/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 14.32: Econometrics (计量经济学与因果实证)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    量化金融与金融计量
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    量化金融与金融计量
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/MIT18S096/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 18.S096: Mathematics with Applications in Finance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/QuantEcon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QuantEcon: 定量经济与金融计算讲义
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/GT-CS7646-ML4T/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GT CS7646: Machine Learning for Trading
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    生物信息、生物统计与医疗健康
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    生物信息、生物统计与医疗健康
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/CompBio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 6.047 / 6.878: Computational Biology
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/Harvard-PH525x/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Harvard PH525x: Data Analysis for the Life Sciences
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/MIT-ML4H/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 6.S897: Machine Learning for Healthcare
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    科学智能与科学计算 (AI4S)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    科学智能与科学计算 (AI4S)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/MIT18S191/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 18.S191: Introduction to Computational Thinking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/UW-DataDrivenSci/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UW: Data-Driven Science and Engineering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/Neuromatch-CompNeuro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Neuromatch Academy: Computational Neuroscience
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    商业分析、运筹与增长
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    商业分析、运筹与增长
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/MIT15071-AnalyticsEdge/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MIT 15.071: The Analytics Edge
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/SupplyChain-OperationsAnalytics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    商业定价、需求预测与供应链运筹专题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    地理空间与城市数据科学
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    地理空间与城市数据科学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/GDS-Python/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Geographic Data Science with Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%A2%86%E5%9F%9F%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/Urban-Geocomputation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    城市计算与时空地理建模专题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    工具与书单
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    工具与书单
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    必学工具
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5_1" id="__nav_5_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    必学工具
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/%E6%A3%80%E7%B4%A2%E4%B8%8E%E7%BD%91%E7%BB%9C/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    检索一手资料与网络环境
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Shell/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shell 与命令行工作流
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Git/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Git 与 GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Python%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python 环境管理 (uv & Conda)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Jupyter%E4%B8%8EVSCode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jupyter 与 VS Code 协同
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/%E6%96%87%E6%A1%A3%E4%B8%8E%E6%8E%92%E7%89%88/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Markdown、Quarto 与 LaTeX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Docker/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Docker 容器基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/AI%E8%BE%85%E5%8A%A9%E5%B7%A5%E4%BD%9C%E6%B5%81/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI 辅助数据科学工作流
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%A5%BD%E4%B9%A6%E6%8E%A8%E8%8D%90/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    好书推荐
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一、 制定背景与历史定位
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cc2020" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        二、 方法论框架：CC2020 三维胜任力模型
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-knowledge-areas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        三、 11 大计算知识域（Knowledge Areas）完整解析
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="三、 11 大计算知识域（Knowledge Areas）完整解析">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 11 大知识域总览与站内映射
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-t1-t2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 各知识域完整子域列表与 T1 / T2 边界
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        四、 隐含前提与“计算视角”的边界审视
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        五、 对自学者的直接参考
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        六、 文献引用与精读导航
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+
+  <nav class="md-path" aria-label="导航栏" >
+    <ol class="md-path__list">
+      
+      
+        
+  
+  
+    
+    
+      
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../%E6%80%BB%E8%A7%88%E4%B8%8E%E5%AF%B9%E6%AF%94/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    名校培养方案
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="./" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    学科标准与前沿研讨
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/yigedashuaibi666/ds-self-learning/edit/main/docs/培养方案与学科标准/ACM-2021.md" title="编辑此页" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="acm-2021">ACM (2021) 本科数据科学计算能力课程标准<a class="headerlink" href="#acm-2021" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>文献名称</strong>：<em>Computing Competencies for Undergraduate Data Science Curricula</em>（常简称为 <strong>ACM-DS2021</strong> 或 <strong>CCDS</strong>）<br />
+<strong>发布机构</strong>：国际计算机学会数据科学专责工作组（<strong>ACM Data Science Task Force</strong>，隶属 ACM Education Council），2021 年 1 月定稿<br />
+<strong>联合主席</strong>：Andrea Danyluk（Williams College）、Paul Leidig（Grand Valley State University）<br />
+<strong>原版与官方直达</strong>：<a href="../pdfs/ACM_2021_Computing_Competencies_Undergraduate_Data_Science_Curricula.pdf">本站存档原版 PDF</a> ｜ <a href="https://www.acm.org/binaries/content/assets/education/curricula-recommendations/dstf_ccdsc2021.pdf">ACM 官方直链 PDF</a> ｜ <a href="https://doi.org/10.1145/3453538">DOI: 10.1145/3453538</a> ｜ <a href="https://www.acm.org/education/curricula-recommendations">ACM 课程指南总入口</a></p>
+</blockquote>
+<hr />
+<h2 id="_1">一、 制定背景与历史定位<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p>2010 年代中叶以来，全球高校密集设立本科数据科学主修（Major）、辅修（Minor）及证书项目。在此背景下，计算机科学界一度面临一个实际问题：现有的计算机科学本科课程标准（如 <code>CS2013</code>，乃至后来的 <code>CS2023</code>）能否直接通过增加几门机器学习和数据库选修课，就覆盖数据科学的培养要求？</p>
+<p>2017 年底，ACM 教育委员会正式组建数据科学专责工作组，历时三年多并经过三轮全球公开征求意见，于 2021 年 1 月发布最终白皮书，对上述问题给出了明确的否定回答。作为计算机科学界针对本科数据科学教育发布的首份官方课程能力标准，ACM-DS2021 的制定主要回应了三项结构性变化：</p>
+<ol>
+<li><strong>认识论对象从“程序与系统”转向“数据生命周期”</strong>：在 <code>CS2013</code> / <code>CS2023</code> 体系中，算法、软件架构与计算系统是教学主体，数据主要作为程序处理的输入输出载荷（Data as Payload）。而在数据科学中，<strong>数据生命周期（Data Lifecycle）</strong>与从含噪真实数据中提取可行动洞见（Actionable Insights）居于中心，计算技术必须服务于采集偏差识别、清洗溯源、统计不确定性量化、隐私合规与决策呈现。</li>
+<li><strong>明确“跨学科拼图中的计算部分”</strong>：工作组刻意将报告命名为 <strong><em>Computing Competencies</em></strong> <em>for Undergraduate Data Science Curricula</em>，而非包揽全部学科的 <em>Data Science Curricula</em>。ACM 在报告中坦承，数据科学并非计算机科学的分支，而是由计算科学（Computing）、统计学与数学（Statistics &amp; Mathematics）、领域知识（Domain Knowledge）及伦理沟通共同支撑的交叉领域。在 <a href="../NASEM-ASA-PCMI/">美国统计学会（ASA / PCMI 2017）与美国国家科学院（NASEM 2018）</a> 先后从统计与宏观跨学科视角发布指南之后，ACM 的任务是精确界定计算机科学应当贡献的底座能力。</li>
+<li><strong>落地 <code>CC2020</code> 胜任力范式</strong>：传统 ACM 课程标准（如 <code>CS2001</code>、<code>CS2013</code>）通常以“某知识点讲授多少 Core Hours（核心学时）”来编排大纲，容易导致教学流于知识点罗列。ACM-DS2021 与 ACM/IEEE-CS 总纲 <code>CC2020</code>（<em>Computing Curricula 2020</em>）一脉相承，是最早全面采用<strong>胜任力模型（Competency Model）</strong>的旗舰学科标准之一。</li>
+</ol>
+<details class="note">
+<summary>工作组 14 位核心起草成员名单（横跨欧美亚学界与工业界）</summary>
+<p>除两位联合主席 Andrea Danyluk（Williams College）与 Paul Leidig（Grand Valley State University）外，起草成员包括：</p>
+<ul>
+<li>Scott Buck（Intel）</li>
+<li>Lillian Cassel（Villanova University）</li>
+<li>Maureen Doyle（Northern Kentucky University）</li>
+<li>Tin Kam Ho（IBM，随机决策森林先驱何天琴）</li>
+<li>Andrew McGettrick（University of Strathclyde，前 ACM 教育委员会主席）</li>
+<li>Suzanne McIntosh（NYU）</li>
+<li>钱卫宁（Weining Qian，华东师范大学）</li>
+<li>Karl Schmitt（Valparaiso University）</li>
+<li>Christian Servin（El Paso Community College）</li>
+<li>Andreas Stefik（UNLV）</li>
+<li>王宏志（Hongzhi Wang，哈尔滨工业大学）</li>
+<li>Jason Wittenbach（Capital One）</li>
+</ul>
+</details>
+<hr />
+<h2 id="cc2020">二、 方法论框架：<code>CC2020</code> 三维胜任力模型<a class="headerlink" href="#cc2020" title="Permanent link">&para;</a></h2>
+<p>ACM-DS2021 放弃了纯教材目录式的知识点罗列，直接采用 <code>CC2020</code> 确立的三维胜任力方程：</p>
+<div class="arithmatex">\[\text{Competency（胜任力）} = \text{Knowledge（知识）} + \text{Skills（技能）} + \text{Dispositions（职业秉性/素养倾向）}\]</div>
+<p>工作组强调，数据科学能力必须在具体的<strong>任务情境（Context / Task）</strong>中加以检验——毕业生不仅需要理解概念定义，还要能在真实、杂乱、存在资源与伦理约束的问题中，以恰当的职业判断运用技术工具。下面三个选项卡分别展开该框架的三个维度：</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Knowledge（知识分级：T1 / T2 / E）</label><label for="__tabbed_1_2">Skills（技能与布鲁姆六阶认知）</label><label for="__tabbed_1_3">Dispositions（11 项职业秉性）</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>报告将计算相关知识划分为 <strong>11 个核心知识域（Knowledge Areas, KAs）</strong>，并对具体内容实行三级分层（Tiering），兼顾底线共识与不同院校的办学弹性：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">层级代码</th>
+<th style="text-align: left;">官方名称</th>
+<th style="text-align: left;">覆盖要求与课程设计含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Tier 1 (<code>T1</code>)</strong></td>
+<td style="text-align: left;"><strong>Core Mandatory（核心必修层）</strong></td>
+<td style="text-align: left;"><strong>100% 必修</strong>。任何合格的数据科学本科项目都必须完整覆盖，毕业生须全面掌握的基础内容。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Tier 2 (<code>T2</code>)</strong></td>
+<td style="text-align: left;"><strong>Core Recommended（核心推荐层）</strong></td>
+<td style="text-align: left;"><strong>主体掌握（通常建议覆盖 80%–90% 以上）</strong>。高校或学习者可按自身取向（偏系统工程、偏建模分析或偏社会科学应用）适当剪裁，但不宜大面积缺失。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Elective (<code>E</code>)</strong></td>
+<td style="text-align: left;"><strong>Elective / Advanced（选修进阶层）</strong></td>
+<td style="text-align: left;">面向细分方向（如高性能分布式架构、深度神经网络前沿、安全分析等）的进阶深化内容，不作全员强制要求。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tabbed-block">
+<p>报告中的每一条胜任力声明都绑定明确的行动动词，对应修订版布鲁姆分类学（Revised Bloom's Taxonomy）的六个递进认知层次：</p>
+<ol>
+<li><strong>Remembering（记忆）</strong>：识别、列举、复述基本定义与术语；</li>
+<li><strong>Understanding（理解）</strong>：解释运行机制、比较方法异同、归纳分类边界；</li>
+<li><strong>Applying（应用）</strong>：使用工具与编程库搭建数据流水线、执行清洗与建模；</li>
+<li><strong>Analyzing（分析）</strong>：诊断时间/空间复杂度瓶颈、排查偏差来源、拆解系统故障；</li>
+<li><strong>Evaluating（评估）</strong>：权衡隐私与效用折衷、审计模型公平性与样本外泛化性能；</li>
+<li><strong>Creating（创造）</strong>：设计端到端数据架构、构建交互式可视化界面与定制化分析流程。</li>
+</ol>
+</div>
+<div class="tabbed-block">
+<p>ACM-DS2021 继承并针对数据科学场景诠释了 <code>CC2020</code> 定义的 <strong>11 项职业秉性（Dispositions）</strong>。它们不是纯技术指标，而是面对脏数据、业务压力和伦理边界时的职业习惯与判断倾向：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">英文原词</th>
+<th style="text-align: left;">中文译名</th>
+<th style="text-align: left;">官方内涵界定</th>
+<th style="text-align: left;">在数据科学实践中的具体映射</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Adaptable</strong></td>
+<td style="text-align: left;">适应与敏捷</td>
+<td style="text-align: left;">Flexible; agile, adjust in response to change</td>
+<td style="text-align: left;">面对工具迭代、数据分布漂移或问题需求变更时及时调整方案，不固守单一语言或模型。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Collaborative</strong></td>
+<td style="text-align: left;">协作精神</td>
+<td style="text-align: left;">Team player, willing to work with others</td>
+<td style="text-align: left;">能跨学科沟通，与统计学家、软件工程师以及不具备编程背景的领域专家协同工作。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Inventive</strong></td>
+<td style="text-align: left;">探索与创造</td>
+<td style="text-align: left;">Exploratory; look beyond simple solutions</td>
+<td style="text-align: left;">在含噪非结构化数据中合理构造特征、设计针对性验证实验，避免机械套用模板。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Meticulous</strong></td>
+<td style="text-align: left;">严谨细致</td>
+<td style="text-align: left;">Attentive to detail; thoroughness, accurate</td>
+<td style="text-align: left;">对缺失值机制、数据泄漏（Data Leakage）、抽样偏差、单位换算与边界异常保持持续警觉。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Passionate</strong></td>
+<td style="text-align: left;">专业投入</td>
+<td style="text-align: left;">Conviction, strong commitment, compelling</td>
+<td style="text-align: left;">对从真实数据中核查事实与探寻规律保持长期好奇心与投入度。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Proactive</strong></td>
+<td style="text-align: left;">主动前瞻</td>
+<td style="text-align: left;">With initiative, self-starter, independent</td>
+<td style="text-align: left;">提前预判数据管道潜在的隐私风险、扩展瓶颈与概念漂移，而非等故障发生后被动补救。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Professional</strong></td>
+<td style="text-align: left;">职业规范</td>
+<td style="text-align: left;">Conforming to ethical and workplace standards</td>
+<td style="text-align: left;">恪守行业规范、代码文档纪律、知识产权与保密义务。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Purpose-driven</strong></td>
+<td style="text-align: left;">目标导向</td>
+<td style="text-align: left;">Goal-driven, achieve goals, business acumen</td>
+<td style="text-align: left;">始终围绕真实领域问题与决策需求展开分析，不为展示技术复杂度而堆砌黑盒模型。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Responsible</strong></td>
+<td style="text-align: left;">责任担当</td>
+<td style="text-align: left;">Use judgment, discretion, act appropriately</td>
+<td style="text-align: left;">对算法决策可能造成的群体歧视、误导性结论与社会风险承担职业审慎责任。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Responsive</strong></td>
+<td style="text-align: left;">积极响应</td>
+<td style="text-align: left;">Respectful; reacting quickly and positively</td>
+<td style="text-align: left;">认真对待领域专家对反直觉结果的质疑，及时复查数据与假设并迭代修正。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Self-directed</strong></td>
+<td style="text-align: left;">自主驱动</td>
+<td style="text-align: left;">Self-motivated, determination, independent</td>
+<td style="text-align: left;">具备持续自学能力，能够独立阅读一手文档与论文以跟进新方法与新工具。</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<hr />
+<h2 id="11-knowledge-areas">三、 11 大计算知识域（Knowledge Areas）完整解析<a class="headerlink" href="#11-knowledge-areas" title="Permanent link">&para;</a></h2>
+<p>ACM-DS2021 将本科数据科学所需的计算相关能力划分为 <strong>11 个平行的知识域（Knowledge Areas）</strong>。下表先按官方英文字母排序给出全局速查与站内课程映射，随后按主题分组的选项卡完整保留全部 11 个知识域的官方子域列表（Sub-areas）与 <code>T1</code> / <code>T2</code> 能力边界。</p>
+<h3 id="31-11">3.1 11 大知识域总览与站内映射<a class="headerlink" href="#31-11" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">缩写</th>
+<th style="text-align: left;">官方英文全称</th>
+<th style="text-align: left;">中文译名</th>
+<th style="text-align: center;">子域数</th>
+<th style="text-align: left;">站内对应代表课程与工具（点击直达）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><code>AP</code></strong></td>
+<td style="text-align: left;">Analysis and Presentation</td>
+<td style="text-align: left;">分析与呈现</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;"><a href="../../%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96/UWCSE442/">UW CSE 442</a> · <a href="../../%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96/MIT6859/">MIT 6.C85 / 6.859</a> · <a href="../../%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA/Data100/">UCB Data 100</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>AI</code></strong></td>
+<td style="text-align: left;">Artificial Intelligence</td>
+<td style="text-align: left;">人工智能</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;"><a href="../../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS182/">UCB CS182</a> · <a href="../../%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B/CS224N/">Stanford CS224N</a> · <a href="../../%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%BA%8F%E5%88%97%E5%86%B3%E7%AD%96/CS285/">UCB CS285</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>BDS</code></strong></td>
+<td style="text-align: left;">Big Data Systems</td>
+<td style="text-align: left;">大数据系统</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: left;"><a href="../../%E5%B9%B6%E8%A1%8C%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E6%95%B0%E6%8D%AE%E7%B3%BB%E7%BB%9F/MIT65840/">MIT 6.5840</a> · <a href="../../%E5%B9%B6%E8%A1%8C%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E6%95%B0%E6%8D%AE%E7%B3%BB%E7%BB%9F/Modern-Data-Systems/">现代大规模数据栈</a> · <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Docker/">Docker</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>CCF</code></strong></td>
+<td style="text-align: left;">Computing and Computer Fundamentals</td>
+<td style="text-align: left;">计算与计算机基础</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: left;"><a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Shell/">Shell</a> · <a href="../../%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Missing-Semester/">MIT Missing Semester</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>DG</code></strong> <em>(亦称 <code>DAMG</code>)</em></td>
+<td style="text-align: left;">Data Acquisition, Management, and Governance</td>
+<td style="text-align: left;">数据采集、管理与治理</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;"><a href="../../%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/Data101/">UCB Data 101</a> · <a href="../../%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CS186/">UCB CS186</a> · <a href="../../%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CMU15445/">CMU 15-445</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>DM</code></strong></td>
+<td style="text-align: left;">Data Mining</td>
+<td style="text-align: left;">数据挖掘</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: left;"><a href="../../%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA/CMU-PracticalDS/">CMU 15-388</a> · <a href="../../%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/CS170-BigDataAlgo/">CS170 / 海量数据算法</a> · <a href="../../%E5%9B%9E%E5%BD%92%E4%B8%8E%E7%BB%9F%E8%AE%A1%E5%BB%BA%E6%A8%A1/Time-Series/">时间序列</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>DP</code></strong></td>
+<td style="text-align: left;">Data Privacy, Security, Integrity, and Analysis for Security</td>
+<td style="text-align: left;">数据隐私、安全、完整性与安全分析</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;"><a href="../../%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/Data102/">UCB Data 102</a>（差分隐私） · <a href="../UC-Berkeley/">UC Berkeley HCE</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ML</code></strong></td>
+<td style="text-align: left;">Machine Learning</td>
+<td style="text-align: left;">机器学习</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;"><a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/ISLP/">ISLP</a> · <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CS189/">UCB CS189</a> · <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CS229/">Stanford CS229</a> · <a href="../../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/D2L/">D2L</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>PR</code></strong></td>
+<td style="text-align: left;">Professionalism</td>
+<td style="text-align: left;">职业素养与伦理责任</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: left;"><a href="../UC-Berkeley/">UC Berkeley HCE</a> · <a href="../NASEM-ASA-PCMI/">NASEM 数据科学家誓言</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>PDA</code></strong></td>
+<td style="text-align: left;">Programming, Data Structures, and Algorithms</td>
+<td style="text-align: left;">程序设计、数据结构与算法</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: left;"><a href="../../%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/CS61A/">UCB CS61A</a> · <a href="../../%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/CS61B/">UCB CS61B</a> · <a href="../../%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/Numerical-Analysis/">数值线性代数</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>SDM</code></strong></td>
+<td style="text-align: left;">Software Development and Maintenance</td>
+<td style="text-align: left;">软件开发与维护</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;"><a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Git/">Git &amp; GitHub</a> · <a href="../../%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/MIT6031/">MIT 6.031</a> · <a href="../../%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Data-SWE-Reproducibility/">可复现数据科学软件工程</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="32-t1-t2">3.2 各知识域完整子域列表与 <code>T1</code> / <code>T2</code> 边界<a class="headerlink" href="#32-t1-t2" title="Permanent link">&para;</a></h3>
+<p>切换下方选项卡可查阅全部 11 个知识域的官方原始子域定义与层级划分：</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:4"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><input id="__tabbed_2_3" name="__tabbed_2" type="radio" /><input id="__tabbed_2_4" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">编程、系统与软件工程 (CCF · PDA · SDM)</label><label for="__tabbed_2_2">数据治理与大规模系统 (DG · BDS)</label><label for="__tabbed_2_3">挖掘、机器学习与人工智能 (DM · ML · AI)</label><label for="__tabbed_2_4">分析呈现、安全隐私与职业伦理 (AP · DP · PR)</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p><strong><code>CCF</code> — Computing and Computer Fundamentals（计算与计算机基础）</strong></p>
+<p>为学习者补齐计算机系统的底层常识，避免分析脚本违背内存层级、文件系统或网络传输的基本物理限制（参考 <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Shell/">Shell</a> 与 <a href="../../%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/Missing-Semester/">MIT Missing Semester</a>）。</p>
+<ul>
+<li><strong>官方完整子域（6 项）</strong>：<ol>
+<li><code>Basic computer architecture</code>（计算机体系结构基础：二进制与 IEEE 754 浮点数精度表示、CPU/GPU/TPU 异构硬件定位、寄存器—缓存—内存—磁盘存储层次）</li>
+<li><code>Storage systems fundamentals</code>（存储系统基础：磁盘与 SSD 物理特性、顺序读写与随机读写对大规模数据扫描的影响）</li>
+<li><code>Operating system basics</code>（操作系统基础：进程与线程、虚拟内存、命令行 Shell 环境、文件系统管理与权限控制）</li>
+<li><code>Networks</code>（计算机网络：TCP/IP 与 HTTP 协议栈基础、延迟与带宽限制、客户端—服务器与分布式通信开销）</li>
+<li><code>The Web and Web programming</code>（Web 与 Web 编程基础：HTML/DOM 结构、RESTful API 调用、JSON/XML 数据交换格式）</li>
+<li><code>Compilers and interpreters</code>（编译与解释机制：Python/R 等解释型语言与编译型语言的性能差异、即时编译 JIT 与底层 C/Fortran 向量化加速原理）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：<code>T1</code> 聚焦浮点数舍入误差、内存层级限制、命令行操作与 Web API/JSON 机制；<code>T2</code> 延伸至操作系统调度、底层并发与网络传输优化。</li>
+</ul>
+<hr />
+<p><strong><code>PDA</code> — Programming, Data Structures, and Algorithms（程序设计、数据结构与算法）</strong></p>
+<p>构成数据科学家的编程抽象与算法分析基础，并专门纳入了传统 CS 本科课表较容易淡化的<strong>数值计算（Numerical Computing）</strong>（参考 <a href="../../%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/CS50P/">Harvard CS50P</a>、<a href="../../%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8/CS61A/">UCB CS61A</a>、<a href="../../%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/CS61B/">CS61B</a>、<a href="../../%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95/CS170-BigDataAlgo/">CS170 / 海量数据算法</a> 及 <a href="../../%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/Numerical-Analysis/">数值线性代数与科学计算</a>）。</p>
+<ul>
+<li><strong>官方完整子域（6 项）</strong>：<ol>
+<li><code>Algorithmic thinking and problem solving</code>（算法思维与问题求解：问题分解、抽象建模、递归与迭代状态转换）</li>
+<li><code>Programming</code>（程序设计能力：至少熟练掌握一门主力数据分析语言如 <strong>Python</strong> 或 <strong>R</strong>，掌握函数式/面向对象范式、向量化编程 Vectorization、异常处理与科学计算库生态）</li>
+<li><code>Data structures</code>（核心数据结构：数组/张量、链表、栈与队列、哈希表/字典、树与堆、图结构 Graph，以及面向数据分析的 <strong>DataFrame / 表结构</strong>内存布局）</li>
+<li><code>Algorithms</code>（经典算法：排序与搜索、图遍历与最短路、动态规划与贪心策略基础、随机化算法与蒙特卡洛模拟）</li>
+<li><code>Basic complexity analysis</code>（基本复杂度分析：渐近符号大 <span class="arithmatex">\(O\)</span> 分析、时间与空间复杂度权衡、识别嵌套循环在百万级样本上的性能瓶颈）</li>
+<li><code>Numerical computing</code>（数值计算基础：矩阵向量运算库底层调用、数值稳定性与病态条件数 Conditioning、梯度下降与随机梯度下降 SGD 等数值优化算法的收敛特性）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：<code>T1</code> 要求扎实掌握 Python/R 编程与向量化操作、基础数据结构（含哈希表、树、图、DataFrame）、大 <span class="arithmatex">\(O\)</span> 复杂度直觉及数值优化常识；<code>T2</code> 深化高阶图算法、动态规划与数值线性代数细节。</li>
+</ul>
+<hr />
+<p><strong><code>SDM</code> — Software Development and Maintenance（软件开发与维护）</strong></p>
+<p>针对初学者停留在“一次性混乱 Notebook 脚本”的普遍痛点，将可复现性、模块化设计与自动化测试引入数据科学工作流（参考 <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Git/">Git &amp; GitHub</a>、<a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Python%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86/">Python 环境管理</a>、<a href="../../%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/MIT6031/">MIT 6.031</a> 与 <a href="../../%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Data-SWE-Reproducibility/">可复现数据科学软件工程</a>）。</p>
+<ul>
+<li><strong>官方完整子域（2 大板块）</strong>：<ol>
+<li><code>Software design and development</code>（软件设计与开发：<strong>版本控制 Git</strong>、模块化封装与 API 设计、编码规范与文档化、虚拟环境与容器化依赖管理 Containerization/Environments、可复现分析流水线构建、生产环境模型部署与持续集成 CI/CD / MLOps 初阶）</li>
+<li><code>Software testing</code>（软件与数据测试：单元测试 Unit Testing、集成测试、<strong>面向数据管道的断言与数据模式校验 Data Validation/Schema Testing</strong>、边界条件测试与调试技术）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：<code>T1</code> 强制要求掌握 Git 版本控制、模块化可维护代码、环境依赖复现以及基础单元/数据校验测试；<code>T2</code> 扩展至多人协作开发流程、容器化部署与持续集成维护。</li>
+</ul>
+</div>
+<div class="tabbed-block">
+<p><strong><code>DG</code>（草案亦称 <code>DAMG</code>）— Data Acquisition, Management, and Governance（数据采集、管理与治理）</strong></p>
+<p>覆盖数据从采集、抽取清洗、建模存储到合规留存的全生命周期工程与制度规范，是连接原始数据源与下游建模分析的关键衔接环节（参考 <a href="../../%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/Data101/">UCB Data 101</a>、<a href="../../%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CS186/">UCB CS186</a> 与 <a href="../../%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CMU15445/">CMU 15-445</a>）。</p>
+<ul>
+<li><strong>官方完整子域（4 大板块）</strong>：<ol>
+<li><code>Data acquisition</code>（数据采集：API 抓取、网页爬虫、传感器/日志流摄入、抽样获取及采集过程中的授权与偏差识别）</li>
+<li><code>Information extraction and data transformation</code>（信息抽取与数据转换：数据清洗 Wrangling、脏数据修复、缺失值与异常值处理、实体对齐、多源异构数据融合 ETL/ELT、数据压缩与规约）</li>
+<li><code>Data management and storage models</code>（数据管理与存储模型：关系型数据库理论、实体关系建模、熟练编写 <strong>SQL</strong> 查询与理解索引优化、事务 ACID、数据仓库 OLAP，以及半结构化/非结构化 NoSQL 存储选型）</li>
+<li><code>Data governance</code>（数据治理：元数据管理 Metadata、数据血缘与溯源 Data Provenance、数据质量审计标准、主数据管理、数据托管责任 Stewardship 与生命周期留存合规）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：<code>T1</code> 强制要求掌握关系型数据库与 SQL、多格式数据采集清洗以及数据溯源意识；<code>T2</code> 深入数据库索引与查询优化、多范式 NoSQL 架构与组织级数据治理策略。</li>
+</ul>
+<hr />
+<p><strong><code>BDS</code> — Big Data Systems（大数据系统）</strong></p>
+<p>解决数据规模（Volume）、流速（Velocity）与异构性（Variety）超出单机内存和存储上限时的分布式架构、云计算与并行处理问题（参考 <a href="../../%E5%B9%B6%E8%A1%8C%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E6%95%B0%E6%8D%AE%E7%B3%BB%E7%BB%9F/MIT65840/">MIT 6.5840</a>、<a href="../../%E5%B9%B6%E8%A1%8C%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E6%95%B0%E6%8D%AE%E7%B3%BB%E7%BB%9F/Modern-Data-Systems/">现代大规模数据栈</a> 与 <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Docker/">Docker 容器基础</a>）。</p>
+<ul>
+<li><strong>官方完整子域（9 项）</strong>：<ol>
+<li><code>Problems of scale</code>（规模化问题：大数据的多维特征、单机 I/O 与内存瓶颈、扩展性 Scalability 度量）</li>
+<li><code>Big data computing architectures</code>（大数据计算架构：集群架构、共享内存与无共享架构 Shared-nothing、Lambda/Kappa 架构理念）</li>
+<li><code>Parallel computing frameworks</code>（并行计算框架：MapReduce 编程模型、Apache Spark 与数据流图执行引擎）</li>
+<li><code>Distributed data storage</code>（分布式数据存储：HDFS 等分布式文件系统、对象存储、分布式键值/列族/文档存储的分片与副本一致性）</li>
+<li><code>Parallel programming</code>（并行编程：并发控制、数据并行与任务并行、同步开销与死锁规避）</li>
+<li><code>Techniques for Big Data applications</code>（大数据应用技术：流式计算 Stream Processing、近似/草图算法 Sketching、图并行处理）</li>
+<li><code>Cloud computing</code>（云计算：IaaS/PaaS/SaaS 模式、虚拟化与容器化基础、弹性资源调度与云端成本权衡）</li>
+<li><code>Complexity theory</code>（规模化复杂度理论：分布式通信复杂度、Amdahl 定律与 Gustafson 定律）</li>
+<li><code>Software support for Big Data applications</code>（大数据生态软件支撑：工作流编排、集群资源管理与消息队列生态）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：<code>T1</code> 要求理解从单机到分布式的瓶颈演进、云计算与分布式存储基本原理及 MapReduce/Spark 级并行抽象；<code>T2</code> 要求在云平台或集群框架上动手编写与调优分布式数据处理流水线。</li>
+</ul>
+</div>
+<div class="tabbed-block">
+<p><strong><code>DM</code> — Data Mining（数据挖掘）</strong></p>
+<p>源自 KDD（数据库中的知识发现）传统，聚焦在大规模结构化与非结构化（文本、Web、时间序列）数据集中高效发现模式、关联、聚类与异常的算法体系（参考 <a href="../../%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA/CMU-PracticalDS/">CMU 15-388</a>、<a href="../../%E5%9B%9E%E5%BD%92%E4%B8%8E%E7%BB%9F%E8%AE%A1%E5%BB%BA%E6%A8%A1/Time-Series/">时间序列分析</a> 与 <a href="../../%E5%9B%BE%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E7%BD%91%E7%BB%9C%E5%88%86%E6%9E%90/CS224W/">图数据科学</a>）。</p>
+<ul>
+<li><strong>官方完整子域（10 项）</strong>：<ol>
+<li><code>Proximity measurement</code>（邻近度与相似性度量：欧氏距离、曼哈顿距离、余弦相似度、Jaccard 系数、编辑距离及高维空间距离退化问题）</li>
+<li><code>Data preparation</code>（面向挖掘的数据准备：特征缩放、离散化、维度约简 PCA/SVD、特征选择与不平衡数据处理）</li>
+<li><code>Information extraction</code>（非结构化信息抽取：命名实体识别、关系抽取与结构化转换）</li>
+<li><code>Cluster analysis</code>（聚类分析：划分式 K-Means、层次聚类、基于密度的 DBSCAN 及聚类有效性内部/外部评估指标）</li>
+<li><code>Classification and regression</code>（分类与回归挖掘应用：决策树、近邻法、规则分类器在大规模表格数据上的应用）</li>
+<li><code>Pattern mining</code>（频繁模式与关联规则挖掘：Apriori、FP-Growth、支持度/置信度/提升度评估与序列模式挖掘）</li>
+<li><code>Outlier detection</code>（异常与离群点检测：统计方法、基于距离或密度的局部离群因子 LOF、欺诈与故障检测场景）</li>
+<li><code>Time series data</code>（时间序列数据挖掘：趋势与季节性分解、子序列相似性匹配 DTW、时序预测与变点检测）</li>
+<li><code>Mining web data</code>（Web 数据挖掘：超链接图结构分析如 PageRank、Web 内容与用户行为日志挖掘）</li>
+<li><code>Information retrieval</code>（信息检索：倒排索引、TF-IDF、BM25、词向量表示与检索评价指标 Precision/Recall/NDCG）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：<code>T1</code> 覆盖相似性度量、数据预处理与降维、核心聚类与频繁模式挖掘、离群点检测基础；<code>T2</code> 扩展至信息检索、Web/网络图挖掘、复杂时间序列分析与文本信息抽取。</li>
+</ul>
+<hr />
+<p><strong><code>ML</code> — Machine Learning（机器学习）</strong></p>
+<p>构建从经验数据中自动优化性能的预测与表征模型，涵盖模型族谱、损失函数与优化求解、样本外泛化评估及偏差—方差权衡（参考 <a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/ISLP/">ISLP</a>、<a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CS189/">UCB CS189</a>、<a href="../../%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CS229/">Stanford CS229</a>、<a href="../../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/D2L/">D2L</a> 与 <a href="../../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS182/">UCB CS182</a>）。</p>
+<ul>
+<li><strong>官方完整子域（5 项）</strong>：<ol>
+<li><code>General</code>（机器学习通论：任务形式化、训练集/验证集/测试集严格划分、交叉验证、过拟合与欠拟合、偏差—方差权衡 Bias-Variance Tradeoff、正则化、特征工程、超参数调优、模型可解释性与部署监控）</li>
+<li><code>Supervised learning</code>（监督学习：线性与逻辑回归、决策树、随机森林与梯度提升树 GBDT、支持向量机 SVM、朴素贝叶斯、多分类与回归评价指标体系 ROC-AUC/PR/F1/RMSE）</li>
+<li><code>Unsupervised learning</code>（无监督学习：表示学习、主成分分析与流形降维如 t-SNE/UMAP、生成式密度估计与混合模型 GMM）</li>
+<li><code>Mixed methods</code>（混合与拓展学习范式：半监督学习 Semi-supervised、自监督学习、强化学习 Reinforcement Learning 基础概念、集成学习 Ensemble Methods 与迁移学习 Transfer Learning）</li>
+<li><code>Deep learning</code>（深度学习：多层感知机与反向传播机制、卷积神经网络 CNN、循环网络与注意力/Transformer 架构基础、预训练表征微调与 GPU 训练实践）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：<code>T1</code> 重在夯实机器学习方法论总纲（防范数据泄漏、交叉验证、偏差—方差诊断、指标选型）与经典监督/无监督模型应用；<code>T2</code> 深入集成方法、深度学习核心架构、强化学习与迁移微调。</li>
+</ul>
+<hr />
+<p><strong><code>AI</code> — Artificial Intelligence（人工智能）</strong></p>
+<p>报告刻意将 <code>AI</code> 与 <code>ML</code> 拆分为两个独立知识域，强调数据科学家除统计学习与曲线拟合外，还需了解广义人工智能中的符号知识表示、逻辑与概率推理以及智能体（Agents）范式（参考 <a href="../../%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B/CS224N/">Stanford CS224N</a>、<a href="../../%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E4%B8%8E%E5%BA%8F%E5%88%97%E5%86%B3%E7%AD%96/CS285/">UCB CS285</a> 与 <a href="../../%E8%B4%9D%E5%8F%B6%E6%96%AF%E7%BB%9F%E8%AE%A1/Aalto-BDA3/">贝叶斯统计</a>）。</p>
+<ul>
+<li><strong>官方完整子域（3 项）</strong>：<ol>
+<li><code>General</code>（人工智能通论：AI 历史演进、图灵测试与理性智能体 Agents、搜索策略、规划、NLP 与计算机视觉高层概览、AI 能力边界与伦理影响）</li>
+<li><code>Knowledge representation and reasoning – logic based</code>（基于逻辑的知识表示与推理：命题逻辑、一阶谓词逻辑、本体论 Ontologies、知识图谱与语义网络基础）</li>
+<li><code>Knowledge representation and reasoning – probability based</code>（基于概率的知识表示与推理：不确定性下的推理、贝叶斯网络、马尔可夫模型与决策网络）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：<code>T1</code> 侧重理解广义 AI 范畴、智能体基本概念、基于概率的不确定性推理入门以及判断何时适宜或不适宜引入 AI 系统；<code>T2</code> 涵盖逻辑知识表示、本体/知识图谱与复杂概率推理模型。</li>
+</ul>
+</div>
+<div class="tabbed-block">
+<p><strong><code>AP</code> — Analysis and Presentation（分析与呈现）</strong></p>
+<p>连接底层计算/统计结果与人类认知决策，融合探索性数据分析（EDA）、视觉感知原则、人机交互（HCI）与数据叙事（参考 <a href="../../%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96/UWCSE442/">UW CSE 442</a>、<a href="../../%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96/MIT6859/">MIT 6.C85 / 6.859</a> 与 <a href="../../%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA/Data100/">UCB Data 100</a>）。</p>
+<ul>
+<li><strong>官方完整子域（5 项）</strong>：<ol>
+<li><code>Foundational considerations</code>（基础考量：人类视觉感知规律、认知偏误、分析问题界定、图表诚信与反误导原则）</li>
+<li><code>Visualization</code>（数据可视化：静态与动态视觉编码、高维/时空/网络数据可视化方法、主流绘图编程库实践）</li>
+<li><code>User-centered design</code>（以用户为中心的设计：受众画像、利益相关者需求分析、无障碍可访问性 Accessibility）</li>
+<li><code>Interaction design</code>（交互设计：缩放、过滤、联动刷选 Brushing &amp; Linking 等交互式探索机制）</li>
+<li><code>Interface design and development</code>（界面设计与开发：构建交互式仪表盘 Dashboard、Web 可视化组件与叙事报告产品）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：<code>T1</code> 要求掌握探索性图表编程、基本视觉编码准则、识别误导性图形以及面向非技术受众的清晰表达；<code>T2</code> 进阶到基于 HCI 原则构建交互式可视化界面与仪表盘系统。</li>
+</ul>
+<hr />
+<p><strong><code>DP</code> — Data Privacy, Security, Integrity, and Analysis for Security（数据隐私、安全、完整性与安全分析）</strong></p>
+<p>将“保护数据资产免受泄露与篡改（Security &amp; Privacy for Data）”和“运用数据科学方法开展安全检测（Data Science for Security）”合并为一个一级知识域，与 <code>ML</code>、<code>BDS</code> 并列（差分隐私部分可参考 <a href="../../%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/Data102/">UCB Data 102</a>）。</p>
+<ul>
+<li><strong>官方完整子域（4 项）</strong>：<ol>
+<li><code>Data privacy</code>（数据隐私：个人身份信息 PII 界定、重识别攻击风险 Re-identification、<span class="arithmatex">\(k\)</span>-匿名与 <span class="arithmatex">\(l\)</span>-多样性、<strong>差分隐私 Differential Privacy</strong> 基本思想，以及 GDPR/CCPA 等隐私法规框架）</li>
+<li><code>Data security</code>（数据安全：机密性/完整性/可用性 CIA 三元组、静态与传输中加密基础、基于角色的访问控制 RBAC、SQL 注入等常见数据接口安全防护）</li>
+<li><code>Data integrity</code>（数据完整性：物理与逻辑完整性校验、哈希校验和、数据投毒攻击 Data Poisoning 防范、防篡改审计日志）</li>
+<li><code>Analysis for security</code>（面向安全的数据分析：利用统计与机器学习开展入侵检测、恶意流量识别，以及模型自身的对抗鲁棒性 Adversarial Robustness 与可解释性要求）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：<code>T1</code> 要求理解重识别风险（简单删去姓名或证件号并不等于匿名化）、主要隐私法规框架、基础访问控制与数据完整性校验；<code>T2</code> 延伸至差分隐私机制、对抗样本与数据投毒防护及安全异常分析。</li>
+</ul>
+<hr />
+<p><strong><code>PR</code> — Professionalism（职业素养与伦理责任）</strong></p>
+<p>确立数据科学作为一项影响公共与个体福祉的专业实践（Profession）所必需的伦理自觉、法律边界、经济意识与沟通规范（可对照 <a href="../UC-Berkeley/">UC Berkeley HCE</a> 与 <a href="../NASEM-ASA-PCMI/">NASEM 伦理支柱</a>）。</p>
+<ul>
+<li><strong>官方完整子域（9 项）</strong>：<ol>
+<li><code>Continuing professional development</code>（持续职业发展：跟进技术演进、参与开源社区与专业学会、保持终身学习）</li>
+<li><code>Communication</code>（专业沟通：技术文档撰写、口头汇报、针对跨学科受众调整表达颗粒度、如实交代不确定性与方法局限）</li>
+<li><code>Teamwork</code>（团队协作：跨背景团队分工、代码与分析评审 Peer Review、分歧协商）</li>
+<li><code>Economic considerations</code>（经济与商业考量：数据项目成本收益评估 ROI、算力与存储成本意识、数据资产价值判断）</li>
+<li><code>Privacy and confidentiality</code>（隐私与保密职业义务：受托数据保管伦理、知情同意 Informed Consent、保密协议 NDA 执行）</li>
+<li><code>Ethical issues</code>（核心伦理议题：<strong>算法偏见与公平性 Algorithmic Bias &amp; Fairness</strong>、历史偏见放大效应、自动化决策的透明度与问责制 Accountability、ACM 伦理守则应用）</li>
+<li><code>Legal considerations</code>（法律合规：跨境数据流动管辖权、反歧视法规、医疗 HIPAA 与金融信贷等行业监管要求）</li>
+<li><code>Intellectual property</code>（知识产权：数据集版权与数据库权利、开源软件协议 GPL/MIT/Apache、爬虫合规边界与专利常识）</li>
+<li><code>On automation</code>（关于自动化的社会反思：AI 与自动化对劳动力市场、社会公平及人类决策自主权的影响）</li>
+</ol>
+</li>
+<li><strong>层级焦点</strong>：绝大多数子域均包含高权重 <code>T1</code> 要求。报告明确指出，伦理、公平性与专业沟通不应压缩到毕业前的一门孤立课程中，而应持续嵌入各阶段的真实数据项目。</li>
+</ul>
+</div>
+</div>
+</div>
+<hr />
+<h2 id="_2">四、 隐含前提与“计算视角”的边界审视<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>初次翻阅 ACM-DS2021 时，不少读者会疑惑：为何 11 个知识域里没有单独设立微积分、线性代数或数理统计？实际上，报告在 Chapter 2 与 Chapter 3 中已明确说明，这 11 个知识域只涵盖<strong>计算部分的精确切片</strong>，完整的本科数据科学学位必须同时依托另外两大并列支柱：</p>
+<ol>
+<li><strong>数学与统计学基础（Mathematics and Statistics Foundations）</strong>：<ul>
+<li><strong>微积分</strong>：单变量与多变量微积分（偏导数、梯度、链式法则、多重积分），服务于连续概率分布与连续优化（参考 <a href="../../%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MIT-Calculus/">MIT 18.01 / 18.02</a>）；</li>
+<li><strong>线性代数</strong>：向量空间、矩阵运算、正交投影、特征分解与奇异值分解（SVD），支撑高维数据表征、PCA 与深度学习运算（参考 <a href="../../%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MIT1806/">MIT 18.06</a> 与 <a href="../../%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/MIT18065/">MIT 18.065</a>）；</li>
+<li><strong>离散数学</strong>：集合论、形式逻辑、组合计数与图论基础，支撑算法分析、关系代数与网络建模（参考 <a href="../../%E6%95%B0%E5%AD%A6%E8%BF%9B%E9%98%B6/CS70/">UCB CS70</a>）；</li>
+<li><strong>概率论与统计学</strong>：随机变量与分布族、抽样分布与极限定理、参数估计与置信区间、假设检验与多重检验校正、贝叶斯推断、实验设计与广义线性回归（参考 <a href="../../%E6%A6%82%E7%8E%87%E8%AE%BA/Stat110/">Harvard Stat 110</a>、<a href="../../%E6%A6%82%E7%8E%87%E8%AE%BA/Data140/">UCB Data 140</a> 与 <a href="../../%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/MIT18650/">MIT 18.650</a>）。</li>
+</ul>
+</li>
+<li><strong>领域情境融合（Domain Context / "Data Science in Context"）</strong>：脱离具体应用领域的数据分析容易流于空洞的算子演练。完整培养方案须在至少一个实质性伙伴学科（如生物医学、经济学、地球科学、公共政策或数字人文）中开展从问题界定到结论落地的全流程实践（参考本站 <a href="../../DS%E5%AD%A6%E4%B9%A0%E8%A7%84%E5%88%92/#33">领域数据科学</a> 入口）。</li>
+</ol>
+<p>从方法论立场上看，ACM-DS2021 明确反对三种常见倾向：其一，反对仅停留在 <code>scikit-learn</code> 与 <code>pandas</code> API 调用的浅层速成观（为此单列 <code>CCF</code>、<code>PDA</code> 与 <code>SDM</code>）；其二，反对脱离脏数据、算力约束与受众界面的纯理论推演；其三，反对将安全、隐私与伦理视作事后补丁（为此将 <code>DP</code> 提升至与 <code>ML</code>、<code>BDS</code> 平级的一级知识域）。但作为计算机学会主导的标准，它也带有清晰的“计算视角”边界：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">审视维度</th>
+<th style="text-align: left;">ACM-DS2021 的主要优势（Strengths）</th>
+<th style="text-align: left;">“计算视角”的相对局限（Limitations）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>工程落地与可扩展性</strong></td>
+<td style="text-align: left;">覆盖全面，从内存层级、SQL 优化、Git 与单元测试一直延伸到分布式存储与云计算（<code>CCF</code> + <code>DG</code> + <code>SDM</code> + <code>BDS</code>），契合工业界对管道可维护与规模化运行的实际要求。</td>
+<td style="text-align: left;">若课程设计者照单全收，容易偏向工具架构而弱化对数据生成机理的追问，且过多底层系统课会挤压本科阶段的学分空间。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>建模与推断视角</strong></td>
+<td style="text-align: left;">将 <code>AI</code>、<code>ML</code>、<code>DM</code> 拆解细致，完整覆盖从关联挖掘、树模型到深度学习与知识推理的计算方法谱系。</td>
+<td style="text-align: left;">统计推断与因果思维相对居于次席。对观测数据中的混杂偏差（Confounding）、因果识别、实验设计、抽样偏差与不确定性量化，深度明显不及 <a href="../NASEM-ASA-PCMI/">NASEM (2018) / ASA-PCMI (2017)</a>。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>可视化与隐私安全</strong></td>
+<td style="text-align: left;">将人机交互（HCI / User-centered design）引入 <code>AP</code>，并将差分隐私、数据完整性与对抗鲁棒性纳入 <code>DP</code>，视野明显超出传统统计学课表。</td>
+<td style="text-align: left;">对科学元分析与全流程稳定性检验（如 <a href="../Donoho-Foundations/">Donoho <code>GDS6</code> 与郁彬 PCS 框架</a>）等科学哲学议题着墨较少。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_3">五、 对自学者的直接参考<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>将这份标准转化为个人自学决策时，可以从以下三个方面加以利用：</p>
+<ol>
+<li><strong>用 <code>Tier 1</code> 划定前期计算底线，减少过早追逐 <code>Tier 2 / Elective</code> 带来的焦虑</strong>：不少初学者在尚未掌握 SQL 窗口查询、Git 版本管理、浮点数精度陷阱、复杂度估算与数据泄漏排查时，便急于折腾分布式集群运维或复杂大模型训练。对照 ACM-DS2021 的分层逻辑，更稳妥的顺序是先把 <code>T1</code> 基本功打牢——即 Python/R 向量化编程与核心数据结构（<code>PDA</code>）、关系型数据库与脏数据清洗（<code>DG</code>）、Git 与模块测试（<code>SDM</code>）、机器学习严格验证纪律（<code>ML-General</code>）、反误导可视化（<code>AP</code>）以及隐私与伦理底线（<code>DP</code>/<code>PR</code>），这些内容已基本对应 <a href="../../DS%E5%AD%A6%E4%B9%A0%E8%A7%84%E5%88%92/">DS 学习规划中的最小共识基础</a>；分布式大数据框架（<code>BDS</code>）与前沿深度架构则可留在第二阶段按需切入。</li>
+<li><strong>把 <code>Dispositions</code> 与 <code>SDM</code> 落实为个人项目的自检清单</strong>：自学阶段往往不缺课程视频，但容易缺少工程化与严谨性训练。可以在每个个人实战项目（配合 <a href="../../%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Data-SWE-Reproducibility/">可复现数据科学软件工程</a>）中固定加入几项硬检查：记录原始数据来源与清洗规则、核查缺失值机制、为关键转换函数补写单元测试或数据模式断言、使用 <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Python%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86/">uv / Conda</a> 或 <a href="../../%E5%BF%85%E5%AD%A6%E5%B7%A5%E5%85%B7/Docker/">Docker</a> 锁定运行环境，并在分析报告末尾如实写出数据偏差与结论适用边界。</li>
+<li><strong>搭配统计与因果课程补齐短板</strong>：完全沿着 ACM-DS2021 路线学习，能够建立扎实的数据工程与机器学习工程能力，但在抽样设计、假设检验、混杂控制与因果推断方面仍有明显留白。建议在补齐计算基础的同时，对照 <a href="../NASEM-ASA-PCMI/">NASEM &amp; ASA-PCMI 指南</a> 安排 <a href="../../%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/MIT18650/">数理统计</a>、<a href="../../%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/Data102/">UCB Data 102</a> 或 <a href="../../%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1/Causal-Inference/">因果推断专题</a>，使工程实现与统计推断彼此平衡。</li>
+</ol>
+<hr />
+<h2 id="_4">六、 文献引用与精读导航<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>主报告引用</strong>：Andrea Danyluk and Paul Leidig (Co-Chairs), <em>Computing Competencies for Undergraduate Data Science Curricula</em>, ACM Data Science Task Force, Association for Computing Machinery (ACM), New York, NY, USA, January 2021. DOI: <a href="https://doi.org/10.1145/3453538">https://doi.org/10.1145/3453538</a></li>
+<li><strong>上位胜任力母标准</strong>：CC2020 Task Force, <em>Computing Curricula 2020: Paradigms for Global Computing Education</em>, ACM and IEEE Computer Society, December 2020. DOI: <a href="https://doi.org/10.1145/3467967">https://doi.org/10.1145/3467967</a>（理解 <code>K + S + D</code> 框架与 11 项 Dispositions 的理论源头）</li>
+<li><strong>原报告精读建议</strong>：若时间有限，建议优先阅读原版 PDF 的 <strong>Chapter 2 (<em>Context for Data Science Curricula</em>)</strong>、<strong>Chapter 3 (<em>Competencies: Structure and Use</em>)</strong> 以及 <strong>Chapter 4 (<em>Knowledge Areas and Competencies</em>)</strong> 的知识域总览表；<strong>Appendix A</strong> 则收录了不同类型高校如何将 11 个知识域映射为实际学期课表的具体案例。</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../ZJU-SJTU-NJU/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 浙大 · 上交 · 南大 (国内八校对比)">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                浙大 · 上交 · 南大 (国内八校对比)
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../NASEM-ASA-PCMI/" class="md-footer__link md-footer__link--next" aria-label="下一页: NASEM 国家科学院 &amp; ASA-PCMI 指南">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                NASEM 国家科学院 & ASA-PCMI 指南
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.path", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link", "content.action.edit"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
