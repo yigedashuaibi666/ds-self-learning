@@ -2,7 +2,7 @@
 
 ## 课程简介
 
-* **先修要求**：概率论、数理统计基础、Python 或 R 编程
+* **先修要求**：[概率论](../概率论/Data140.md)、[数理统计基础](./MIT18650.md)、[Python](../编程入门/CS61A.md) 或 `R` 编程
 * **编程语言 / 技术栈**：`R / Python (NumPy)`
 * **课程难度**：🌟🌟🌟
 * **预计学时**：45～60 小时
@@ -14,4 +14,6 @@
 
 ## 课程资源
 
+* **CMU 36-350: Statistical Computing（官方课程归档页，Fall 2022）**：<https://www.stat.cmu.edu/~arinaldo/Teaching/36350/F22/>
+* **CMU 36-750: Statistical Computing（研究生版官方课程主页）**：<https://gnovese.github.io/36-750/>
 * **北京大学李东风教授《统计计算》完整开源在线讲义**：<https://www.math.pku.edu.cn/teachers/lidf/docs/statcomp/html/_statcompbook/>

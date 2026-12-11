@@ -106,87 +106,127 @@ nav:
   - 核心课程:
     - 数理与优化基础:
       - 数学基础:
+        - '数学基础/index.md'
         - 'MIT 18.01/18.02: Calculus': '数学基础/MIT-Calculus.md'
         - 'MIT 18.06: Linear Algebra': '数学基础/MIT1806.md'
+        - 'Mathematics for Machine Learning (MML)': '数学基础/MML.md'
       - 概率论:
+        - '概率论/index.md'
         - 'Harvard Stat 110: Introduction to Probability': '概率论/Stat110.md'
         - 'UCB Data 140: Probability for Data Science': '概率论/Data140.md'
         - 'Stanford CS109: Probability for Computer Scientists': '概率论/CS109.md'
       - 数理统计:
+        - '数理统计/index.md'
         - 'MIT 18.650: Statistics for Applications': '数理统计/MIT18650.md'
         - 'UCB Stat 135: Concepts of Statistics': '数理统计/Stat135.md'
         - 'CMU 36-350 / PKU: Statistical Computing': '数理统计/Statistical-Computing.md'
       - 最优化与运筹:
+        - '最优化与运筹/index.md'
         - 'MIT 15.053 / Stanford MS&E 111: Optimization & OR': '最优化与运筹/MSE111-15053.md'
         - 'Stanford EE364A: Convex Optimization': '最优化与运筹/EE364A.md'
         - 'PKU 00130630: 最优化方法 (文再文团队)': '最优化与运筹/PKU-Optimization.md'
       - 数学进阶:
+        - '数学进阶/index.md'
         - 'MIT 18.065: Matrix Methods in Data Analysis': '数学进阶/MIT18065.md'
         - 'UCB CS70: Discrete Math and Probability Theory': '数学进阶/CS70.md'
         - 'MIT 18.330 / 数值线性代数与科学计算': '数学进阶/Numerical-Analysis.md'
         - '应用随机过程与信息论基础': '数学进阶/Stochastic-Information.md'
     - 计算与数据系统:
       - 编程入门:
-        - 'MIT-Missing-Semester': '编程入门/Missing-Semester.md'
+        - '编程入门/index.md'
         - 'Harvard CS50P: Programming with Python': '编程入门/CS50P.md'
         - 'UCB CS61A: Structure and Interpretation of Computer Programs': '编程入门/CS61A.md'
+        - 'MIT-Missing-Semester': '编程入门/Missing-Semester.md'
       - 数据科学导论:
+        - '数据科学导论/index.md'
         - 'UCB Data 8: Foundations of Data Science': '数据科学导论/Data8.md'
         - 'UCB Data 100: Principles and Techniques of Data Science': '数据科学导论/Data100.md'
         - 'CMU 15-388: Practical Data Science': '数据科学导论/CMU-PracticalDS.md'
       - 数据结构与算法:
+        - '数据结构与算法/index.md'
         - 'UCB CS61B: Data Structures': '数据结构与算法/CS61B.md'
         - 'Coursera: Algorithms I & II (Princeton)': '数据结构与算法/Princeton-Algo.md'
         - 'UCB CS170 / 海量数据算法 (Sketching & LSH)': '数据结构与算法/CS170-BigDataAlgo.md'
       - 软件工程:
+        - '软件工程/index.md'
         - 'MIT 6.031: Software Construction': '软件工程/MIT6031.md'
         - 'Harvard AC 207 / 可复现数据科学软件工程': '软件工程/Data-SWE-Reproducibility.md'
       - 数据库系统:
+        - '数据库系统/index.md'
         - 'UCB Data 101: Data Engineering': '数据库系统/Data101.md'
         - 'UCB CS186: Introduction to Database Systems': '数据库系统/CS186.md'
         - 'CMU 15-445: Database Systems': '数据库系统/CMU15445.md'
       - 并行与分布式数据系统:
+        - '并行与分布式数据系统/index.md'
         - 'MIT 6.5840: Distributed Systems': '并行与分布式数据系统/MIT65840.md'
         - '现代大规模数据栈 (DuckDB / Polars / Spark / Ray)': '并行与分布式数据系统/Modern-Data-Systems.md'
     - 统计建模与因果:
       - 数据可视化:
+        - '数据可视化/index.md'
         - 'UW CSE 442: Data Visualization': '数据可视化/UWCSE442.md'
         - 'MIT 6.C85 / 6.859: Interactive Data Visualization': '数据可视化/MIT6859.md'
+        - '统计图形与图形语法 (CMU 36-315 / Wilke)': '数据可视化/Statistical-Graphics.md'
       - 回归与统计建模:
+        - '回归与统计建模/index.md'
         - 'Stanford STATS 191: Introduction to Applied Statistics': '回归与统计建模/STATS191.md'
         - 'CMU 36-401 & 36-402: Modern Regression & Advanced Data Analysis': '回归与统计建模/CMU36401-402.md'
         - 'UCB Stat 153 / FPP3: Time Series Analysis': '回归与统计建模/Time-Series.md'
       - 贝叶斯统计:
+        - '贝叶斯统计/index.md'
         - 'Statistical Rethinking (Richard McElreath)': '贝叶斯统计/Statistical-Rethinking.md'
         - 'Aalto CS-E5710: Bayesian Data Analysis (BDA3)': '贝叶斯统计/Aalto-BDA3.md'
       - 因果推断与实验设计:
+        - '因果推断与实验设计/index.md'
         - 'UCB Data 102: Data, Inference, and Decisions': '因果推断与实验设计/Data102.md'
         - 'UCB Stat 156 / Brady Neal: Causal Inference': '因果推断与实验设计/Causal-Inference.md'
         - '在线对照实验与 A/B Testing 专题': '因果推断与实验设计/AB-Testing.md'
+        - '抽样调查与经典实验设计 (STAT 503/506 & Stat 152/158)': '因果推断与实验设计/Sampling-DOE.md'
+      - 数据伦理、隐私与可解释性:
+        - '数据伦理与隐私/index.md'
+        - 'UCB Data 104: Human Contexts and Ethics of Data': '数据伦理与隐私/Data104.md'
+        - 'NYU DS-UA 202: Responsible Data Science': '数据伦理与隐私/NYU-RDS.md'
+        - 'Harvard CS 208: Applied Privacy for Data Science': '数据伦理与隐私/Harvard-CS208.md'
     - 机器学习与人工智能:
       - 机器学习:
+        - '机器学习/index.md'
         - 'Stanford STATS 202 / ISLP: Statistical Learning': '机器学习/ISLP.md'
         - 'Stanford CS229: Machine Learning': '机器学习/CS229.md'
+        - 'CMU 10-301 / 10-601: Introduction to Machine Learning': '机器学习/CMU10301.md'
         - 'UCB CS189: Introduction to Machine Learning': '机器学习/CS189.md'
       - 深度学习:
+        - '深度学习/index.md'
         - 'UMich EECS 498-007: Deep Learning for Computer Vision': '深度学习/EECS498.md'
         - 'Dive into Deep Learning (动手学深度学习 D2L)': '深度学习/D2L.md'
         - 'UCB CS182: Deep Neural Networks': '深度学习/CS182.md'
       - 自然语言处理与大模型:
+        - '自然语言处理与大模型/index.md'
         - 'Stanford CS224N: NLP with Deep Learning': '自然语言处理与大模型/CS224N.md'
         - 'Stanford CS336: Language Modeling from Scratch': '自然语言处理与大模型/CS336.md'
         - 'LLM 评测、RAG 与 Data-Centric AI': '自然语言处理与大模型/LLM-Data-Engineering.md'
       - 计算机视觉与生成模型:
+        - '计算机视觉与生成模型/index.md'
         - 'Stanford CS231N: Deep Learning for Computer Vision': '计算机视觉与生成模型/CS231N.md'
         - 'Stanford CS236: Deep Generative Models': '计算机视觉与生成模型/CS236.md'
+        - 'MIT 6.S184: Flow Matching and Diffusion Models': '计算机视觉与生成模型/MIT6S184.md'
       - 图数据科学与网络分析:
+        - '图数据科学与网络分析/index.md'
         - 'Stanford CS224W: Machine Learning with Graphs': '图数据科学与网络分析/CS224W.md'
         - 'Network Science (复杂网络科学)': '图数据科学与网络分析/Network-Science.md'
+        - 'Cornell INFO 2040: Networks, Crowds, and Markets': '图数据科学与网络分析/INFO2040.md'
       - 强化学习与序列决策:
+        - '强化学习与序列决策/index.md'
+        - 'UCL / DeepMind: David Silver RL & Sutton-Barto': '强化学习与序列决策/David-Silver-RL.md'
         - 'UCB CS285: Deep Reinforcement Learning': '强化学习与序列决策/CS285.md'
         - 'Multi-Armed Bandits & Online Decision Making': '强化学习与序列决策/Bandits.md'
+      - 数据挖掘、信息检索与推荐系统:
+        - '数据挖掘与信息检索/index.md'
+        - 'Stanford CS246: Mining Massive Data Sets': '数据挖掘与信息检索/CS246.md'
+        - 'Stanford CS276: Information Retrieval and Web Search': '数据挖掘与信息检索/CS276.md'
+        - '推荐系统专题 (UMN LensKit & Personalized ML)': '数据挖掘与信息检索/RecSys.md'
       - 机器学习系统:
+        - '机器学习系统/index.md'
         - 'CMU 10-414 / 714: Deep Learning Systems': '机器学习系统/CMU10414.md'
+        - 'Stanford CS329S: Machine Learning Systems Design': '机器学习系统/CS329S.md'
         - 'Full Stack Deep Learning & MLOps': '机器学习系统/FSDL.md'
 
   - 领域数据科学:
@@ -201,6 +241,7 @@ nav:
 
   - 工具与书单:
     - 必学工具:
+      - '必学工具/index.md'
       - '检索一手资料与网络环境': '必学工具/检索与网络.md'
       - 'Shell 与命令行工作流': '必学工具/Shell.md'
       - 'Git 与 GitHub': '必学工具/Git.md'

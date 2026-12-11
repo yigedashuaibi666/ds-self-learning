@@ -2,7 +2,7 @@
 
 ## 课程简介
 
-* **先修要求**：多元微积分、线性代数、概率论 (Data 140 / Stat 134)
+* **先修要求**：[多元微积分](../数学基础/MIT-Calculus.md)、[线性代数](../数学基础/MIT1806.md)、概率论（[UCB Data 140](../概率论/Data140.md) / Stat 134）
 * **编程语言 / 技术栈**：`R / Python`
 * **课程难度**：🌟🌟🌟
 * **预计学时**：55～70 小时
@@ -14,4 +14,5 @@
 
 ## 课程资源
 
-* **All of Statistics (Larry Wasserman 现代统计速通经典配套参考)**：<https://www.stat.cmu.edu/~larry/all-of-statistics/>
+* **UCB Stat 135 官方课程主页**：<https://stat135.berkeley.edu/>
+* **All of Statistics（Larry Wasserman 辅助参考教材）**：<https://www.stat.cmu.edu/~larry/all-of-statistics/>

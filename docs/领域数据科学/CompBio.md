@@ -2,7 +2,7 @@
 
 ## 课程简介
 
-* **先修要求**：算法与数据结构、概率统计（隐马尔可夫/多重检验）、Python/R
+* **先修要求**：[算法与数据结构](../数据结构与算法/CS61B.md)、[概率统计](../数理统计/MIT18650.md)（隐马尔可夫/多重检验）、`Python / R`
 * **编程语言 / 技术栈**：`Python / R (Bioconductor)`
 * **课程难度**：🌟🌟🌟🌟
 * **预计学时**：50～65 小时
@@ -14,5 +14,6 @@
 
 ## 课程资源
 
-* **MIT 6.047 Computational Biology: Genomes, Networks, Evolution (公开视频与免费教材)**：<https://stellar.mit.edu/S/course/6/fa21/6.047/>
+* **MIT 6.047: Computational Biology: Genomes, Networks, Evolution（MIT OCW 公开课，Fall 2015）**：<https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/>
+* **MIT 6.047 课程官方主页（Manolis Kellis 课题组）**：<http://compbio.mit.edu/6047>
 * **Harvard PH525x: Data Analysis for the Life Sciences (Rafael Irizarry 免费全书)**：<https://rafalab.dfci.harvard.edu/dsbook/>

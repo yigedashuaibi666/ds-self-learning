@@ -2,7 +2,7 @@
 
 ## 课程简介
 
-* **先修要求**：数理统计（抽样与置信区间）、数据工程与大模型基础
+* **先修要求**：[数理统计](../数理统计/MIT18650.md)（抽样与置信区间）、[数据工程](../并行与分布式数据系统/Modern-Data-Systems.md)与[大模型基础](./CS224N.md)
 * **编程语言 / 技术栈**：`Python / DuckDB / 向量检索 / Evals 框架`
 * **课程难度**：🌟🌟🌟
 * **预计学时**：35～50 小时
@@ -14,4 +14,7 @@
 
 ## 课程资源
 
-* **Hamel Husain & Eugene Yan 等工业界 LLM Evals 实战指南参考 / Chip Huyen AI Engineering**：<https://huyenchip.com/>
+* **UCB CS 294 / 194: Large Language Model Agents（伯克利公开课）**：<https://rdi.berkeley.edu/llm-agents/>
+* **Hamel Husain: LLM Evals 实战指南**：<https://hamel.dev/blog/posts/evals/>
+* **Hamel Husain: Mastering LLMs 公开课程资料与笔记**：<https://hamel.dev/blog/posts/mastering-llms/>
+* **Chip Huyen 个人主页与 AI Engineering 专栏**：<https://huyenchip.com/>
