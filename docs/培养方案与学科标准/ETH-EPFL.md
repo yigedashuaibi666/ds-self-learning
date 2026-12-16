@@ -1,9 +1,10 @@
 # 欧洲大陆联邦理工培养方案（ETH Zürich · EPFL）
 
 > **覆盖院校与学位**：ETH Zürich `MSc ETH in Data Science`（120 ECTS）｜ EPFL `MSc in Data Science`（120 ECTS）  
+> **样本池与口径**：`Pool C（仅设硕士项目参考）` ｜ **核对基准**：ETH `Studienreglement 2023` ／ EPFL `2026–27` Study Plan  
 > **官方直达**：
 >
-> - **ETH Zürich**：[MSc in Data Science 主页](https://inf.ethz.ch/studies/master/master-ds.html) ｜ [课程目录 VVZ](https://www.vvz.ethz.ch/) ｜ [跨学科选修目录](https://inf.ethz.ch/studies/master/master-ds/interdisciplinary-electives.html) ｜ [Data Science Lab](https://dslab.ethz.ch/) ｜ [本地网页快照](./official_catalogs_html/ETH_Zurich_MSc_Data_Science_Overview.html)
+> - **ETH Zürich**：[MSc in Data Science 主页（含课程与跨学科选修说明）](https://inf.ethz.ch/studies/master/master-ds.html) ｜ [课程目录 VVZ](https://www.vvz.ethz.ch/) ｜ [Data Science Lab](https://dslab.ethz.ch/) ｜ [本地网页快照](./official_catalogs_html/ETH_Zurich_MSc_Data_Science_Overview.html)
 > - **EPFL**：[MSc in Data Science 主页](https://www.epfl.ch/education/master/programs/en/data-science/) ｜ [官方 Study Plan](https://edu.epfl.ch/studyplan/en/master/data-science) ｜ [课程手册 Coursebook](https://edu.epfl.ch/coursebook/en/) ｜ [本地网页快照](./official_catalogs_html/EPFL_MSc_Data_Science_StudyPlan.html)
 
 ---
@@ -118,9 +119,9 @@ flowchart LR
     | `252-0535-00L` | **Advanced Machine Learning** | 10 | D-INFK | 统计学习理论、核方法、结构化预测、序列学习、深度表征、模型选择及大规模团队实战项目（站内对应：[Stanford CS229](../机器学习/CS229.md) / [UCB CS189](../机器学习/CS189.md)） |
     | `263-5210-00L` | **Probabilistic Artificial Intelligence** | 8 | D-INFK | 不确定性量化与序列决策：高斯过程、贝叶斯优化、变分推断、MDP 与强化学习（Andreas Krause 等讲授；站内参考：[UCB CS285](../强化学习与序列决策/CS285.md)、[多臂老虎机](../强化学习与序列决策/Bandits.md)） |
     | `401-4944-20L` | **Mathematics of Data Science** | 8 | D-MATH | 高维概率与集中不等式、随机矩阵谱分析、谱聚类与图拉普拉斯算子、压缩感知、SDP 松弛与矩阵补全 |
-    | `401-3632-00L` | **Computational Statistics** | 8 | D-MATH | 基于 R 的计算统计：非参数密度估计、核回归、Bootstrap 与置换检验、交叉验证理论、Lasso 与 GAM（站内对应：[统计计算](../数理统计/Statistical-Computing.md)） |
+    | `401-3632-00L` | **Computational Statistics** | 8 | D-MATH | 基于 R 的计算统计：非参数密度估计、核回归、Bootstrap 与置换检验、交叉验证理论、Lasso 与 GAM（站内对应：[统计计算](../统计计算与模拟/index.md)） |
     | `401-3621-00L` | **Fundamentals of Mathematical Statistics** | 10 | D-MATH | 测度论数理统计：充分性、指数族、最优无偏估计、Cramér-Rao 下界、Neyman-Pearson 理论、MLE 渐近与极小极大（Minimax）风险界（站内基础对照：[MIT 18.650](../数理统计/MIT18650.md)） |
-    | `227-0434-00L` | **Mathematics of Information** | 8–9 | D-ITET | Helmut Bölcskei 经典课：泛函分析、逼近论、率失真理论、最小描述长度（MDL）、深度神经网络逼近极限与稀疏恢复（站内参考：[随机过程与信息论](../数学进阶/Stochastic-Information.md)） |
+    | `227-0434-00L` | **Mathematics of Information** | 8–9 | D-ITET | Helmut Bölcskei 经典课：泛函分析、逼近论、率失真理论、最小描述长度（MDL）、深度神经网络逼近极限与稀疏恢复（站内参考：[随机过程与信息论](../概率论/Stochastic-Information.md)） |
 
     *Core Pillar B — Data Management and Processing（至少 16 ECTS）：*
 
@@ -172,7 +173,7 @@ flowchart LR
     | :--- | :--- | :---: | :---: | :--- |
     | `CS-450` | **Algorithms II** | 8 | 秋季 | Michael Kapralov 讲授：线性规划与对偶、近似算法、随机哈希与流处理（Sketching/Streaming）、在线学习与乘性权重更新、次模优化（站内对应：[UCB CS170 / 海量数据算法](../数据结构与算法/CS170-BigDataAlgo.md)） |
     | `CS-401` | **Applied Data Analysis (ADA)** | 8 | 秋季 | Robert West 主讲：大规模真实脏数据清洗、观察性数据因果推断（倾向得分匹配、IV、RDD）、网络与文本分析、统计陷阱辨析与交互叙事项目（站内对应：[UCB Data 100](../数据科学导论/Data100.md) + [因果推断](../因果推断与实验设计/Causal-Inference.md)） |
-    | `COM-406` | **Foundations of Data Science** | 8 | 秋季 | Michael Gastpar / Rüdiger Urbanke 讲授：从信息论与高维概率切入，覆盖集中不等式、高维几何与随机投影、谱图理论、随机图、压缩感知与统计学习信息极限（站内参考：[随机过程与信息论](../数学进阶/Stochastic-Information.md)） |
+    | `COM-406` | **Foundations of Data Science** | 8 | 秋季 | Michael Gastpar / Rüdiger Urbanke 讲授：从信息论与高维概率切入，覆盖集中不等式、高维几何与随机投影、谱图理论、随机图、压缩感知与统计学习信息极限（站内参考：[随机过程与信息论](../概率论/Stochastic-Information.md)） |
     | `CS-433` | **Machine Learning** | 8 | 秋季 | Martin Jaggi / Nicolas Flammarion 讲授：回归/正则化、SVM、核方法、优化、深度网络、EM 与推荐系统；含两项大型课程项目（手写底层 ML 库 + 对接校内科研实验室的数据竞赛，站内对应：[Stanford CS229](../机器学习/CS229.md)） |
     | `CS-552` | **Modern Natural Language Processing** | 8 | 春季 | Antoine Bosselut 等讲授：Transformer 与预训练大模型架构、对齐技术（RLHF/DPO）、检索增强生成（RAG）、多语言与推理评估（站内对应：[Stanford CS224N](../自然语言处理与大模型/CS224N.md) / [LLM 评测与 RAG](../自然语言处理与大模型/LLM-Data-Engineering.md)） |
     | `CS-439` | **Optimization for Machine Learning** | 8 | 春季 | Nicolas Flammarion / Martin Jaggi 讲授：面向大规模 ML 的连续优化，覆盖一阶凸优化收敛率证明、随机梯度与方差缩减、自适应梯度（Adam 理论）、分布式与联邦优化及非凸分析（站内对应：[PKU 最优化方法](../最优化与运筹/PKU-Optimization.md) / [Stanford EE364A](../最优化与运筹/EE364A.md)） |
@@ -182,10 +183,10 @@ flowchart LR
 
     | 知识板块 | 官方课号 | 课程名称 | 学分 | 核心内容与站内映射 |
     | :--- | :--- | :--- | :---: | :--- |
-    | 统计推断、回归与时序 | `MATH-562` / `MATH-408` | **Statistical Inference** / **Regression Methods** | 5 / 5 | 现代数理统计推断理论；广义线性模型（GLM）、稳健回归、样条与诊断（同池另设 `MATH-341` *Linear Models*、`MATH-342` *Time Series*、`MATH-352` *Causal Thinking* 各 5 ECTS；站内对应：[MIT 18.650](../数理统计/MIT18650.md)、[CMU 36-401/402](../回归与统计建模/CMU36401-402.md)、[时间序列](../回归与统计建模/Time-Series.md)） |
-    | 数值线代、概率与信息论 | `MATH-453` / `COM-404` | **Computational Linear Algebra** / **Information Theory and Coding** | 5 / 8 | 矩阵分解、大规模特征值与数值迭代方法（Daniel Kressner 讲授）；香农信息论与编码理论（同池另设 `COM-417` *Advanced Probability and Applications* 8 ECTS、`CS-448` *Sublinear Algorithms* 6 ECTS；站内对应：[数值线性代数](../数学进阶/Numerical-Analysis.md)、[随机过程与信息论](../数学进阶/Stochastic-Information.md)） |
+    | 统计推断、回归与时序 | `MATH-562` / `MATH-408` | **Statistical Inference** / **Regression Methods** | 5 / 5 | 现代数理统计推断理论；广义线性模型（GLM）、稳健回归、样条与诊断（同池另设 `MATH-341` *Linear Models*、`MATH-342` *Time Series*、`MATH-352` *Causal Thinking* 各 5 ECTS；站内对应：[MIT 18.650](../数理统计/MIT18650.md)、[CMU 36-402](../回归与统计建模/CMU36401-402.md)、[时间序列](../回归与统计建模/Time-Series.md)） |
+    | 数值线代、概率与信息论 | `MATH-453` / `COM-404` | **Computational Linear Algebra** / **Information Theory and Coding** | 5 / 8 | 矩阵分解、大规模特征值与数值迭代方法（Daniel Kressner 讲授）；香农信息论与编码理论（同池另设 `COM-417` *Advanced Probability and Applications* 8 ECTS、`CS-448` *Sublinear Algorithms* 6 ECTS；站内对应：[数值线性代数](../数学进阶/Numerical-Analysis.md)、[随机过程与信息论](../概率论/Stochastic-Information.md)） |
     | 数据数学与网络学习 | `EE-556` / `EE-452` | **Mathematics of Data: From Theory to Computation** / **Network Machine Learning** | 6 / 4 | Volkan Cevher 团队凸分析、近端分裂与计算-统计权衡；图信号处理、谱图分析与图神经网络（站内对应：[Stanford EE364A](../最优化与运筹/EE364A.md)、[Stanford CS224W](../图数据科学与网络分析/CS224W.md)） |
-    | 深度学习与视觉智能 | `EE-559` / `CS-503` | **Deep Learning** / **Visual Intelligence** | 4 / 6 | 深度神经网络架构与 PyTorch 工程实践（CNN/Transformer/生成模型）；三维视觉表征与多模态感知（同池另设 `CS-442` *Computer Vision* 6 ECTS；站内对应：[Stanford CS231N](../计算机视觉与生成模型/CS231N.md)、[CS236](../计算机视觉与生成模型/CS236.md)） |
+    | 深度学习与视觉智能 | `EE-559` / `CS-503` | **Deep Learning** / **Visual Intelligence** | 4 / 6 | 深度神经网络架构与 PyTorch 工程实践（CNN/Transformer/生成模型）；三维视觉表征与多模态感知（同池另设 `CS-442` *Computer Vision* 6 ECTS；站内对应：[Stanford CS231N](../计算机视觉与生成模型/CS231N.md)、[CS236](../深度学习/CS236.md)） |
     | 大规模系统与可视化 | `COM-490` / `COM-480` | **Large-Scale Data Science for Real-World Data** / **Data Visualization** | 6 / 6 | 面向真实大规模数据集的分布式处理与工程项目（同池另设 `CS-451` *Distributed Algorithms* 8 ECTS）；视觉感知编码与交互式可视化项目（站内对应：[现代大规模数据栈](../并行与分布式数据系统/Modern-Data-Systems.md)、[UW CSE 442](../数据可视化/UWCSE442.md)） |
 
 ---

@@ -1,6 +1,6 @@
 # Statistical Rethinking: A Bayesian Course (Richard McElreath)
 
-> **内容状态**：`🟡 社区口碑校验` ｜ **最近核验**：2026-12
+> **内容状态**：`🟡 社区口碑校验` ｜ **自学可行性**：`A 级`（完整高清录像、Slides、代码与周作业公开；注意 `2026` 版已拆分为 Beginner / Experienced 双线，且公开仓库并未对全部作业逐一配齐解答） ｜ **最近核验**：2026-12
 
 ## 基本信息
 
@@ -8,8 +8,8 @@
 * **语言与工具**：`R`（`rethinking` / `Stan`），社区维护有完整 `Python`（`PyMC` / `NumPyro`）与 `Julia` 对照翻译版
 * **课程难度**：🌟🌟🌟
 * **预计学时**：55～70 小时（含观看全套 20 讲录像、精读对应章节与独立完成模拟练习）
-* **推荐自学学期**：`2023 / 2024 公开版`（GitHub [stat_rethinking_2024](https://github.com/rmcelreath/stat_rethinking_2024) 仓库提供完整 YouTube 高清课堂录像索引、Slides、作业题与解析，较早期版本大幅加强了因果图与科学模拟主线）
-* **核心入口**：[Statistical Rethinking 官方课程仓库 (2024)](https://github.com/rmcelreath/stat_rethinking_2024) ｜ [贝叶斯统计导览](./index.md)
+* **推荐自学学期**：最新公开 **`2026` 版**（[stat_rethinking_2026](https://github.com/rmcelreath/stat_rethinking_2026) 已拆分为 **Beginner** 与 **Experienced** 两条独立教学线，后者专设教材第 15 章**测量模型**与**缺失/删失数据**讲次，并非连续 20 周单班课）；若偏好完整的传统 20 讲单线录像体系，可继续选用 [stat_rethinking_2024](https://github.com/rmcelreath/stat_rethinking_2024)
+* **核心入口**：[官方课程仓库 (2026 双线版)](https://github.com/rmcelreath/stat_rethinking_2026) ｜ [官方课程仓库 (2024 完整 20 讲版)](https://github.com/rmcelreath/stat_rethinking_2024) ｜ [贝叶斯统计导览](./index.md)
 
 ## 课程定位与核心内容
 
@@ -41,11 +41,12 @@
 
 ## 自学建议与避坑
 
-* **直接跟着 `2023 / 2024` 版录像与仓库节奏走**：GitHub 仓库已将 20 讲 YouTube 视频、对应 Slides 与每周作业一一对齐；看录像时配合手画每讲的 DAG 图，并自己写一遍对应的先验预测模拟，比纯看书效率高得多。
+* **按基础选择 `2026` 双线版或 `2024` 单线版节奏**：`2026` 版仓库区分了 Beginner 与 Experienced 两条路线（不要误当成单班 20 周连贯排课），其中 Experienced 线的第 15 章讲次专门深入**测量误差模型**与**缺失/删失数据**，极适合作为数据可靠性与统计误差专题延伸；若想按经典 20 讲一次从头学完，直接跟 `2024` 版仓库即可（另注：公开作业目录并未对所有题目逐一配齐官方解答）。看录像时配合手画每讲的 DAG 图，并自己写一遍对应的先验预测模拟，比纯看书效率高得多。
 * **尽早过渡到原生 `Stan` 或 `PyMC` 语法**：作者的 `rethinking` 包（`ulam()`）适合教学起步，但在实际科研与工程项目里，主流工具仍然是原生 `Stan`（`cmdstanr` / `CmdStanPy`）或 `Python` 的 `PyMC`。学到后半程分层模型时，建议试着用原生 `Stan` 或 `PyMC` 重写 2～3 个核心模型，为后续学习 [Aalto BDA3](./Aalto-BDA3.md) 做好铺垫。
-* **结合观测因果推断专题对照深化**：本课用贝叶斯生成视角讲清了 DAG 的基本逻辑；如果后续需要进一步处理倾向得分、工具变量（IV）、双重差分（DID）等准实验识别方法，可自然衔接 [因果推断（UCB Stat 156 / Brady Neal）](../因果推断与实验设计/Causal-Inference.md)。
+* **结合观测因果推断专题对照深化**：本课用贝叶斯生成视角讲清了 DAG 的基本逻辑；如果后续需要进一步处理倾向得分、工具变量（IV）、双重差分（DID）等准实验识别方法，可自然衔接 [因果推断专题（丁鹏教材等）](../因果推断与实验设计/Causal-Inference.md)。
 
 ## 课程资源
 
-* **Statistical Rethinking 官方公开课视频索引、Slides 与作业仓库 (GitHub)**：<https://github.com/rmcelreath/stat_rethinking_2024>
-* **同抽屉与关联参考**：[贝叶斯统计导览](./index.md) ｜ [Aalto CS-E5710 (BDA3)](./Aalto-BDA3.md) ｜ [统计计算](../数理统计/Statistical-Computing.md)
+* **Statistical Rethinking 官方公开课仓库 — 2026 双线版 (GitHub)**：<https://github.com/rmcelreath/stat_rethinking_2026>
+* **Statistical Rethinking 官方公开课仓库 — 2024 经典 20 讲版 (GitHub)**：<https://github.com/rmcelreath/stat_rethinking_2024>
+* **同抽屉与关联参考**：[贝叶斯统计导览](./index.md) ｜ [Aalto CS-E5710 (BDA3)](./Aalto-BDA3.md) ｜ [统计计算](../统计计算与模拟/index.md)

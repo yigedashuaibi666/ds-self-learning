@@ -2,10 +2,10 @@
 
 > [!NOTE]
 > **写在最前面（项目说明与内容状态）**  
-> 本项目的知识框架、全球名校培养方案对照与课程卡片均采用透明的三级成熟度标注：`⚪ 索引卡片 → 🟡 社区口碑校验 → 🟢 作者亲测精修`。当前全站 **88 门课程与专题卡片**均已核验一手官方入口与公开社区评价（`🟡 社区口碑校验`）；作为一名仍在求学路上的数据科学学习者，后续会在亲身修读与实践中逐步升级为 `🟢 作者亲测精修`。迭代计划与写作规范见 [ROADMAP.md](ROADMAP.md) 与 [MAINTAINING/STYLE_GUIDE.md](MAINTAINING/STYLE_GUIDE.md)，欢迎通过 Issue / PR 批评指正或共建！
+> 本项目的知识框架、全球名校培养方案对照与课程卡片采用**正交双轴标注**：**内容成熟度**（`⚪ 索引卡片 → 🟡 社区口碑校验 → 🟢 作者亲测精修`）与**自学可行性**（严格四档 `A / B / C / D 级`，已完成核验的卡片在页首标注，其余卡片分批推进）。当前全站 **100 门核心与领域课程/专题卡片**均已核验一手官方入口与公开社区评价（`🟡 社区口碑校验`）；迭代计划与写作规范见 [ROADMAP.md](ROADMAP.md) 与 [MAINTAINING/STYLE_GUIDE.md](MAINTAINING/STYLE_GUIDE.md)，欢迎通过 Issue / PR 批评指正或共建！
 
-一份致敬 [《CS 自学指南》(csdiy.wiki)](https://csdiy.wiki/) 的开源 **数据科学（Data Science）科班自学词典与学习路线参考**。  
-全站采用 **MkDocs + Material for MkDocs** 构建，按顶部五大功能区（`首页`｜`名校培养方案`｜`核心课程`｜`领域数据科学`｜`工具与书单`）组织，涵盖 **24 个核心学科抽屉**、**6 大领域数据科学子方向**、**8 篇必学工具指南**，并附带 **全球 29 所高校培养方案对照与 6 份权威学科白皮书原件**。
+一份致敬 [《CS 自学指南》(csdiy.wiki)](https://csdiy.wiki/) 的开源 **数据科学（Data Science）学科词典与自学路线指南**。  
+全站采用 **MkDocs + Material for MkDocs** 构建，按顶部五大功能区（`首页`｜`名校培养方案与学科标准`｜`课程词典`｜`领域数据科学`｜`工具与书单`）组织，涵盖 **七大学科板块、29 个核心抽屉（84 门核心课程/专题）**、**6 大领域数据科学子方向（16 门）**、**8 篇必学工具指南**、**全球 29 所高校培养方案（Pool A/B/C 分层）**以及 **6 份国际学科标准、研讨会与基础理论解读**。
 
 ---
 
@@ -13,9 +13,11 @@
 
 | 文档 | 内容简介 |
 | :--- | :--- |
-| **[前言](docs/index.md)** | 建站缘起、设计取向与快速上手入口 |
-| **[如何使用这本书](docs/如何使用这本书.md)** | 难度与学时说明、三级成熟度标签、先修指针查词典法与不同背景自学者起步路径 |
-| **[一个仅供参考的 DS 学习规划](docs/DS学习规划.md)** | 学科定位思辨、最小共识基础、四组代表院校培养路径（含可点击 Mermaid 依赖图）与 AI 时代学习分界 |
+| **[前言](docs/index.md)** | 建站缘起、v2 学科组织原则与正交双轴标注说明 |
+| **[新手起步小指南](docs/新手起步小指南.md)** | 经实测减负的**阶段 0–2 最小共同起步** + 按方向异步补齐基础 + **四大兴趣分叉**（附 Mermaid 依赖图） |
+| **[综合实践与数据沟通指南](docs/综合实践与数据沟通指南.md)** | 全方向共享的三层成熟开放项目框架（`DSBox → MIT Data Storytelling → UCSD DSC 180`）与 PCS 交付自检清单 |
+| **[如何使用这本书](docs/如何使用这本书.md)** | 难度与学时说明、双轴徽章（`⚪/🟡/🟢` × `A/B/C/D`）、先修指针查词典法与公开课自学技巧 |
+| **[全球流派与全景学习规划](docs/DS学习规划.md)** | 学科定位思辨、四组代表院校培养路径对照与 AI 时代独立训练区/协同区划分 |
 | **[好书推荐](docs/好书推荐.md)** | 10 大主题近 40 本经典教材与开源参考读本（标明官方免费全书与配套资源直链） |
 
 ---
@@ -37,47 +39,52 @@
 
 ### 2. 全球 29 校培养方案与白皮书导读
 
-* **全景总览**：[全球 29 校培养方案与五大流派横向对比总览](docs/培养方案与学科标准/总览与对比.md) ｜ [82 个官方入口链接与原版文献库](docs/培养方案与学科标准/官方链接与文献原件.md)
-* **北美 11 校**：[UC Berkeley (CDSS)](docs/培养方案与学科标准/UC-Berkeley.md) · [Stanford (B.S. & B.A.)](docs/培养方案与学科标准/Stanford.md) · [MIT (6-14 & IDSS)](docs/培养方案与学科标准/MIT.md) · [CMU (StatML)](docs/培养方案与学科标准/CMU.md) · [NYU / Columbia / Harvard / Cornell](docs/培养方案与学科标准/NYU-Columbia-Harvard-Cornell.md) · [UMich / UW / Waterloo](docs/培养方案与学科标准/UMich-UW-Waterloo.md)
+* **全景总览**：[全球 29 校可比性分层与五大流派总览](docs/培养方案与学科标准/总览与对比.md) ｜ [29 校官方入口与原版文献库](docs/培养方案与学科标准/官方链接与文献原件.md)
+* **北美 11 校**：[UC Berkeley (CDSS)](docs/培养方案与学科标准/UC-Berkeley.md) · [Stanford (B.S. & B.A.)](docs/培养方案与学科标准/Stanford.md) · [MIT (6-14 & IDSS)](docs/培养方案与学科标准/MIT.md) · [CMU (StatML & Stat&DS)](docs/培养方案与学科标准/CMU.md) · [NYU / Columbia / Harvard / Cornell](docs/培养方案与学科标准/NYU-Columbia-Harvard-Cornell.md) · [UMich / UW / Waterloo](docs/培养方案与学科标准/UMich-UW-Waterloo.md)
 * **欧亚 10 校**：[ETH Zürich & EPFL](docs/培养方案与学科标准/ETH-EPFL.md) · [英国名校 (Oxford / Imperial / UCL / LSE / Edinburgh)](docs/培养方案与学科标准/UK-Top-Universities.md) · [亚洲名校 (NUS / HKUST / HKU)](docs/培养方案与学科标准/Asia-NUS-HKUST-HKU.md)
 * **中国大陆 8 校**：[北京大学](docs/培养方案与学科标准/PKU.md) · [复旦大学 (2+X)](docs/培养方案与学科标准/Fudan.md) · [中国人民大学](docs/培养方案与学科标准/RUC.md) · [清华大学 & 中科大](docs/培养方案与学科标准/Tsinghua-USTC.md) · [浙大 / 上交 / 南大 (含国内八校对比)](docs/培养方案与学科标准/ZJU-SJTU-NJU.md)
-* **国际标准与前沿**：[ACM 2021](docs/培养方案与学科标准/ACM-2021.md) · [NASEM & ASA-PCMI](docs/培养方案与学科标准/NASEM-ASA-PCMI.md) · [Donoho 与学科边界大讨论](docs/培养方案与学科标准/Donoho-Foundations.md) · [全球教育研讨会与 AI 时代新趋势](docs/培养方案与学科标准/Global-Symposia-AI-Era.md)
+* **国际标准与基础理论（6 份）**：[ACM 2021](docs/培养方案与学科标准/ACM-2021.md) · [NASEM & ASA-PCMI](docs/培养方案与学科标准/NASEM-ASA-PCMI.md) · [ABET 2026–2027 认证标准](docs/培养方案与学科标准/ABET-2026.md) · [Donoho 与学科边界讨论](docs/培养方案与学科标准/Donoho-Foundations.md) · [全球教育研讨会与 AI 时代趋势](docs/培养方案与学科标准/Global-Symposia-AI-Era.md) · [数据学与数据科学基础理论专题](docs/培养方案与学科标准/Dataology-Foundations.md)
 
 ---
 
-## 三、 全部学科抽屉、六大领域方向与 96 篇课程 / 工具直达索引
+## 三、 七大板块 29 个核心抽屉、六大领域与必学工具索引
 
-每个学科抽屉与领域板块均配有独立的**选课横评导览页（`index.md`）**；在 GitHub 中可直接点击任意卡片查看其**先修链接、技术栈、难度与学时、推荐自学学期、社区口碑（优缺点并陈）与一手官网入口**：
+每个学科抽屉与领域板块均配有独立的**选课横评导览页（`index.md`）**；在 GitHub 中可直接点击任意卡片查看其**先修链接、原课工具栈、特定学期版本、双轴标注与一手官网入口**：
 
-### 1. 24 个核心学科抽屉与必学工具（72 门核心课程 + 8 篇必学工具）
+### 1. 七大学科板块 · 29 个核心抽屉 + 必学工具（84 门核心课程/专题 + 8 篇必学工具）
 
-| 学科抽屉（点击看横评导览） | 收录课程 / 工具卡片（点击直达） |
+| 板块 / 抽屉（点击看横评导览） | 收录课程 / 专题卡片（点击直达） |
 | :--- | :--- |
 | **[必学工具](docs/必学工具/index.md)** | [检索与网络](docs/必学工具/检索与网络.md) · [Shell 命令行](docs/必学工具/Shell.md) · [Git & GitHub](docs/必学工具/Git.md) · [Python 环境管理 (uv & Conda)](docs/必学工具/Python环境管理.md) · [Jupyter & VS Code](docs/必学工具/Jupyter与VSCode.md) · [Markdown / Quarto / LaTeX](docs/必学工具/文档与排版.md) · [Docker 基础](docs/必学工具/Docker.md) · [AI 辅助工作流](docs/必学工具/AI辅助工作流.md) |
-| **[数学基础](docs/数学基础/index.md)** | [MIT 18.01/18.02 Calculus](docs/数学基础/MIT-Calculus.md) · [MIT 18.06 Linear Algebra](docs/数学基础/MIT1806.md) · [Mathematics for Machine Learning (MML)](docs/数学基础/MML.md) |
-| **[概率论](docs/概率论/index.md)** | [Harvard Stat 110](docs/概率论/Stat110.md) · [UCB Data 140](docs/概率论/Data140.md) · [Stanford CS109](docs/概率论/CS109.md) |
-| **[数理统计](docs/数理统计/index.md)** | [MIT 18.650](docs/数理统计/MIT18650.md) · [UCB Stat 135](docs/数理统计/Stat135.md) · [CMU 36-350 / PKU 统计计算](docs/数理统计/Statistical-Computing.md) |
-| **[最优化与运筹](docs/最优化与运筹/index.md)** | [MIT 15.053 / Stanford MS&E 111](docs/最优化与运筹/MSE111-15053.md) · [Stanford EE364A 凸优化](docs/最优化与运筹/EE364A.md) · [PKU 最优化方法 (文再文团队)](docs/最优化与运筹/PKU-Optimization.md) |
-| **[数学进阶](docs/数学进阶/index.md)** | [MIT 18.065 矩阵方法](docs/数学进阶/MIT18065.md) · [UCB CS70](docs/数学进阶/CS70.md) · [MIT 18.330 / 数值线代](docs/数学进阶/Numerical-Analysis.md) · [随机过程与信息论](docs/数学进阶/Stochastic-Information.md) |
-| **[编程入门](docs/编程入门/index.md)** | [Harvard CS50P](docs/编程入门/CS50P.md) · [UCB CS61A](docs/编程入门/CS61A.md) · [MIT Missing Semester](docs/编程入门/Missing-Semester.md) |
-| **[数据科学导论](docs/数据科学导论/index.md)** | [UCB Data 8](docs/数据科学导论/Data8.md) · [UCB Data 100](docs/数据科学导论/Data100.md) · [CMU 15-388](docs/数据科学导论/CMU-PracticalDS.md) |
-| **[数据结构与算法](docs/数据结构与算法/index.md)** | [UCB CS61B](docs/数据结构与算法/CS61B.md) · [Princeton Algorithms I & II](docs/数据结构与算法/Princeton-Algo.md) · [UCB CS170 / 海量数据算法](docs/数据结构与算法/CS170-BigDataAlgo.md) |
-| **[软件工程](docs/软件工程/index.md)** | [MIT 6.031](docs/软件工程/MIT6031.md) · [Harvard AC 207 / 可复现 DS 工程](docs/软件工程/Data-SWE-Reproducibility.md) |
-| **[数据库系统](docs/数据库系统/index.md)** | [UCB Data 101 数据工程](docs/数据库系统/Data101.md) · [UCB CS186](docs/数据库系统/CS186.md) · [CMU 15-445](docs/数据库系统/CMU15445.md) |
-| **[并行与分布式数据系统](docs/并行与分布式数据系统/index.md)** | [MIT 6.5840 分布式系统](docs/并行与分布式数据系统/MIT65840.md) · [现代大规模数据栈 (DuckDB / Polars / Spark / Ray)](docs/并行与分布式数据系统/Modern-Data-Systems.md) |
-| **[数据可视化](docs/数据可视化/index.md)** | [UW CSE 442](docs/数据可视化/UWCSE442.md) · [MIT 6.C85 / 6.859](docs/数据可视化/MIT6859.md) · [统计图形与图形语法](docs/数据可视化/Statistical-Graphics.md) |
-| **[回归与统计建模](docs/回归与统计建模/index.md)** | [Stanford STATS 191](docs/回归与统计建模/STATS191.md) · [CMU 36-401 & 36-402](docs/回归与统计建模/CMU36401-402.md) · [UCB Stat 153 / FPP3 时间序列](docs/回归与统计建模/Time-Series.md) |
-| **[贝叶斯统计](docs/贝叶斯统计/index.md)** | [Statistical Rethinking](docs/贝叶斯统计/Statistical-Rethinking.md) · [Aalto BDA3](docs/贝叶斯统计/Aalto-BDA3.md) |
-| **[因果推断与实验设计](docs/因果推断与实验设计/index.md)** | [UCB Data 102](docs/因果推断与实验设计/Data102.md) · [UCB Stat 156 / Brady Neal 因果推断](docs/因果推断与实验设计/Causal-Inference.md) · [A/B Testing 在线对照实验](docs/因果推断与实验设计/AB-Testing.md) · [抽样调查与经典实验设计](docs/因果推断与实验设计/Sampling-DOE.md) |
-| **[数据伦理、隐私与可解释性](docs/数据伦理与隐私/index.md)** | [UCB Data 104](docs/数据伦理与隐私/Data104.md) · [NYU DS-UA 202 (RDS)](docs/数据伦理与隐私/NYU-RDS.md) · [Harvard CS 208 差分隐私](docs/数据伦理与隐私/Harvard-CS208.md) |
-| **[机器学习](docs/机器学习/index.md)** | [Stanford STATS 202 / ISLP](docs/机器学习/ISLP.md) · [Stanford CS229](docs/机器学习/CS229.md) · [CMU 10-301 / 10-601](docs/机器学习/CMU10301.md) · [UCB CS189](docs/机器学习/CS189.md) |
-| **[深度学习](docs/深度学习/index.md)** | [UMich EECS 498-007](docs/深度学习/EECS498.md) · [动手学深度学习 D2L](docs/深度学习/D2L.md) · [UCB CS182](docs/深度学习/CS182.md) |
-| **[自然语言处理与大模型](docs/自然语言处理与大模型/index.md)** | [Stanford CS224N](docs/自然语言处理与大模型/CS224N.md) · [Stanford CS336](docs/自然语言处理与大模型/CS336.md) · [LLM 评测、RAG 与 Data-Centric AI](docs/自然语言处理与大模型/LLM-Data-Engineering.md) |
-| **[计算机视觉与生成模型](docs/计算机视觉与生成模型/index.md)** | [Stanford CS231N](docs/计算机视觉与生成模型/CS231N.md) · [Stanford CS236](docs/计算机视觉与生成模型/CS236.md) · [MIT 6.S184 Flow Matching & Diffusion](docs/计算机视觉与生成模型/MIT6S184.md) |
-| **[图数据科学与网络分析](docs/图数据科学与网络分析/index.md)** | [Stanford CS224W](docs/图数据科学与网络分析/CS224W.md) · [Network Science 复杂网络](docs/图数据科学与网络分析/Network-Science.md) · [Cornell INFO 2040](docs/图数据科学与网络分析/INFO2040.md) |
-| **[强化学习与序列决策](docs/强化学习与序列决策/index.md)** | [David Silver RL & Sutton-Barto](docs/强化学习与序列决策/David-Silver-RL.md) · [UCB CS285](docs/强化学习与序列决策/CS285.md) · [Multi-Armed Bandits](docs/强化学习与序列决策/Bandits.md) |
-| **[数据挖掘、信息检索与推荐系统](docs/数据挖掘与信息检索/index.md)** | [Stanford CS246](docs/数据挖掘与信息检索/CS246.md) · [Stanford CS276](docs/数据挖掘与信息检索/CS276.md) · [推荐系统专题 (LensKit & PML)](docs/数据挖掘与信息检索/RecSys.md) |
-| **[机器学习系统](docs/机器学习系统/index.md)** | [CMU 10-414 / 714](docs/机器学习系统/CMU10414.md) · [Stanford CS329S](docs/机器学习系统/CS329S.md) · [Full Stack Deep Learning & MLOps](docs/机器学习系统/FSDL.md) |
+| **01 [数据科学导论与方法](docs/数据科学导论/index.md)** | [UCB Data 8](docs/数据科学导论/Data8.md) · [UCB Data 100](docs/数据科学导论/Data100.md) · [CMU 15-388](docs/数据科学导论/CMU-PracticalDS.md) · [Veridical Data Science (PCS)](docs/数据科学导论/VDS-PCS.md) |
+| **02 [数据采集、测量与抽样](docs/数据采集与测量/index.md)** | [数据生成、观测与代表性](docs/数据采集与测量/Data-Generation-Scope.md) · [Penn State STAT 506 抽样理论](docs/数据采集与测量/STAT506-Sampling.md) · [问卷设计、调查实施与测量理论](docs/数据采集与测量/Survey-Measurement.md) |
+| **03 [数据伦理、隐私与治理](docs/数据伦理与隐私/index.md)** | [UCB Data 104](docs/数据伦理与隐私/Data104.md) · [NYU DS-UA 202 (RDS)](docs/数据伦理与隐私/NYU-RDS.md) · [Harvard CS 208/2080](docs/数据伦理与隐私/Harvard-CS208.md) · [爱丁堡 Research Data MANTRA](docs/数据伦理与隐私/MANTRA-Governance.md) |
+| **04 [微积分与线性代数](docs/数学基础/index.md)** | [MIT 18.01/18.02 Calculus](docs/数学基础/MIT-Calculus.md) · [MIT 18.06 Linear Algebra](docs/数学基础/MIT1806.md) · [Mathematics for Machine Learning (MML)](docs/数学基础/MML.md) |
+| **05 [矩阵分析与数值计算](docs/数学进阶/index.md)** | [MIT 18.065 矩阵方法](docs/数学进阶/MIT18065.md) · [MIT 18.330 / 数值线性代数](docs/数学进阶/Numerical-Analysis.md) |
+| **06 [概率论与随机过程](docs/概率论/index.md)** | [Harvard Stat 110](docs/概率论/Stat110.md) · [UCB Data 140](docs/概率论/Data140.md) · [Stanford CS109](docs/概率论/CS109.md) · [应用随机过程与信息论](docs/概率论/Stochastic-Information.md) |
+| **07 [最优化方法](docs/最优化与运筹/index.md)** | [Stanford EE364A 凸优化](docs/最优化与运筹/EE364A.md) · [PKU 最优化方法 (文再文团队)](docs/最优化与运筹/PKU-Optimization.md) |
+| **08 [编程入门](docs/编程入门/index.md)** | [Harvard CS50P](docs/编程入门/CS50P.md) · [UCB CS61A](docs/编程入门/CS61A.md) · [MIT Missing Semester](docs/编程入门/Missing-Semester.md) |
+| **09 [离散数学、数据结构与算法](docs/数据结构与算法/index.md)** | [UCB CS70](docs/数据结构与算法/CS70.md) · [UCB CS61B](docs/数据结构与算法/CS61B.md) · [Princeton Algorithms I & II](docs/数据结构与算法/Princeton-Algo.md) · [UCB CS170 / 海量数据算法](docs/数据结构与算法/CS170-BigDataAlgo.md) |
+| **10 [计算机系统基础](docs/计算机系统基础/index.md)** | [面向数据科学的计算机系统基础 (CSAPP / CS61C 精选)](docs/计算机系统基础/CSAPP-Systems.md) |
+| **11 [软件工程与可复现工程](docs/软件工程/index.md)** | [MIT 6.031](docs/软件工程/MIT6031.md) · [Harvard AC 207 / 可复现 DS 工程](docs/软件工程/Data-SWE-Reproducibility.md) |
+| **12 [数据库系统](docs/数据库系统/index.md)** | [UCB CS186](docs/数据库系统/CS186.md) · [CMU 15-445](docs/数据库系统/CMU15445.md) |
+| **13 [数据工程、质量与集成](docs/数据工程与集成/index.md)** | [UCB Data 101](docs/数据工程与集成/Data101.md) · [数据质量与数据集成 (IE 670 / MIT DCAI)](docs/数据工程与集成/Data-Quality-Integration.md) · [Data Engineering Zoomcamp](docs/数据工程与集成/DE-Zoomcamp.md) |
+| **14 [并行与分布式数据系统](docs/并行与分布式数据系统/index.md)** | [MIT 6.5840 分布式系统](docs/并行与分布式数据系统/MIT65840.md) · [现代大规模数据栈 (DuckDB / Polars / Spark / Ray)](docs/并行与分布式数据系统/Modern-Data-Systems.md) |
+| **15 [数理统计与统计推断](docs/数理统计/index.md)** | [MIT 18.650](docs/数理统计/MIT18650.md) · [UCB Stat 135](docs/数理统计/Stat135.md) · [缺失数据与多重插补 (FIMD & MICE)](docs/数理统计/Missing-Data-FIMD.md) |
+| **16 [统计计算与模拟](docs/统计计算与模拟/index.md)** | [UCB STAT 243A/B](docs/统计计算与模拟/UCB-STAT243.md) · [北京大学李东风《统计计算》](docs/统计计算与模拟/PKU-StatComp.md) · [CMU 36-350 & 36-750 参考](docs/统计计算与模拟/CMU-StatComp.md) |
+| **17 [探索性数据分析与可视化](docs/数据可视化/index.md)** | [统计图形与图形语法](docs/数据可视化/Statistical-Graphics.md) · [UW CSE 442](docs/数据可视化/UWCSE442.md) · [MIT 6.C85 / 6.859](docs/数据可视化/MIT6859.md) |
+| **18 [回归与统计建模](docs/回归与统计建模/index.md)** | [Stanford STATS 191](docs/回归与统计建模/STATS191.md) · [CMU 36-402 (ADAfaEPoV)](docs/回归与统计建模/CMU36401-402.md) · [UCB Stat 153 / FPP3 时间序列](docs/回归与统计建模/Time-Series.md) |
+| **19 [贝叶斯统计](docs/贝叶斯统计/index.md)** | [Statistical Rethinking (2026 / 2024)](docs/贝叶斯统计/Statistical-Rethinking.md) · [Aalto BDA3](docs/贝叶斯统计/Aalto-BDA3.md) |
+| **20 [因果推断与实验设计](docs/因果推断与实验设计/index.md)** | [因果推断专题 (丁鹏教材 / Brady Neal / The Effect / What If)](docs/因果推断与实验设计/Causal-Inference.md) · [A/B Testing 在线对照实验](docs/因果推断与实验设计/AB-Testing.md) · [Penn State STAT 503 经典实验设计](docs/因果推断与实验设计/STAT503-DOE.md) |
+| **21 [统计决策与运筹优化](docs/统计决策与运筹/index.md)** | [UCB Data 102](docs/统计决策与运筹/Data102.md) · [MIT 15.053 (对标 MS&E 111)](docs/统计决策与运筹/MSE111-15053.md) |
+| **22 [机器学习与统计学习](docs/机器学习/index.md)** | [Stanford STATS 202 / ISLP](docs/机器学习/ISLP.md) · [Stanford CS229](docs/机器学习/CS229.md) · [CMU 10-301 / 10-601](docs/机器学习/CMU10301.md) · [UCB CS189](docs/机器学习/CS189.md) |
+| **23 [深度学习与生成模型](docs/深度学习/index.md)** | [动手学深度学习 D2L](docs/深度学习/D2L.md) · [UCB CS182](docs/深度学习/CS182.md) · [Stanford CS236](docs/深度学习/CS236.md) · [MIT 6.S184 Flow Matching & Diffusion](docs/深度学习/MIT6S184.md) |
+| **24 [自然语言处理与大模型](docs/自然语言处理与大模型/index.md)** | [Stanford CS224N](docs/自然语言处理与大模型/CS224N.md) · [Stanford CS336](docs/自然语言处理与大模型/CS336.md) · [LLM 评测、RAG 与 Data-Centric AI](docs/自然语言处理与大模型/LLM-Data-Engineering.md) |
+| **25 [计算机视觉](docs/计算机视觉与生成模型/index.md)** | [UW CSE 455 (经典几何视觉)](docs/计算机视觉与生成模型/UW-CSE455.md) · [Stanford CS231N](docs/计算机视觉与生成模型/CS231N.md) · [UMich EECS 498-007 (历史视频参考)](docs/计算机视觉与生成模型/EECS498.md) |
+| **26 [图数据科学与网络分析](docs/图数据科学与网络分析/index.md)** | [Stanford CS224W](docs/图数据科学与网络分析/CS224W.md) · [Network Science 复杂网络](docs/图数据科学与网络分析/Network-Science.md) · [Cornell INFO 2040](docs/图数据科学与网络分析/INFO2040.md) |
+| **27 [数据挖掘、信息检索与推荐系统](docs/数据挖掘与信息检索/index.md)** | [Stanford CS246](docs/数据挖掘与信息检索/CS246.md) · [Stanford CS276](docs/数据挖掘与信息检索/CS276.md) · [推荐系统专题 (LensKit & PML)](docs/数据挖掘与信息检索/RecSys.md) |
+| **28 [强化学习与序列决策](docs/强化学习与序列决策/index.md)** | [David Silver RL & Sutton-Barto](docs/强化学习与序列决策/David-Silver-RL.md) · [UCB CS285](docs/强化学习与序列决策/CS285.md) · [Multi-Armed Bandits](docs/强化学习与序列决策/Bandits.md) |
+| **29 [机器学习系统](docs/机器学习系统/index.md)** | [CMU 10-414 / 714](docs/机器学习系统/CMU10414.md) · [Stanford CS329S](docs/机器学习系统/CS329S.md) · [Full Stack Deep Learning & MLOps](docs/机器学习系统/FSDL.md) |
 
 ### 2. 领域数据科学：六大交叉子方向（16 门专题课程）
 

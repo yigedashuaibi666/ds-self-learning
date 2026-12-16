@@ -1,10 +1,11 @@
 # 北美公立与加拿大代表方案（UMich · UW · Waterloo）
 
-> **覆盖院校与学位**：UMich `B.S. / B.S.E. in Data Science` ｜ UW 跨院系 `Data Science Option` & `Data Science Minor` ｜ Waterloo `BCS in Data Science` & `BMath in Data Science`  
+> **覆盖院校与学位**：UMich `B.S. / B.S.E. in Data Science`（`Pool A`）｜ UW 跨院系 `Data Science Option` & `Data Science Minor`（`Pool B`）｜ Waterloo `BCS` & `BMath in Data Science`（`Pool A`）  
+> **核对基准**：各校现行本科 Program Guide / Academic Calendar（2026-12 复核）  
 > **官方直达**：
 >
 > - **UMich**：[CoE EECS-CSE DS 主页](https://cse.engin.umich.edu/academics/undergraduate/programs/data-science-eng/) ｜ [LSA 统计系 DS 主修](https://lsa.umich.edu/stats/undergraduate-students/undergraduate-programs/majorsdata-science.html)
-> - **UW**：[eScience 本科框架](https://escience.washington.edu/education/undergraduate/) ｜ [Allen CSE DS Option](https://www.cs.washington.edu/academics/ugrad/current-students/degree-requirements/ds-option) ｜ [Stat DS Track](https://stat.uw.edu/academics/undergraduate/major/tracks) ｜ [iSchool 培养方向](https://ischool.uw.edu/programs/informatics/degree-options) ｜ [全校 Data Minor](https://dataminor.uw.edu/)
+> - **UW**：[eScience Institute 官网](https://escience.washington.edu/) ｜ [Allen CSE DS Option](https://www.cs.washington.edu/academics/undergraduate/degree-requirements/#data-science) ｜ [Stat 本科项目](https://stat.uw.edu/academics/undergraduate) ｜ [iSchool 培养方向](https://ischool.uw.edu/programs/informatics/degree-options) ｜ [全校 Data Minor](https://dataminor.uw.edu/)
 > - **Waterloo**：[BCS in Data Science 学术日历](https://uwaterloo.ca/academic-calendar/undergraduate-studies/catalog#/programs/Hk3bR10Cs3) ｜ [BMath in Data Science 学术日历](https://uwaterloo.ca/academic-calendar/undergraduate-studies/catalog#/programs/BkWZRkACin)
 
 ---
@@ -15,7 +16,7 @@
 
 | 高校与代表学位 | 主导院系 | 核心培养特色 | 对自学者最有价值的环节 |
 | :--- | :--- | :--- | :--- |
-| **UMich**<br>`B.S.E.` / `B.S. in Data Science` | 工程学院 EECS-CSE + 文理学院统计系（双院联席） | 工学与理学两轨共享 ≥42 学分专业内核；统一要求修读 C++ 数据结构与算法、应用回归、数据库/Web 系统及机器学习四门核心课 | 均衡的工程-统计双支柱结构，以及全校丰富的 400 级视觉/深度学习/统计选修（含 [EECS 498-007](../深度学习/EECS498.md)） |
+| **UMich**<br>`B.S.E.` / `B.S. in Data Science` | 工程学院 EECS-CSE + 文理学院统计系（双院联席） | 工学与理学两轨共享 ≥42 学分专业内核；统一要求修读 C++ 数据结构与算法、应用回归、数据库/Web 系统及机器学习四门核心课 | 均衡的工程-统计双支柱结构，以及全校丰富的 400 级视觉/深度学习/统计选修（含 [EECS 498-007](../计算机视觉与生成模型/EECS498.md)） |
 | **UW (华盛顿大学)**<br>跨院系 `Data Science Option` & `Minor` | eScience Institute 统筹，Allen CSE / 统计系 / iSchool 等十余院系各自落地 | 去中心化嵌入式认证；全校统一覆盖编程、ML、数据管理、可视化、概率统计与社会伦理六大维度 | 非科班友好的“原专业 + 六维 DS 模块”组合思路，以及 [UW CSE 442](../数据可视化/UWCSE442.md) 可视化与 `SOC 225` 伦理课 |
 | **Waterloo (滑铁卢大学)**<br>`BCS` / `BMath in Data Science` | 独立数学学院（集结 PMATH / AMATH / CO / STAT / Cheriton CS 五系） | 40 门课荣誉制本科 + 最多 6 学期（24 个月）Co-op 工业界全职实习；兼顾数学证明、组合优化、底层系统与数理统计四方面纵深 | `STAT 341`（有限总体计算统计）、独立 `CO` 优化课群（`CO 250/367/463`）与 `CS 451`（Spark 分布式数据系统） |
 
@@ -41,13 +42,13 @@
     | **2. Program Core**<br>（专业核心基石） | **5 门（19–20 credits）** | • **离散数学**：`EECS 203` (*Discrete Mathematics*，4 cr，或 `MATH 465`)<br>• **C++ 编程与初级数据结构**：`EECS 280` (*Programming and Elementary Data Structures*，4 cr，指针内存、OOP 与工程项目)<br>• **数据结构与算法**：`EECS 281` (*Data Structures and Algorithms*，4 cr，高强度 C++ 算法复杂度与工程实现)<br>• **概率与统计理论（选 1 路径）**：`STATS 412` (*Intro to Probability and Statistics*)，或 `STATS/MATH 425` (*Intro to Probability*) + `STATS 426` (*Intro to Theoretical Statistics*，偏研究方向推荐修 `425+426`)<br>• **应用回归分析**：`STATS 413` / `DATASCI 413` (*Applied Regression Analysis*，4 cr，矩阵线性回归、广义线性模型与诊断) |
     | **3. Required Core Technical Electives**<br>（ML 与数据管理双支柱） | **2 门（8 credits）** | • **Machine Learning / Data Mining（二选一，4 cr）**：<br>  - `EECS 445` (*Intro to Machine Learning*，CS 视角：SVM/核方法、神经网络、正则化与无监督学习)<br>  - `STATS 415` / `DATASCI 415` (*Data Mining and Statistical Learning*，统计视角：*ISL/ESL* 体系、树集成、样条、GAM 与高维建模)<br>• **Data Management（二选一，4 cr）**：<br>  - `EECS 484` (*Database Management Systems*，关系代数、SQL、B+树索引、查询优化与事务内核)<br>  - `EECS 485` (*Web Systems*，全栈 Web 架构、MapReduce 分布式处理、搜索引擎 PageRank 与倒排索引) |
     | **4. Data Science Applications Elective**<br>（跨领域应用选修） | **1 门（3–4 credits）** | 从跨院系批准清单中选修，涵盖生物信息学 `BIOINF`、计算社会科学、GIS、工业与运筹工程 `IOE`、计量经济学、金融科技、健康信息学 `SI` 等 |
-    | **5. Advanced Technical Electives (ATEs)**<br>（高阶技术选修） | **至少 8 credits（2–3 门）** | 从 300/400/500 级核准 `EECS`、`STATS`/`DATASCI`、`MATH`、`IOE`（如 `IOE 310`/`413` 运筹优化）、`SI`（NLP/可视化）中选修，代表课：`EECS 492` (AI)、`EECS 487` (NLP)、`EECS 442` (CV)、[EECS 498-007](../深度学习/EECS498.md) (*Deep Learning for Computer Vision*，Justin Johnson 公开课)、`STATS 451` (贝叶斯分析)、`STATS 470` (实验设计)、`STATS 531` (时间序列)、`DATASCI 406` (统计计算) |
+    | **5. Advanced Technical Electives (ATEs)**<br>（高阶技术选修） | **至少 8 credits（2–3 门）** | 从 300/400/500 级核准 `EECS`、`STATS`/`DATASCI`、`MATH`、`IOE`（如 `IOE 310`/`413` 运筹优化）、`SI`（NLP/可视化）中选修，代表课：`EECS 492` (AI)、`EECS 487` (NLP)、`EECS 442` (CV)、[EECS 498-007](../计算机视觉与生成模型/EECS498.md) (*Deep Learning for Computer Vision*，Justin Johnson 公开课)、`STATS 451` (贝叶斯分析)、`STATS 470` (实验设计)、`STATS 531` (时间序列)、`DATASCI 406` (统计计算) |
     | **6. Capstone Experience**<br>（毕业顶点体验） | **1 门（4 credits）** | 大四完成综合顶点课，如 `DATASCI 485` / `STATS 485` (*Capstone Seminar*)、`EECS` 指定系统综合设计课、跨学科工程项目 **MDP (Multidisciplinary Design Program)** 或荣誉毕业论文 |
 
     **站内课程映射**
 
-    * 数学与统计：[MIT 18.01/18.02](../数学基础/MIT-Calculus.md) + [MIT 18.06](../数学基础/MIT1806.md) + [UCB CS70](../数学进阶/CS70.md) → [MIT 18.650](../数理统计/MIT18650.md) + [CMU 36-401/402](../回归与统计建模/CMU36401-402.md) + [统计计算](../数理统计/Statistical-Computing.md) + [Aalto BDA3](../贝叶斯统计/Aalto-BDA3.md) + [时间序列](../回归与统计建模/Time-Series.md)。
-    * 算法、系统与学习：[UCB CS61B](../数据结构与算法/CS61B.md) → [UCB CS186](../数据库系统/CS186.md) / [CMU 15-445](../数据库系统/CMU15445.md) + [ISLP](../机器学习/ISLP.md) / [UCB CS189](../机器学习/CS189.md) + [UMich EECS 498-007](../深度学习/EECS498.md)。
+    * 数学与统计：[MIT 18.01/18.02](../数学基础/MIT-Calculus.md) + [MIT 18.06](../数学基础/MIT1806.md) + [UCB CS70](../数据结构与算法/CS70.md) → [MIT 18.650](../数理统计/MIT18650.md) + [CMU 36-402](../回归与统计建模/CMU36401-402.md) + [统计计算](../统计计算与模拟/index.md) + [Aalto BDA3](../贝叶斯统计/Aalto-BDA3.md) + [时间序列](../回归与统计建模/Time-Series.md)。
+    * 算法、系统与学习：[UCB CS61B](../数据结构与算法/CS61B.md) → [UCB CS186](../数据库系统/CS186.md) / [CMU 15-445](../数据库系统/CMU15445.md) + [ISLP](../机器学习/ISLP.md) / [UCB CS189](../机器学习/CS189.md) + [D2L](../深度学习/D2L.md) / [Stanford CS231N](../计算机视觉与生成模型/CS231N.md)（另可参考 [UMich EECS 498-007](../计算机视觉与生成模型/EECS498.md) 历史视频归档）。
 
 === "UW (华盛顿大学)"
 
@@ -100,10 +101,10 @@
 
     **代表性特色课程与站内映射**
 
-    1. **`STAT 341` — *Computational Statistics and Data Analysis***：不同于从无穷正态总体出发的传统教材，该课以有限总体（Finite Population）的完整属性计算为起点，用梯度下降、牛顿-拉夫逊法与 IRLS 数值求解 Huber 鲁棒损失与分位数损失，再通过抽样机制、置换检验、Bootstrap 与交叉验证推导出统计不确定性（站内对应：[统计计算](../数理统计/Statistical-Computing.md)）。
+    1. **`STAT 341` — *Computational Statistics and Data Analysis***：不同于从无穷正态总体出发的传统教材，该课以有限总体（Finite Population）的完整属性计算为起点，用梯度下降、牛顿-拉夫逊法与 IRLS 数值求解 Huber 鲁棒损失与分位数损失，再通过抽样机制、置换检验、Bootstrap 与交叉验证推导出统计不确定性（站内对应：[统计计算](../统计计算与模拟/index.md)）。
     2. **`CS 451` — *Data-Intensive Distributed Computing***：BCS Data Science 必修大数据系统课（Jimmy Lin 主讲），讲授 MapReduce 与 Apache Spark 执行引擎、分布式图算法、流式计算、大规模文本检索与现代数据仓库架构（站内对应：[现代大规模数据栈](../并行与分布式数据系统/Modern-Data-Systems.md) / [MIT 6.5840](../并行与分布式数据系统/MIT65840.md)）。
     3. **`STAT 441` + `STAT 444` vs. `CS 480` + `CS 485`**：统计系把统计学习拆为分类（`STAT 441`）与高级回归（`STAT 444`）两门重课；CS 系则分设现代 ML/DL 算法（`CS 480`）与统计学习理论基础（`CS 485`，VC 维、Rademacher 复杂度与在线学习）。
-    4. *优化与基础映射*：`MATH 235` 可对照 [MIT 18.065](../数学进阶/MIT18065.md)；`CO 250` 与 `CO 463` 分别对应 [MIT 15.053 / MS&E 111](../最优化与运筹/MSE111-15053.md) 与 [Stanford EE364A](../最优化与运筹/EE364A.md)；`CS 348` 对应 [UCB CS186](../数据库系统/CS186.md) / [CMU 15-445](../数据库系统/CMU15445.md)。
+    4. *优化与基础映射*：`MATH 235` 可对照 [MIT 18.065](../数学进阶/MIT18065.md)；`CO 250` 与 `CO 463` 分别对应 [MIT 15.053（对标 MS&E 111）](../统计决策与运筹/MSE111-15053.md) 与 [Stanford EE364A](../最优化与运筹/EE364A.md)；`CS 348` 对应 [UCB CS186](../数据库系统/CS186.md) / [CMU 15-445](../数据库系统/CMU15445.md)。
 
 ---
 

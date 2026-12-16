@@ -1,6 +1,7 @@
 # MIT — Course 6-14 与 IDSS 数据科学培养体系
 
 > **学校与项目**：Massachusetts Institute of Technology（麻省理工学院，MIT）· Course 6-14（B.S. in Computer Science, Economics, and Data Science）／ IDSS 本科辅修（Minor in Statistics and Data Science）与 MITx MicroMasters  
+> **样本池与口径**：`Pool A（领域与计算联合主修）` ｜ **核对基准**：2025–2026 MIT Catalog 及本地网页快照（2026-12 复核）  
 > **所属架构**：Schwarzman College of Computing（EECS 系 + IDSS 跨学科研究院）× School of Humanities, Arts, and Social Sciences（Economics 经济学系）× Sloan School of Management & Department of Mathematics  
 > **官方直达**：[Course 6-14 官方目录](https://catalog.mit.edu/degree-charts/computer-science-economics-data-science-course-6-14/)（[本地网页快照](./official_catalogs_html/MIT_Course_6-14_CS_Econ_Data_Science_Catalog.html)）｜ [IDSS 本科辅修目录](https://catalog.mit.edu/interdisciplinary/undergraduate-programs/minors/statistics-data-science/)（[本地网页快照](./official_catalogs_html/MIT_IDSS_Minor_Statistics_Data_Science_Catalog.html)）｜ [MIT IDSS 官网](https://idss.mit.edu/academics/) ｜ [MITx MicroMasters](https://micromasters.mit.edu/ds/)
 
@@ -58,7 +59,7 @@ flowchart LR
     click M1 "../../数学基础/MIT1806/" "查看 MIT 18.06"
     click M2 "../../数据结构与算法/CS170-BigDataAlgo/" "查看算法参考：UCB CS 170"
     click M3 "../../概率论/Stat110/" "查看概率参考：Harvard Stat 110"
-    click M4 "../../最优化与运筹/MSE111-15053/" "查看 MIT 15.053 最优化"
+    click M4 "../../统计决策与运筹/MSE111-15053/" "查看 MIT 15.053 最优化"
     click M5 "../../因果推断与实验设计/Causal-Inference/" "查看因果推断专题"
     click M6 "../../图数据科学与网络分析/Network-Science/" "查看复杂网络科学"
     click M7 "../../领域数据科学/MIT14310x/" "查看 MIT 14.310x 实证数据分析"
@@ -78,7 +79,7 @@ flowchart LR
     | **4. Required — Introductory Probability and Statistics（概率统计必修）** | 1 门（12 units，3 选 1） | **`14.30`** (*Intro to Statistical Methods in Economics*)、**`18.600`** (*Probability and Random Variables*) 或 **`6.3700`** (*Introduction to Probability*，原 `6.041`) |
     | **5. Required — Data Science（数据科学必修）** | 1 门（12 units） | 机器学习导论：**`6.3900`** (*Introduction to Machine Learning*，原 `6.036`) |
     | **6. Required — Project-based（两门 CI-M 沟通与研究必修）** | 2 门（21–24 units） | • **工科/数据沟通组（3 选 1，9–12 units，CI-M）**：**`6.UAR[J]`** (*Seminar in Undergraduate Advanced Research*)、**`6.UAT`** (*Oral Communication*) 或 **`15.276`** (*Communicating with Data*)；<br>• **经济学研究与沟通组（4 选 1，12 units，CI-M）**：**`14.05`** (*Intermediate Macroeconomics*，亦可按目录注释选用 `14.03`)、**`14.18`** (*Mathematical Economic Modeling*)、**`14.33`** (*Research and Communication in Economics*) 或 **`14.35`** (*Why Markets Fail*) |
-    | **7. Electives — Computer Science Elective（CS 选修）** | 1 门（12 units，4 选 1） | **`6.3260[J]`** (*Networks*，原 `6.207[J]`)、**`6.C395[J]`** (*Algorithmic and Human Decision-Making*)、**`6.C571[J]`** (*Optimization Methods*) 或 [15.053](../最优化与运筹/MSE111-15053.md) (*Optimization Methods in Business Analytics*) |
+    | **7. Electives — Computer Science Elective（CS 选修）** | 1 门（12 units，4 选 1） | **`6.3260[J]`** (*Networks*，原 `6.207[J]`)、**`6.C395[J]`** (*Algorithmic and Human Decision-Making*)、**`6.C571[J]`** (*Optimization Methods*) 或 [15.053](../统计决策与运筹/MSE111-15053.md) (*Optimization Methods in Business Analytics*) |
     | **8. Electives — Economics Electives（经济学选修）** | 3 门（36 units） | 从 **Data Science** 与 **Theory** 两组中共选 3 门，且**每组至少选 1 门**：<br>• *Data Science 组*（14 门）：如 **`14.20`**（产业组织）、**`14.27`**（数字经济）、**`14.36`**（高级计量）、**`14.38`**（ML/AI 因果与结构参数推断）、**`14.39`**（大规模决策与推断）、`14.41`/`14.64`/`14.75`/`15.780` 等；<br>• *Theory 组*（8 门）：如 `14.04`（中级微观理论）、**`14.12`**（博弈论应用）、`14.13`（行为经济学）、**`14.15[J]`**（网络）、`14.16`（策略与信息）、**`14.19`**（市场设计）、`14.26[J]`、`14.54` |
 
 === "IDSS 本科辅修（Minor）"
@@ -91,7 +92,7 @@ flowchart LR
     | **2. Foundation 2** | 1 门（12 units） | [18.06](../数学基础/MIT1806.md) (*Linear Algebra*)、`18.03` (*Differential Equations*) 或 `2.087` (*Engineering Mathematics: Linear Algebra and ODEs*) |
     | **3. Statistics 1** | 1 门（12 units） | **`6.3700`**（原 `6.041` *Intro to Probability*）、**`18.600`** (*Probability and Random Variables*)、**`14.30`** (*Intro to Statistical Methods in Economics*)、`1.010`、`9.07`、`15.069`、`16.09` |
     | **4. Statistics 2** | 1 门（12 units） | [18.650](../数理统计/MIT18650.md)`[J]` (*Fundamentals of Statistics*)、**`14.32`** (*Econometric Data Science*) 或 **`15.075[J]`** (*Statistical Thinking and Data Analysis*) |
-    | **5. Computation & Data Analysis** | 2 门（24 units） | 11 选 2，代表课包括：**`6.3900`** (*Intro to Machine Learning*)、**`6.3800`** (*Intro to Inference*)、[18.065](../数学进阶/MIT18065.md) (*Matrix Methods in Data Analysis, Signal Processing, and Machine Learning*)、[15.053](../最优化与运筹/MSE111-15053.md) (*Optimization Methods in Business Analytics*)、**`14.36`** (*Advanced Econometrics*)、`6.8301` (*Advances in Computer Vision*)、`6.8711[J]`、`1.00`、`2.086`、`16.90`、`18.642` |
+    | **5. Computation & Data Analysis** | 2 门（24 units） | 11 选 2，代表课包括：**`6.3900`** (*Intro to Machine Learning*)、**`6.3800`** (*Intro to Inference*)、[18.065](../数学进阶/MIT18065.md) (*Matrix Methods in Data Analysis, Signal Processing, and Machine Learning*)、[15.053](../统计决策与运筹/MSE111-15053.md) (*Optimization Methods in Business Analytics*)、**`14.36`** (*Advanced Econometrics*)、`6.8301` (*Advances in Computer Vision*)、`6.8711[J]`、`1.00`、`2.086`、`16.90`、`18.642` |
     | **6. Capstone Subject** | 1 项（12 units） | **`IDS.012[J]`** (*Statistics, Computation and Applications*)；或 **`6.C01`** (*Modeling with Machine Learning: from Algorithms to Applications*) 搭配任一 6-unit 学科模块（`6.C011`、`1.C01`、`2.C01`、`3.C01[J]`、`7.C01`、`22.C01`，须同步修读方可获学分） |
 
 === "MITx MicroMasters（全球在线）"
@@ -116,8 +117,8 @@ flowchart LR
 | :--- | :--- | :--- | :--- | :--- |
 | **计算与数据科学启蒙** | **`6.100A` + `6.100B`**<br>*(原 `6.0001` + `6.0002`)* | Intro to CS Programming in Python / Intro to Computational Thinking and Data Science | Python 计算机科学编程导论 / 计算思维与数据科学导论 | John Guttag 主创。`6.100B` 在大一即引入背包与图最优化建模、动态规划、随机游走、蒙特卡洛模拟、置信区间实验与曲线拟合过拟合分析（站内 Python 入门可对照 [CS50P](../编程入门/CS50P.md) / [UCB CS 61A](../编程入门/CS61A.md)）。 |
 | **数学与最优化** | **[18.06](../数学基础/MIT1806.md)** / **`18.C06`** | Linear Algebra / Linear Algebra and Optimization | 线性代数 / 线性代数与最优化 | Gilbert Strang 创立的线性代数经典课（四个基本子空间、投影与最小二乘、特征值、SVD，进阶矩阵见 [MIT 18.065](../数学进阶/MIT18065.md)）；新版 `18.C06` 直接在线代课程内融合梯度下降、凸性与线性/二次规划对偶。 |
-| | **[15.053](../最优化与运筹/MSE111-15053.md)** / **`6.C571[J]`** | Optimization Methods in Business Analytics / Optimization Methods | 商业分析中的最优化方法 / 最优化方法 | 均为 `Course 6-14` CS 选修池代表课：涵盖线性规划（LP）、灵敏度与影子价格、网络优化模型、整数规划（分支定界）、非线性规划与不确定性优化（高阶凸优化见 [Stanford EE364A](../最优化与运筹/EE364A.md)）。 |
-| **算法与机器学习** | **`6.1210`** *(原 `6.006`)*<br>**`6.1220[J]`** *(原 `6.046J`)* | Introduction to Algorithms / Design and Analysis of Algorithms | 算法导论 / 算法设计与分析 | 《算法导论》（CLRS）发源地课程，`Course 6-14` 双必修：数据结构、哈希、最短路与动态规划；`6.1220[J]` 深入网络流、线性规划归约、随机算法、密码学算法与摊还/近似复杂度分析（站内算法对照 [UCB CS 170](../数据结构与算法/CS170-BigDataAlgo.md)，前置离散对照 [UCB CS 70](../数学进阶/CS70.md)）。 |
+| | **[15.053](../统计决策与运筹/MSE111-15053.md)** / **`6.C571[J]`** | Optimization Methods in Business Analytics / Optimization Methods | 商业分析中的最优化方法 / 最优化方法 | 均为 `Course 6-14` CS 选修池代表课：涵盖线性规划（LP）、灵敏度与影子价格、网络优化模型、整数规划（分支定界）、非线性规划与不确定性优化（高阶凸优化见 [Stanford EE364A](../最优化与运筹/EE364A.md)）。 |
+| **算法与机器学习** | **`6.1210`** *(原 `6.006`)*<br>**`6.1220[J]`** *(原 `6.046J`)* | Introduction to Algorithms / Design and Analysis of Algorithms | 算法导论 / 算法设计与分析 | 《算法导论》（CLRS）发源地课程，`Course 6-14` 双必修：数据结构、哈希、最短路与动态规划；`6.1220[J]` 深入网络流、线性规划归约、随机算法、密码学算法与摊还/近似复杂度分析（站内算法对照 [UCB CS 170](../数据结构与算法/CS170-BigDataAlgo.md)，前置离散对照 [UCB CS 70](../数据结构与算法/CS70.md)）。 |
 | | **`6.3900`** *(原 `6.036`)* | Introduction to Machine Learning | 机器学习导论 | EECS 本科机器学习主力课：线性分类与回归、正则化、梯度下降、神经网络与卷积网络、状态机与循环网络、强化学习（MDP/Q-Learning）、决策树与聚类（站内对照 [Stanford CS 229](../机器学习/CS229.md) 或 [UCB CS 189](../机器学习/CS189.md)）。 |
 | | **`6.3800`** *(原 `6.008`)* | Introduction to Inference | 推断导论 | IDSS 本科辅修 Computation & Data Analysis 选修课，融合信息论与概率图模型：有向/无向图模型、消息传递算法、隐马尔可夫模型（HMM 维特比解码）、卡尔曼滤波、EM 算法与变分/MCMC 推断。 |
 | **概率与现代数理统计** | **`18.600`** / **`6.3700`** *(原 `6.041`)* | Probability and Random Variables / Introduction to Probability | 概率与随机变量 / 概率论导论 | 基于微积分的概率空间、多维随机变量变换、条件分布与条件期望、特征函数、中心极限定理与随机过程导引（站内概率主干见 [Harvard Stat 110](../概率论/Stat110.md) / [UCB Data 140](../概率论/Data140.md)）。 |
@@ -134,10 +135,10 @@ flowchart LR
 ### 值得借鉴的设计
 
 * **打通“预测模型 → 因果效应 → 机制设计”的决策链条**：在双边市场定价、广告竞价、推荐策略与公共政策评估中，预测相关性和评估干预效果是两个不同层次的问题。MIT 将计量因果推断（`14.32`）和博弈与市场设计（`14.12`/`14.19`）写入本科主修主干，清楚标明了算法工程之外的另一条重要纵深。
-* **线性代数、最优化与现代数理统计紧密耦合**：无论是新设立的 `18.C06[J]`（线性代数与最优化融合课），还是 `6-14` CS 选修池中的 [15.053](../最优化与运筹/MSE111-15053.md) / `6.C571[J]`，都强调优化方法的底层位置；而 IDSS 体系中的 [18.650](../数理统计/MIT18650.md) 跳过了繁琐的传统查表套路，直接用渐近分析、集中不等式、Fisher 信息下界与广义线性模型串联统计推断，与机器学习理论过渡顺畅。
+* **线性代数、最优化与现代数理统计紧密耦合**：无论是新设立的 `18.C06[J]`（线性代数与最优化融合课），还是 `6-14` CS 选修池中的 [15.053](../统计决策与运筹/MSE111-15053.md) / `6.C571[J]`，都强调优化方法的底层位置；而 IDSS 体系中的 [18.650](../数理统计/MIT18650.md) 跳过了繁琐的传统查表套路，直接用渐近分析、集中不等式、Fisher 信息下界与广义线性模型串联统计推断，与机器学习理论过渡顺畅。
 * **公开度高、结构严谨的 MicroMasters 路线**：对于希望在有限时间内完成高强度理论与编程训练的自学者，IDSS MicroMasters 的 `6.431x`（概率）→ [18.6501x](../数理统计/MIT18650.md)（数理统计）→ `6.86x`（机器学习）→ [14.310x](../领域数据科学/MIT14310x.md)（社会科学实证与因果）四课序列公开资料齐备、难度递进明确。
 
 ### 局限性与自学可裁剪之处
 
-* **数据工程与关系数据库比重让位于算法与数学理论**：在 `Course 6-14` 和 IDSS Minor 中，关系数据库系统（`6.5830`，原 `6.830`）与分布式工程系统并非必修，`6-14` 的计算机学分高度集中在编程导论（`6.1000` / `6.100A+B`）、离散数学（`6.1200[J]`）、算法分析（`6.1210`/`6.1220[J]`）与机器学习（`6.3900`）。面向工业界数据平台或工程岗位的自学者，宜对照 [UC Berkeley](./UC-Berkeley.md) 补齐 [Data 100](../数据科学导论/Data100.md) 与 [Data 101](../数据库系统/Data101.md) / [CS 186](../数据库系统/CS186.md)。
+* **数据工程与关系数据库比重让位于算法与数学理论**：在 `Course 6-14` 和 IDSS Minor 中，关系数据库系统（`6.5830`，原 `6.830`）与分布式工程系统并非必修，`6-14` 的计算机学分高度集中在编程导论（`6.1000` / `6.100A+B`）、离散数学（`6.1200[J]`）、算法分析（`6.1210`/`6.1220[J]`）与机器学习（`6.3900`）。面向工业界数据平台或工程岗位的自学者，宜对照 [UC Berkeley](./UC-Berkeley.md) 补齐 [Data 100](../数据科学导论/Data100.md) 与 [Data 101](../数据工程与集成/Data101.md) / [CS 186](../数据库系统/CS186.md)。
 * **按个人目标裁剪经济学深度与理工通识**：完整修读 `Course 6-14` 需要同时负担 MIT 的物理/化学/生物通识课（GIRs）以及多门中高级经济学理论课，跨度较大。如果不以计量经济或机制设计为主要方向，自学者完全可以以 IDSS Minor 的 6 组模块（7 门课）或 MicroMasters 四课为主线，再按兴趣叠加 MIT 公开度很高的交叉领域课，例如 [MIT 18.S191 科学计算](../领域数据科学/MIT18S191.md)、[MIT 18.S096 量化金融](../领域数据科学/MIT18S096.md) 或 [MIT 6.047 计算生物学](../领域数据科学/CompBio.md)。

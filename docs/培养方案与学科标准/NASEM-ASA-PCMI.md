@@ -37,13 +37,13 @@ NASEM 委员会在报告第二章提出了一个核心判断：本科数据科�
 | 1 | `Mathematical foundations` | 数学基础 | 线代/SVD、多元微积分、最优化与离散图论 | [MIT 18.06](../数学基础/MIT1806.md) · [MIT 18.065](../数学进阶/MIT18065.md) · [EE364A](../最优化与运筹/EE364A.md) |
 | 2 | `Computational foundations` | 计算基础 | 算法抽象、多语言编程、蒙特卡洛模拟与分布式常识 | [UCB CS61A](../编程入门/CS61A.md) · [CS61B](../数据结构与算法/CS61B.md) · [现代大规模数据栈](../并行与分布式数据系统/Modern-Data-Systems.md) |
 | 3 | `Statistical foundations` | 统计基础 | 变异性与不确定性、抽样与实验设计、推断与因果 | [Stat 110](../概率论/Stat110.md) · [MIT 18.650](../数理统计/MIT18650.md) · [因果推断](../因果推断与实验设计/Causal-Inference.md) |
-| 4 | `Data management and curation` | 数据管理与策展 | 多源采集、缺失值与脏数据清洗、SQL/NoSQL 与血缘 | [UCB Data 101](../数据库系统/Data101.md) · [UCB CS186](../数据库系统/CS186.md) |
+| 4 | `Data management and curation` | 数据管理与策展 | 多源采集、缺失值与脏数据清洗、SQL/NoSQL 与血缘 | [UCB Data 101](../数据工程与集成/Data101.md) · [UCB CS186](../数据库系统/CS186.md) |
 | 5 | `Data description and visualization` | 数据描述与可视化 | 探索性分析（EDA）、感知编码原则与高维交互图表 | [UW CSE 442](../数据可视化/UWCSE442.md) · [MIT 6.859](../数据可视化/MIT6859.md) |
-| 6 | `Data modeling and assessment` | 数据建模与评估 | 兼顾统计机理与算法预测、样本外验证与敏感性审计 | [ISLP](../机器学习/ISLP.md) · [CMU 36-401/402](../回归与统计建模/CMU36401-402.md) · [UCB CS189](../机器学习/CS189.md) |
+| 6 | `Data modeling and assessment` | 数据建模与评估 | 兼顾统计机理与算法预测、样本外验证与敏感性审计 | [ISLP](../机器学习/ISLP.md) · [CMU 36-402](../回归与统计建模/CMU36401-402.md) · [UCB CS189](../机器学习/CS189.md) |
 | 7 | `Workflow and reproducibility` | 工作流与可复现性 | 全脚本化流水线、文学化编程与版本/容器环境锁定 | [可复现数据科学软件工程](../软件工程/Data-SWE-Reproducibility.md) · [Git](../必学工具/Git.md) · [文档与排版](../必学工具/文档与排版.md) |
 | 8 | `Communication and teamwork` | 沟通与团队协作 | 受众导向叙事、诚实汇报不确定性与跨学科协同 | [UCB Data 100](../数据科学导论/Data100.md) · [《求真数据科学》](../好书推荐.md) |
 | 9 | `Domain-specific considerations` | 领域特定考量 | 领域问题框定、尊重学科先验机理与真实场景验证 | [MIT 14.310x](../领域数据科学/MIT14310x.md) · [MIT 18.S191](../领域数据科学/MIT18S191.md) · [生物信息](../领域数据科学/CompBio.md) |
-| 10 | `Ethical problem solving` | 伦理问题求解 | 隐私保密、公平性与偏见审计、《数据科学家誓言》 | [UC Berkeley HCE](./UC-Berkeley.md) · [ACM-DS2021 DP/PR](./ACM-2021.md) |
+| 10 | `Ethical problem solving` | 伦理问题求解 | 隐私保密、公平性与偏见审计、《数据科学家誓言》 | [数据伦理与隐私导览](../数据伦理与隐私/index.md) · [UCB Data 104](../数据伦理与隐私/Data104.md) · [NYU RDS](../数据伦理与隐私/NYU-RDS.md) · [Harvard CS208](../数据伦理与隐私/Harvard-CS208.md) · [ACM-DS2021 DP/PR](./ACM-2021.md) |
 
 ### 2.2 十大支柱详细内涵
 
@@ -178,12 +178,12 @@ NASEM 委员会在报告第二章提出了一个核心判断：本科数据科�
     | 1 | **Intro to Data Science I** | 大一上零门槛起步，结合 R/Python 编程、可视化探索、初级清洗与重抽样推断处理真实数据集 | [UCB Data 8](../数据科学导论/Data8.md) |
     | 2 | **Intro to Data Science II** | 大一下进阶数据获取、SQL、模块化编程、交互可视化与预测建模初阶 | [UCB Data 100](../数据科学导论/Data100.md) |
     | 3 | **Math for Data Science I** | 面向数据的线性代数、矩阵投影与多元微积分梯度直觉 | [MIT 18.06](../数学基础/MIT1806.md) · [MIT 18.065](../数学进阶/MIT18065.md) |
-    | 4 | **Math for Data Science II** | 面向数据的概率建模、随机模拟与最优化基础 | [UCB Data 140](../概率论/Data140.md) · [MS&E 111 / 15.053](../最优化与运筹/MSE111-15053.md) |
+    | 4 | **Math for Data Science II** | 面向数据的概率建模、随机模拟与最优化基础 | [UCB Data 140](../概率论/Data140.md) · [MS&E 111 / 15.053](../统计决策与运筹/MSE111-15053.md) |
     | 5 | **Algorithms and Software Foundations** | 数据结构、算法复杂度、软件工程工具链与可扩展计算 | [UCB CS61B](../数据结构与算法/CS61B.md) · [可复现软件工程](../软件工程/Data-SWE-Reproducibility.md) |
-    | 6 | **Data Curation — Databases and Data Management** | 关系/非关系数据库架构、ETL 管道、数据治理与隐私安全 | [UCB Data 101](../数据库系统/Data101.md) · [UCB CS186](../数据库系统/CS186.md) |
-    | 7 | **Statistical Foundations and Linear Models** | 现代统计推断、实验设计、多元回归与广义线性模型诊断 | [MIT 18.650](../数理统计/MIT18650.md) · [Stanford STATS 191](../回归与统计建模/STATS191.md) · [CMU 36-401/402](../回归与统计建模/CMU36401-402.md) |
+    | 6 | **Data Curation — Databases and Data Management** | 关系/非关系数据库架构、ETL 管道、数据治理与隐私安全 | [UCB Data 101](../数据工程与集成/Data101.md) · [UCB CS186](../数据库系统/CS186.md) |
+    | 7 | **Statistical Foundations and Linear Models** | 现代统计推断、实验设计、多元回归与广义线性模型诊断 | [MIT 18.650](../数理统计/MIT18650.md) · [Stanford STATS 191](../回归与统计建模/STATS191.md) · [CMU 36-402](../回归与统计建模/CMU36401-402.md) |
     | 8 | **Machine Learning and Data Mining** | 监督与无监督学习算法、交叉验证、高维特征学习与集成建模 | [ISLP](../机器学习/ISLP.md) · [UCB CS189](../机器学习/CS189.md) |
-    | 9 | **Domain Elective / Advanced Modeling** | 结合特定应用领域的时空、网络、文本或因果建模课程 | [UCB Data 102](../因果推断与实验设计/Data102.md) · [领域数据科学](../DS学习规划.md#33) |
+    | 9 | **Domain Elective / Advanced Modeling** | 结合特定应用领域的时空、网络、文本或因果建模课程 | [UCB Data 102](../统计决策与运筹/Data102.md) · [领域数据科学](../DS学习规划.md#33) |
     | 10 | **Data Science Capstone** | 全周期真实开放课题实战、伦理审查与利益相关者交付汇报 | 个人野生原始数据端到端项目（见 [DS 学习规划](../DS学习规划.md)） |
 
 ---
@@ -205,8 +205,8 @@ NASEM 委员会在报告第二章提出了一个核心判断：本科数据科�
 
 两份报告原本面向大学本科专业建设，但其中的教学重构思路同样适用于个人自学规划：
 
-1. **借鉴 PCMI 的螺旋推进思路，避免在纯先修阶段过早耗尽耐心**：不少自学者一开始便购入多本厚重的数学分析、高等代数与测度论教材，打算全部啃完再写第一行分析代码，结果很容易在中途停滞。参考 PCMI 的 *Intro to DS First* 原则（也是 [UC Berkeley](./UC-Berkeley.md) 课表的实践逻辑），完全可以在第一阶段就用 [UCB Data 8](../数据科学导论/Data8.md) 或 [Data 100](../数据科学导论/Data100.md) 处理真实数据、通过计算机重抽样建立推断直觉，再同步补强面向数据科学的数学模块——重点投入线性代数与矩阵方法（[MIT 18.06](../数学基础/MIT1806.md) / [MIT 18.065](../数学进阶/MIT18065.md)）、多元梯度与最优化（[MS&E 111 / 15.053](../最优化与运筹/MSE111-15053.md) / [EE364A](../最优化与运筹/EE364A.md)）和独立概率论（[Harvard Stat 110](../概率论/Stat110.md) / [UCB Data 140](../概率论/Data140.md)），跳过与数据科学关联较弱的繁琐积分技巧。当然，若个人本身偏好先打牢数理与计算机底座，也可以参考 [ETH Zürich & 北大路线](../DS学习规划.md) 并在先修期穿插小规模数据练习。
-2. **用 NASEM 十大支柱做阶段性自我查漏**：市面上的常见教程大多集中在编程语法（支柱 2）、基础画图（支柱 5）和调用机器学习模型（支柱 6），却经常省略支柱 3（抽样偏差、实验设计与因果推断：[A/B Testing](../因果推断与实验设计/AB-Testing.md) / [因果推断](../因果推断与实验设计/Causal-Inference.md)）、支柱 4（数据策展与数据库：[UCB Data 101](../数据库系统/Data101.md)）、支柱 7（可复现流水线：[可复现数据科学软件工程](../软件工程/Data-SWE-Reproducibility.md)）以及支柱 9–10（领域语境与伦理审计）。每隔一两个阶段对照这份清单自检，能较快发现知识结构中的盲区。
+1. **借鉴 PCMI 的螺旋推进思路，避免在纯先修阶段过早耗尽耐心**：不少自学者一开始便购入多本厚重的数学分析、高等代数与测度论教材，打算全部啃完再写第一行分析代码，结果很容易在中途停滞。参考 PCMI 的 *Intro to DS First* 原则（也是 [UC Berkeley](./UC-Berkeley.md) 课表的实践逻辑），完全可以在第一阶段就用 [UCB Data 8](../数据科学导论/Data8.md) 或 [Data 100](../数据科学导论/Data100.md) 处理真实数据、通过计算机重抽样建立推断直觉，再同步补强面向数据科学的数学模块——重点投入线性代数与矩阵方法（[MIT 18.06](../数学基础/MIT1806.md) / [MIT 18.065](../数学进阶/MIT18065.md)）、多元梯度与最优化（[MS&E 111 / 15.053](../统计决策与运筹/MSE111-15053.md) / [EE364A](../最优化与运筹/EE364A.md)）和独立概率论（[Harvard Stat 110](../概率论/Stat110.md) / [UCB Data 140](../概率论/Data140.md)），跳过与数据科学关联较弱的繁琐积分技巧。当然，若个人本身偏好先打牢数理与计算机底座，也可以参考 [ETH Zürich & 北大路线](../DS学习规划.md) 并在先修期穿插小规模数据练习。
+2. **用 NASEM 十大支柱做阶段性自我查漏**：市面上的常见教程大多集中在编程语法（支柱 2）、基础画图（支柱 5）和调用机器学习模型（支柱 6），却经常省略支柱 3（抽样偏差、实验设计与因果推断：[A/B Testing](../因果推断与实验设计/AB-Testing.md) / [因果推断](../因果推断与实验设计/Causal-Inference.md)）、支柱 4（数据策展与数据库：[UCB Data 101](../数据工程与集成/Data101.md)）、支柱 7（可复现流水线：[可复现数据科学软件工程](../软件工程/Data-SWE-Reproducibility.md)）以及支柱 9–10（领域语境与伦理审计）。每隔一两个阶段对照这份清单自检，能较快发现知识结构中的盲区。
 3. **补上一份外部领域的原始数据顶石项目（Capstone）**：呼应 PCMI 板块 6 的毕业要求，与其反复在已清洗完毕的竞赛表上刷分，不如挑一个自己熟悉或感兴趣的实际领域（例如公共政策、医疗健康、金融量化、城市交通或自然科学，对应 [领域数据科学](../DS学习规划.md#33) 入口），自己从公开接口或档案中采集一份带有缺失与口径冲突的原始数据，走完问题界定、清洗治理、建模评估、不确定性说明到可复现报告发布的完整流程。
 
 ---

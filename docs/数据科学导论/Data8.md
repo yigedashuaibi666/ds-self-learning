@@ -1,6 +1,6 @@
 # UCB Data 8: Foundations of Data Science
 
-> **内容状态**：`🟡 社区口碑校验` ｜ **最近核验**：2026-12
+> **内容状态**：`🟡 社区口碑校验` ｜ **自学可行性**：`A 级`（开源教材、历届完整作业仓库与本地 `otter-grader` 公开测试包齐全） ｜ **最近核验**：2026-12
 
 ## 基本信息
 
@@ -8,14 +8,14 @@
 * **语言与工具**：`Python`（使用课程封装表格库 `datascience`、`NumPy` 与 `Jupyter Notebook`）
 * **课程难度**：🌟
 * **预计学时**：35～45 小时（含精读开源教材与独立跑通 Lab / Homework Notebook）
-* **推荐自学学期**：`Spring 2022` / `Fall 2023`（GitHub [data-8 组织](https://github.com/data-8) 公开了 `materials-sp22`、`materials-fa23` 等完整 Jupyter Notebook 讲义、数据集与本地 `otter-grader` 练习包，配合 [课程官网](https://www.data8.org/) 与免费开源教材可完整自学）
+* **推荐自学学期**：`Fall 2024` / `Spring 2025`（GitHub [data-8 组织](https://github.com/data-8) 持续公开 `materials-fa24`、`materials-sp25` 等完整 Jupyter Notebook 讲义、数据集、考卷库与本地 `otter-grader` 公开测试包，配合 [课程官网](https://www.data8.org/) 与免费开源教材可完整自学）
 * **核心入口**：[UCB Data 8 课程官网](https://www.data8.org/) ｜ [开源教材 Computational and Inferential Thinking](https://inferentialthinking.com/) ｜ [GitHub 作业仓库 (data-8)](https://github.com/data-8)
 
 ## 课程定位与核心内容
 
 `Data 8` 由加州大学伯克利分校统计学家 Ani Adhikari 与计算机科学家 John DeNero、David Wagner 联合创立，是 [UC Berkeley 培养方案](../培养方案与学科标准/UC-Berkeley.md) 中面向全校各专业新生的数据科学第一课，也已被哈佛、康奈尔、芝加哥大学等上百所高校直接引进或改编。它在本科教学上最核心的变革，是采用自顶向下的数据驱动范式，打破“必须先学完一年微积分和一学期通用编程才能接触统计推断”的传统顺序。
 
-传统概统入门课往往花大量时间推导积分与渐近分布，不少学习者背完公式后仍难以讲清 `p` 值和置信区间的含义。`Data 8` 刻意绕开复杂的解析推导，转而让学生从前几周就编写几十行 Python 循环对真实数据执行随机模拟、**Bootstrap 自助重抽样**与 **Permutation A/B 置换检验**——在屏幕上亲手生成上万次重抽样经验分布后，抽样变异性、假设检验、中心极限定理与简单预测的统计直觉会变得非常具体。
+传统概统入门课往往花大量时间推导积分与渐近分布，不少学习者背完公式后仍难以讲清 `p` 值和置信区间的含义。`Data 8` 刻意绕开复杂的解析推导，先让学生从第一周起用 Python 处理真实数据并做探索性可视化，随后逐步引入随机模拟、**Permutation A/B 置换检验**与 **Bootstrap 自助重抽样**——在屏幕上亲手生成上万次重抽样经验分布后，抽样变异性、假设检验、中心极限定理与简单预测的统计直觉会变得非常具体。
 
 * **核心模块**：
     * **表格处理与探索性可视化**：借助课程定制库 `datascience` 学习数据筛选、分组聚合、表连接以及直方图与散点图绘制，在真实人口、金融与公共卫生数据集上完成基础分析。

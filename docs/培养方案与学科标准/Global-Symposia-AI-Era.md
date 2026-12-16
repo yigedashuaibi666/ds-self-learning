@@ -2,7 +2,7 @@
 
 > **核心会议与标准直达**  
 > **美国伯克利年度工坊**：*National Workshop on Data Science Education*（[UC Berkeley CDSS 官网](https://cdss.berkeley.edu/) ｜ 配套方案：[UC Berkeley 培养方案](./UC-Berkeley.md)）  
-> **欧美联盟与闭门峰会**：[Dagstuhl Seminar 25311 原版 PDF](./pdfs/Dagstuhl_25311_2026_Generative_AI_in_Programming_Education.pdf)（[DOI: 10.4230/DagRep.15.7.253](https://doi.org/10.4230/DagRep.15.7.253)） ｜ [ADSA 官网](https://academicdatascience.org/) ｜ [英国皇家统计学会 RSS](https://rss.org.uk/) ｜ [英国 AfDSP 认证标准](https://www.alliancefordatascienceprofessionals.co.uk/)  
+> **欧美联盟与闭门峰会**：[Dagstuhl Seminar 25311 原版 PDF](./pdfs/Dagstuhl_25311_2026_Generative_AI_in_Programming_Education.pdf)（[DOI: 10.4230/DagRep.15.7.253](https://doi.org/10.4230/DagRep.15.7.253)） ｜ [ADSA 官网](https://alliance4datascience.ai/) ｜ [英国皇家统计学会 RSS](https://rss.org.uk/) ｜ [英国 AfDSP 认证标准](https://www.alliancefordatascienceprofessionals.co.uk/)  
 > **中国高校研讨与制度格局**：鄂维南院士与 [北京大学方案](./PKU.md)（[北大数院官网](https://www.math.pku.edu.cn/)） ｜ 朱扬勇《数据学》与 [复旦大学方案](./Fudan.md) ｜ 教育部本科专业目录三类专业（`080910T` / `071203T` / `120108T`）
 
 2023 年以来，全球数据科学高等教育同时经历两股力量的重塑：一方面，早期探索性的本科课程体系逐步定型，数据工程与因果决策开始进入主干课表；另一方面，生成式 AI 与大语言模型（LLM）迅速接管了大量常规数据清洗与基础绘图代码，倒逼各高校重新审视教学内容与考核方式。本页梳理 UC Berkeley 年度教育工坊、欧美跨机构峰会与中国高校及教指委的近年讨论，帮助读者看清前沿教学共识的走向。
@@ -23,8 +23,8 @@
     | :--- | :--- | :--- |
     | **[Data 8](../数据科学导论/Data8.md)**<br>*Foundations of Data Science* | 大一零门槛全校基石课<br>*(配套各院系 Connector Courses)* | 打破“先修一年微积分与传统编程语言再学统计”的惯例，第一周即交织三条线索：① **计算思维**（Python 表操作与可视化）；② **推断思维**（暂缓繁琐渐近推导，先用 **Bootstrap 自助重抽样**与 **Permutation 置换检验**建立置信区间、假设检验与中心极限定理直觉）；③ **真实问题语境**（水资源、警务公平、基因组与经济数据）。 |
     | **[Data 100](../数据科学导论/Data100.md)**<br>*Principles and Techniques of Data Science* | 大二/大三承上启下主干课<br>（配套 *Learning Data Science*） | 以完整的 **Data Science Lifecycle（数据科学生命周期）** 为主线：从问题定义与抽样代表性审视出发，串联 **Pandas + SQL + 正则表达式** 脏数据清洗、基于视觉感知的深度 EDA，到**经验风险最小化（ERM）**框架下的线性回归、逻辑回归、正则化与交叉验证，把数据工程准备与统计机器学习方法衔接起来。 |
-    | **[Data 101](../数据库系统/Data101.md)**<br>*Data Engineering* | 高年级数据工程补位主干课<br>*(2022–2025 研讨会重点推广)* | 针对传统 DS 毕业生“只会处理装得进单机内存的单个 CSV”的短板，集中训练大规模杂乱数据的系统工程：关系与文档/半结构化混合存储、查询与转换性能优化、**数据质量校验契约（Data Quality & Schema Validation）**、ETL/ELT 管道编排与数据血缘版本管理。 |
-    | **[Data 102](../因果推断与实验设计/Data102.md)**<br>*Data, Inference, and Decisions* | 高年级因果推断与序贯决策课<br>*(由 Michael I. Jordan 等设计)* | 将原本多见于研究生阶段的现代决策理论引入本科，直面“预测准确不等于决策正确”：覆盖大规模多重检验与**假发现率控制（FDR）**、贝叶斯层次推断、**观测数据因果推断**（潜在结果框架、混杂控制、倾向得分、工具变量）、**多臂老虎机与强化学习在线决策（Bandits & RL）**、差分隐私及动态社会反馈回路中的公平性问题。 |
+    | **[Data 101](../数据工程与集成/Data101.md)**<br>*Data Engineering* | 高年级数据工程补位主干课<br>*(2022–2025 研讨会重点推广)* | 针对传统 DS 毕业生“只会处理装得进单机内存的单个 CSV”的短板，集中训练大规模杂乱数据的系统工程：关系与文档/半结构化混合存储、查询与转换性能优化、**数据质量校验契约（Data Quality & Schema Validation）**、ETL/ELT 管道编排与数据血缘版本管理。 |
+    | **[Data 102](../统计决策与运筹/Data102.md)**<br>*Data, Inference, and Decisions* | 高年级因果推断与序贯决策课<br>*(由 Michael I. Jordan 等设计)* | 将原本多见于研究生阶段的现代决策理论引入本科，直面“预测准确不等于决策正确”：覆盖大规模多重检验与**假发现率控制（FDR）**、贝叶斯层次推断、**观测数据因果推断**（潜在结果框架、混杂控制、倾向得分、工具变量）、**多臂老虎机与强化学习在线决策（Bandits & RL）**、差分隐私及动态社会反馈回路中的公平性问题。 |
     | **[Data 140](../概率论/Data140.md) + `HCE`**<br>*Probability for DS* & *Human Contexts and Ethics* | 概率数学支柱 + 嵌入式伦理底座 | `Data 140` 结合编程模拟与数学推导重构面向数据科学的概率论；**`HCE`（人类语境与伦理）**既设独立的历史与社会学视角核心课，也通过跨学科团队将隐私、权力结构与偏见审计案例嵌入 `Data 8/100/102` 的日常编程作业。 |
 
     **五门核心课的免费开源教材与讲义官网**：
@@ -33,7 +33,7 @@
     * `Data 100` 开源教材 *Learning Data Science*（O'Reilly 2023 出版 & 在线免费）：[learningds.org](https://learningds.org/)
     * `Data 101`（*Data Engineering*）课程主页与讲义：[data101.org](https://data101.org/)
     * `Data 102`（*Data, Inference, and Decisions*）开源讲义读本：[data102.org](https://data102.org/)
-    * `Data 140`（*Probability for Data Science*）在线教材：[prob140.org](https://prob140.org/)
+    * `Data 140`（*Probability for Data Science*）在线教材：[data140.org](https://data140.org/)
 
 === "2023–2026 研讨焦点：Generative AI 下的教学重构"
 
@@ -58,7 +58,7 @@
 
 === "ADSA (北美院长联盟)"
 
-    **ADSA（Academic Data Science Alliance）** 是北美最具影响力的高校数据科学学院院长与项目主任联盟。2023–2025 年间，该组织将其正式名称拓展升级为 **Alliance for Data Science and AI**（官网：[academicdatascience.org](https://academicdatascience.org/)），并在 2023 圣安东尼奥年会、2024 密歇根大学安娜堡年会及 2025–2026 年会上确立了两项核心原则：
+    **ADSA（Academic Data Science Alliance）** 是北美最具影响力的高校数据科学学院院长与项目主任联盟。2023–2025 年间，该组织将其正式名称拓展升级为 **Alliance for Data Science and AI**（官网已迁至 [alliance4datascience.ai](https://alliance4datascience.ai/)），并在 2023 圣安东尼奥年会、2024 密歇根大学安娜堡年会及 2025–2026 年会上确立了两项核心原则：
 
     * **既推进 AI 融合，也坚持 *"Keeping Data Science Broad"*（保持数据科学的学科广度）**：与会院长警示，不应因为生成式 AI 受关注就把数据科学专业窄化为“大模型微调与提示词工程”。气候变化、公共卫生、生物多样性、人口普查与社会公平等议题依然高度依赖实验设计、空间统计、数据治理与可解释建模。
     * **摒弃形式化的“单节伦理课（Token Ethics Lecture）”**：主张将负责任的数据科学与 AI（Responsible DS & AI）作为师资评价、科研审查与每一门核心技术课的常态要求。
@@ -112,7 +112,7 @@
     **五大知识支柱与 AI for Science 演进**：
 
     1. **连续数学与离散数学统一底座**：在低年级同步修读高标准的《数学分析》《高等代数 / 线性代数》与《离散数学 / 集合论与图论》，弥合连续数学与计算离散数学的割裂；
-    2. **现代概率统计与随机过程主干**：涵盖《概率论》《数理统计》及比重突出的《应用随机过程》（马尔可夫链、随机动态系统与 MCMC 模拟，参考 [应用随机过程与信息论](../数学进阶/Stochastic-Information.md)）；
+    2. **现代概率统计与随机过程主干**：涵盖《概率论》《数理统计》及比重突出的《应用随机过程》（马尔可夫链、随机动态系统与 MCMC 模拟，参考 [应用随机过程与信息论](../概率论/Stochastic-Information.md)）；
     3. **计算数学与最优化核心模块**：指出深度学习与现代机器学习在数学上本质对应“高维函数逼近 + 大规模非凸/随机最优化 + 数值稳定性控制”，将《数值分析 / 计算方法》（参考 [数值线性代数与科学计算](../数学进阶/Numerical-Analysis.md)）与《最优化理论与算法》（参考 [PKU 最优化方法](../最优化与运筹/PKU-Optimization.md)）设为必修核心；
     4. **计算机算法与分布式系统基础**：涵盖《程序设计基础》《数据结构与算法》《数据库原理与系统》与《并行与分布式计算》；
     5. **统合先导教材与 AI for Science 交叉方向**：鄂维南联合欧高炎、朱占星、董彬编写《数据科学导引》（高等教育出版社），串联预处理、回归/分类/集成/聚类、降维、概率图模型、文本与图网络、深度学习及分布式实践。2023–2026 年间，他进一步推动 **AI for Science（科学智能）** 人才培养，强调在大模型时代应强化“将复杂自然或产业问题提炼为数学与数据模型、融合第一性机理与数据驱动方法”的核心能力（可参考 [MIT 18.S191 科学计算](../领域数据科学/MIT18S191.md)）。
@@ -146,8 +146,8 @@
 
 综合上述国际研讨会与国内改革共识，在生成式 AI 普及的当下规划个人数据科学学习，可以直接参考四条做法：
 
-1. **按 UC Berkeley 四级课程脉络组织递进顺序**：先用 [Data 8](../数据科学导论/Data8.md) 借助 Python 与重抽样模拟建立推断直觉，再进入 [Data 100](../数据科学导论/Data100.md) 贯通清洗、EDA 与经验风险最小化，随后通过 [Data 101](../数据库系统/Data101.md) 与 [现代大规模数据栈](../并行与分布式数据系统/Modern-Data-Systems.md)（如 DuckDB、Parquet、数据质量断言与 ETL 自动化）补齐数据工程短板，高阶再以 [Data 102](../因果推断与实验设计/Data102.md)、[A/B Testing](../因果推断与实验设计/AB-Testing.md) 与 [多臂老虎机](../强化学习与序列决策/Bandits.md) 补足因果与序贯决策能力。
-2. **参考鄂维南体系校准数学投入重心**：减少在偏门手算积分技巧上的耗时，把数学精力集中到线性代数与矩阵分解（[MIT 18.06](../数学基础/MIT1806.md) / [MIT 18.065](../数学进阶/MIT18065.md)）、数值分析与连续最优化（[数值线性代数](../数学进阶/Numerical-Analysis.md) / [PKU 最优化方法](../最优化与运筹/PKU-Optimization.md) / [Stanford EE364A](../最优化与运筹/EE364A.md)）以及概率与随机模拟（[Data 140](../概率论/Data140.md) / [应用随机过程](../数学进阶/Stochastic-Information.md)），既支撑传统统计学习，也为理解深度学习训练机理打底。
+1. **按 UC Berkeley 四级课程脉络组织递进顺序**：先用 [Data 8](../数据科学导论/Data8.md) 借助 Python 与重抽样模拟建立推断直觉，再进入 [Data 100](../数据科学导论/Data100.md) 贯通清洗、EDA 与经验风险最小化，随后通过 [Data 101](../数据工程与集成/Data101.md) 与 [现代大规模数据栈](../并行与分布式数据系统/Modern-Data-Systems.md)（如 DuckDB、Parquet、数据质量断言与 ETL 自动化）补齐数据工程短板，高阶再以 [Data 102](../统计决策与运筹/Data102.md)、[A/B Testing](../因果推断与实验设计/AB-Testing.md) 与 [多臂老虎机](../强化学习与序列决策/Bandits.md) 补足因果与序贯决策能力。
+2. **参考鄂维南体系校准数学投入重心**：减少在偏门手算积分技巧上的耗时，把数学精力集中到线性代数与矩阵分解（[MIT 18.06](../数学基础/MIT1806.md) / [MIT 18.065](../数学进阶/MIT18065.md)）、数值分析与连续最优化（[数值线性代数](../数学进阶/Numerical-Analysis.md) / [PKU 最优化方法](../最优化与运筹/PKU-Optimization.md) / [Stanford EE364A](../最优化与运筹/EE364A.md)）以及概率与随机模拟（[Data 140](../概率论/Data140.md) / [应用随机过程](../概率论/Stochastic-Information.md)），既支撑传统统计学习，也为理解深度学习训练机理打底。
 3. **在学习中划清“独立训练区”与“AI 协同区”**：呼应 Berkeley 研讨会与 Dagstuhl 25311 报告的建议，在基础推导和核心 Lab 阶段尽量独立完成以建立心智模型；进入开放分析课题时，借助 AI 加速清洗与可视化脚手架编写，但把主要注意力放在人工审查隐蔽错误（时间穿越数据泄漏、幸存者偏差、辛普森悖论、多重比较未校正与目标定义错位）以及数据策展与评测基准建设上（配套操作方法见 [AI 辅助数据科学工作流](../必学工具/AI辅助工作流.md) 与 [LLM 评测、RAG 与 Data-Centric AI](../自然语言处理与大模型/LLM-Data-Engineering.md)）。
 4. **对照国内三类专业定位明确个人侧重**：若倾向大数据架构与机器学习工程，可侧重 `080910T` 取向并加强系统与数据库路线；若倾向算法研究、生物统计、量化建模或 AI for Science，可侧重 `071203T` 与 [北京大学](./PKU.md) / [CMU](./CMU.md) 的数理与统计建模路线；若倾向商业分析、产品实验与数据资产治理，则可侧重 `120108T` 与 [Stanford](./Stanford.md) / [MIT Course 6-14](./MIT.md) 的因果、实验与运筹决策路线（完整选路对照见 [DS 学习规划](../DS学习规划.md)）。
 
@@ -157,13 +157,13 @@
 
 * **UC Berkeley 研讨会与开源课程**：
     * UC Berkeley CDSS 官方站点（收录历年 *National Workshop on Data Science Education* 议程与资料）：<https://cdss.berkeley.edu/>
-    * 核心课开源教材与讲义：[Data 8 (inferentialthinking.com)](https://inferentialthinking.com/) ｜ [Data 100 (learningds.org)](https://learningds.org/) ｜ [Data 101 (data101.org)](https://data101.org/) ｜ [Data 102 (data102.org)](https://data102.org/) ｜ [Data 140 (prob140.org)](https://prob140.org/)
+    * 核心课开源教材与讲义：[Data 8 (inferentialthinking.com)](https://inferentialthinking.com/) ｜ [Data 100 (learningds.org)](https://learningds.org/) ｜ [Data 101 (data101.org)](https://data101.org/) ｜ [Data 102 (data102.org)](https://data102.org/) ｜ [Data 140 (data140.org)](https://data140.org/)
 * **欧美教育联盟与研讨报告**：
-    * **ADSA（Alliance for Data Science and AI）** 官网与资源库：<https://academicdatascience.org/>
+    * **ADSA（Alliance for Data Science and AI）** 官网与资源库：<https://alliance4datascience.ai/>
     * **Dagstuhl Seminar 25311 官方报告**：Michelle Craig, Paul Denny, Natalie Kiesler, and James Prather (Eds.), *"Generative AI in Programming Education (Dagstuhl Seminar 25311)"*, *Dagstuhl Reports*, Vol. 15, Issue 7. DOI: <https://doi.org/10.4230/DagRep.15.7.253>（本地 PDF 见页首）
     * **英国皇家统计学会（RSS）与 AfDSP 认证标准**：[RSS 官网](https://rss.org.uk/) ｜ [AfDSP 官网](https://www.alliancefordatascienceprofessionals.co.uk/)
 * **中国数据科学教育文献与官方目录**：
     * **统合教材**：欧高炎、朱占星、董彬、鄂维南 编著，《数据科学导引》，高等教育出版社，2017 年。
     * **北京大学数院培养方案查询**：[北京大学数学科学学院官网](https://www.math.pku.edu.cn/)（本科生教学培养方案栏目）。
-    * **朱扬勇《数据学》**：朱扬勇、熊赟 著，《数据学》，复旦大学出版社，2009 年；英文论文 Zhu, Y., & Xiong, Y. (2009), *"Data Explosion, Data Nature and Dataology"*, in *Proceedings of International Conference on Dataology and Data Science*。
+    * **朱扬勇《数据学》与英文论文**：朱扬勇、熊赟 著，《数据学》，复旦大学出版社，2009 年 12 月；英文论文 Zhu, Y., Zhong, N., & Xiong, Y. (2009), *"Data Explosion, Data Nature and Dataology"*, in *Brain Informatics* (BI 2009), LNCS 5819, pp. 147–158（[DOI: 10.1007/978-3-642-04954-5_25](https://doi.org/10.1007/978-3-642-04954-5_25)）；延伸综述 Zhu, Y., & Xiong, Y. (2015), *"Towards Data Science"*, *Data Science Journal*, 14:8（[DOI: 10.5334/dsj-2015-008](https://doi.org/10.5334/dsj-2015-008)）。
     * **国家教学标准**：教育部高等教育司编，《普通高等学校本科专业类教学质量国家标准》（计算机类 `0809`、统计学类 `0712`、管理科学与工程类 `1201`）及《普通高等学校本科专业目录》。

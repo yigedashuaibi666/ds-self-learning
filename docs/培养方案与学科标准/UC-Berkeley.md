@@ -1,8 +1,9 @@
 # UC Berkeley — B.A. in Data Science（CDSS）
 
 > **学校与学位**：University of California, Berkeley（加州大学伯克利分校）· Bachelor of Arts in Data Science  
+> **样本池与口径**：`Pool A（独立数据科学主修）` ｜ **核对基准**：CDSS 现行本科主修要求（2026-12 复核）  
 > **所属学院**：College of Computing, Data Science, and Society（CDSS，计算、数据科学与社会学院）  
-> **官方直达**：[Academic Guide 主修要求](https://guide.berkeley.edu/undergraduate/degree-programs/data-science/#majorrequirementstext) ｜ [CDSS 本科项目主页](https://cdss.berkeley.edu/academics/data-science-undergraduate-studies/data-science-major) ｜ [Domain Emphases 官方目录](https://cdss.berkeley.edu/academics/data-science-undergraduate-studies/data-science-major/domain-emphases) ｜ [`DATA` 课程目录](https://guide.berkeley.edu/courses/data/)
+> **官方直达**：[CDSS 主修要求总表](https://cdss.berkeley.edu/dsus/academics/majorrequirements) ｜ [Domain Emphasis 官方目录](https://cdss.berkeley.edu/dsus/academics/domain-emphasis) ｜ [`DATA` 课程目录](https://guide.berkeley.edu/courses/data/)
 
 ---
 
@@ -58,8 +59,8 @@ flowchart LR
     click B2 "../../编程入门/CS61A/" "查看 UCB CS 61A"
     click B3 "../../数据科学导论/Data100/" "查看 UCB Data 100"
     click B4 "../../概率论/Data140/" "查看 UCB Data 140"
-    click B5 "../../数据库系统/Data101/" "查看 UCB Data 101"
-    click B6 "../../因果推断与实验设计/Data102/" "查看 UCB Data 102"
+    click B5 "../../数据工程与集成/Data101/" "查看 UCB Data 101"
+    click B6 "../../统计决策与运筹/Data102/" "查看 UCB Data 102"
     click B7 "#domain-emphasis" "跳转至 22 个官方 Domain Emphasis"
 ```
 
@@ -82,7 +83,7 @@ flowchart LR
 
 !!! info "关键学籍与课程计分规则（No Double-Counting 与 `DATA C88S` 说明）"
 
-    * **禁止重复计分（No Double-Counting Rule）**：在主修内部，**任何一门课程不得同时计入两个不同的模块**。例如 [DATA C102](../因果推断与实验设计/Data102.md) 同时列于 CID 与 MLDM 选修池，但同一名学生只能将其计入其中一个模块；同理，某门经济学高阶课不能同时充抵 CID 与 Economics Domain Emphasis。
+    * **禁止重复计分（No Double-Counting Rule）**：在主修内部，**任何一门课程不得同时计入两个不同的模块**。例如某门经济学高阶课不能同时充抵 CID 与 Economics Domain Emphasis；另按 2026 年 12 月复核的 [CDSS 主修要求总表](https://cdss.berkeley.edu/dsus/academics/majorrequirements)，[DATA C102](../统计决策与运筹/Data102.md) 现行主要列于 MLDM 选修池（历史学年亦曾兼列 CID，具体须以入学届别主修表为准，且同样适用不可重复计分规则）。
     * **`DATA C88S` 的衔接定位**：`DATA C88S`（原 `STAT 88`，3 units）是一门低年级衔接课（Connector Course），用于满足 **Data Science Minor（辅修）** 的概率要求，或供数学基础较弱的低年级学生在修读高年级概率课前打底。**B.A. 主修的 Probability 模块必须通过 `DATA C140`、`STAT 134`、`EECS 126` 等 100+ 号段高年级概率课完成**，且修完 `STAT 134` / `DATA C140` 后再修 `DATA C88S` 不计学分。
 
 ---
@@ -95,8 +96,8 @@ flowchart LR
 
 | 官方子模块 | 课号（Course Number） | 英文原名 | 中文译名 | 核心教学内容与培养定位 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Foundations** | **[DATA C8](../数据科学导论/Data8.md)**<br>*(跨列 `CS C8` / `INFO C8` / `STAT C8`)* | Foundations of Data Science | 数据科学基础 | 配套开源教材 *Computational and Inferential Thinking*。以 Python（`datascience` 库）为载体，在零微积分假设下讲授表格操作、可视化、随机模拟、置换检验、Bootstrap 置信区间、中心极限定理直觉、线性回归与 k-NN 分类。 |
-| **Calculus** | **`MATH 1A` + `MATH 1B`**<br>*(或 `MATH 16A`+`16B` 等认可序列；欲选高阶统计/ML 强烈建议 `1A/1B`)* | Calculus I & II | 微积分 I & II | 单变量微分、积分、级数与常微分方程初步，是后续连续型概率分布与梯度优化的前置基础。站内自学可参考 [MIT 18.01 / 18.02](../数学基础/MIT-Calculus.md)。 |
+| **Foundations** | **[DATA C8](../数据科学导论/Data8.md)** 或 **`STAT 20`**<br>*(跨列 `CS C8` / `INFO C8` / `STAT C8`)* | Foundations of Data Science | 数据科学基础 | 配套开源教材 *Computational and Inferential Thinking*。以 Python（`datascience` 库）为载体，在零微积分假设下讲授表格操作、可视化、随机模拟、置换检验、Bootstrap 置信区间、中心极限定理直觉、线性回归与 k-NN 分类（现行要求亦接受 `STAT 20`）。 |
+| **Calculus** | **`MATH 51` + `MATH 52`**（或 **`DATA 89`** 替代微积分 II）<br>*(原课号 `MATH 1A`+`1B` 及 `16A/16B` 等序列仍兼容)* | Calculus I & II | 微积分 I & II | 单变量微分、积分、级数与常微分方程初步，是后续连续型概率分布与梯度优化的前置基础；`DATA 89` 为面向数据科学定制的微积分 II 路径。站内自学可参考 [MIT 18.01 / 18.02](../数学基础/MIT-Calculus.md)。 |
 | **Linear Algebra** | **`MATH 54`** 或 **`MATH 56`**<br>*(替代路径：`EECS 16A`+`16B`、`PHYSICS 89` 或 `MATH 110`；`STAT 89A` 为已停开的历史替代课)* | Linear Algebra and Differential Equations / Linear Algebra | 线性代数与微分方程 / 线性代数 | 矩阵运算、向量空间、正交投影与最小二乘、特征值分解与奇异值分解（SVD）。其中 `MATH 56` 侧重数据科学场景下的矩阵分解与数值应用视角。站内基础与进阶分别见 [MIT 18.06](../数学基础/MIT1806.md) 与 [MIT 18.065](../数学进阶/MIT18065.md)。 |
 | **Program Structures** | **[COMPSCI 61A](../编程入门/CS61A.md)**<br>或 **`DATA C88C`** | The Structure and Interpretation of Computer Programs / Computational Structures in Data Science | 计算机程序的构造和解释 / 数据科学中的计算结构 | `CS 61A` 涵盖 Python、Scheme 与 SQL，训练高阶函数、递归、面向对象与解释器原理；`DATA C88C`（原 `CS 88`）为紧接 `DATA C8` 设计的等位抽象编程课。 |
 | **Data Structures** | **[COMPSCI 61B](../数据结构与算法/CS61B.md)**<br>*(或实验强化版 `CS 61BL`)* | Data Structures | 数据结构 | 以 Java 为载体，系统训练渐近复杂度分析、链表、哈希表、平衡搜索树、堆、图算法（最短路、最小生成树）、排序及大型软件项目测试（如 Gitlet）。 |
@@ -114,7 +115,7 @@ flowchart LR
 | :--- | :--- | :--- | :--- |
 | **[DATA C140](../概率论/Data140.md)** *(跨列 `STAT C140`)* | Probability for Data Science | 面向数据科学的概率论 | 由 Ani Adhikari 主创的本专业首选课。结合微积分、矩阵与 Python（SymPy/SciPy）计算，覆盖联合分布、条件期望、马尔可夫链（MCMC 基础）、泊松过程、多元高斯分布与条件正态回归。 |
 | **`STAT 134`** | Concepts of Probability | 概率论概念 | 统计系传统手算概率课，习题推导技巧要求高，覆盖组合概率、连续分布变换与极限定理（站内同类可对照 [Harvard Stat 110](../概率论/Stat110.md)）。 |
-| **`EECS 126`** | Probability and Random Processes | 概率与随机过程 | 理论与随机过程深度最高的选项，涵盖测度直觉、连续时间马尔可夫链、希尔伯特空间投影、卡尔曼滤波与信息论基础，适合后续修读 [COMPSCI 189](../机器学习/CS189.md) 等偏理论课程的学生（可参考 [随机过程与信息论](../数学进阶/Stochastic-Information.md)）。 |
+| **`EECS 126`** | Probability and Random Processes | 概率与随机过程 | 理论与随机过程深度最高的选项，涵盖测度直觉、连续时间马尔可夫链、希尔伯特空间投影、卡尔曼滤波与信息论基础，适合后续修读 [COMPSCI 189](../机器学习/CS189.md) 等偏理论课程的学生（可参考 [随机过程与信息论](../概率论/Stochastic-Information.md)）。 |
 | **`IND ENG 172`** | Probability and Risk Analysis for Engineers | 工程师概率与风险分析 | 工业工程与运筹系开设，侧重工程可靠性、随机风险建模与仿真。 |
 | **`MATH 106`** | Mathematical Probability Theory | 数学概率论 | 数学系开设，强调严格数学分析与证明视角下的概率理论。 |
 
@@ -124,17 +125,17 @@ CID 要求从官方批准课程池中修读 **至少 2 门课，且总学分 $\g
 
 | 纵深方向 | 代表性课号 | 英文原名 | 中文译名 | 核心教学内容 |
 | :--- | :--- | :--- | :--- | :--- |
-| **数据工程与数据库系统** | **[DATA 101](../数据库系统/Data101.md)** | Data Engineering | 数据工程 | 大规模数据管道构建、关系型与非关系型（NoSQL/文档/图）数据模型、查询优化、分布式处理（Spark）、数据质量治理与 ETL 架构。 |
+| **数据工程与数据库系统** | **[DATA 101](../数据工程与集成/Data101.md)** | Data Engineering | 数据工程 | 大规模数据管道构建、关系型与非关系型（NoSQL/文档/图）数据模型、查询优化、分布式处理（Spark）、数据质量治理与 ETL 架构。 |
 | | **[COMPSCI 186](../数据库系统/CS186.md)** | Introduction to Database Systems | 数据库系统导论 | 关系数据库内部实现：磁盘与缓冲池管理、B+ 树索引、关系算子物理实现、外部排序、基于代价的查询优化器（Selinger）、并发控制（2PL/MVCC）与崩溃恢复（ARIES）。 |
-| **因果、决策与实验推断** | **[DATA C102](../因果推断与实验设计/Data102.md)** *(跨列 `STAT C102`)* | Data, Inference, and Decisions | 数据、推断与决策 | *（CID 或 MLDM 二选一，不可重复计分）* 涵盖多重假设检验与 FDR 控制、分层贝叶斯建模与近似推断、因果推断（潜在结果框架、工具变量、断点回归）、多臂老虎机（Bandits）与强化学习在线决策。 |
+| **因果、决策与实验推断** | **[DATA C102](../统计决策与运筹/Data102.md)** *(跨列 `STAT C102`)* | Data, Inference, and Decisions | 数据、推断与决策 | *（现行 CDSS 主修表主要列于下方 MLDM 池，历史学年兼列 CID，不可重复计分）* 涵盖多重假设检验与 FDR 控制、分层贝叶斯建模与近似推断、多臂老虎机（Bandits）与在线决策，部分学期另涵盖观测因果推断。 |
 | **高阶统计理论与专项模型** | **[STAT 135](../数理统计/Stat135.md)** | Concepts of Statistics | 统计学概念 | 参数点估计（矩估计、MLE、充分统计量、Cramér-Rao 下界）、假设检验理论（Neyman-Pearson 引理、似然比检验）、非参数检验与方差分析。 |
-| | **`STAT 151A`** | Linear Modelling: Theory and Applications | 线性模型：理论与应用 | 矩阵视角下的多元线性回归理论、高斯-马尔可夫定理、残差与杠杆值诊断、广义线性模型（GLM）、Lasso 与岭回归模型选择（站内可对照 [Stanford STATS 191](../回归与统计建模/STATS191.md) 或 [CMU 36-401/402](../回归与统计建模/CMU36401-402.md)）。 |
+| | **`STAT 151A`** | Linear Modelling: Theory and Applications | 线性模型：理论与应用 | 矩阵视角下的多元线性回归理论、高斯-马尔可夫定理、残差与杠杆值诊断、广义线性模型（GLM）、Lasso 与岭回归模型选择（站内可对照 [Stanford STATS 191](../回归与统计建模/STATS191.md) 或 [CMU 36-402](../回归与统计建模/CMU36401-402.md)）。 |
 | | **[STAT 153](../回归与统计建模/Time-Series.md)** | Introduction to Time Series | 时间序列导论 | 时域与频域分析、平稳性、趋势与季节分解、ARIMA 模型、谱密度估计、状态空间与卡尔曼滤波预测。 |
 | | **[STAT 156](../因果推断与实验设计/Causal-Inference.md)** | Causal Inference | 因果推断 | 随机对照试验（RCT）理论、观测数据倾向得分匹配、面板数据双重差分（DiD）、合成控制法与敏感性分析。 |
 | | *`STAT 150` / `152` / `158`* | *Stochastic Processes / Sampling Surveys / Experimental Design* | *随机过程 / 抽样调查 / 实验设计* | *马尔可夫链、鞅与布朗运动（150）；复杂分层与整群抽样估计（152）；因子试验与响应曲面设计（158）。* |
-| **算法、AI、优化与安全** | **[COMPSCI 170](../数据结构与算法/CS170-BigDataAlgo.md)** | Efficient Algorithms and Intractable Problems | 高效算法与难解问题 | 分治、图论、动态规划、线性规划与对偶、网络流、NP 完全性、近似算法与随机算法（前置离散数学可参考 [UCB CS 70](../数学进阶/CS70.md)）。 |
+| **算法、AI、优化与安全** | **[COMPSCI 170](../数据结构与算法/CS170-BigDataAlgo.md)** | Efficient Algorithms and Intractable Problems | 高效算法与难解问题 | 分治、图论、动态规划、线性规划与对偶、网络流、NP 完全性、近似算法与随机算法（前置离散数学可参考 [UCB CS 70](../数据结构与算法/CS70.md)）。 |
 | | **`COMPSCI 188`** | Introduction to Artificial Intelligence | 人工智能导论 | 状态空间搜索、约束满足问题（CSP）、博弈树、马尔可夫决策过程（MDP）、强化学习、贝叶斯网络与隐马尔可夫模型（HMM）。 |
-| | **`EECS 127`** | Optimization Models in Engineering | 工程中的最优化模型 | 向量与矩阵范数、凸集与凸函数、最小二乘与正则化、线性规划（LP）、二次规划（QP）、半定规划与对偶理论（站内同类见 [Stanford EE364A](../最优化与运筹/EE364A.md) 与 [MIT 15.053 / MS&E 111](../最优化与运筹/MSE111-15053.md)）。 |
+| | **`EECS 127`** | Optimization Models in Engineering | 工程中的最优化模型 | 向量与矩阵范数、凸集与凸函数、最小二乘与正则化、线性规划（LP）、二次规划（QP）、半定规划与对偶理论（站内同类见 [Stanford EE364A](../最优化与运筹/EE364A.md) 与 [MIT 15.053（对标 MS&E 111）](../统计决策与运筹/MSE111-15053.md)）。 |
 | | **`COMPSCI 161`** / **`INFO 159`** | Computer Security / Natural Language Processing | 计算机安全 / 自然语言处理 | 系统与密码学安全基础（`CS 161`）；计算语言学、词表示、序列建模与预训练语言模型（`INFO 159`）。 |
 
 ### 4. Modeling, Learning, and Decision-Making — MLDM（建模、学习与决策模块）
@@ -145,7 +146,7 @@ MLDM 要求修读 **1 门课（4 units）**，通常须先完成高年级 Probab
 | :--- | :--- | :--- | :--- |
 | **[COMPSCI 189](../机器学习/CS189.md)** | Introduction to Machine Learning | 机器学习导论 | 偏重数学推导与算法实现的 EECS 机器学习课，覆盖贝叶斯决策与高斯判别分析（LDA/QDA）、SVM 与核方法、矩阵微积分与反向传播、决策树与集成学习、PCA/CCA、谱聚类与学习理论。 |
 | **[DATA C182](../深度学习/CS182.md)** *(跨列 `COMPSCI C182`)* | Designing, Visualizing and Understanding Deep Neural Networks | 深度神经网络的设计、可视化与理解 | 深度学习专项核心课：CNN、RNN/LSTM、Transformer 与自注意力机制、生成模型（VAE/GAN/Diffusion）、模型可解释性与训练动力学。 |
-| **[DATA C102](../因果推断与实验设计/Data102.md)** *(跨列 `STAT C102`)* | Data, Inference, and Decisions | 数据、推断与决策 | 若未用于充抵 CID，可作为本系核心决策课修读，将频率学派与贝叶斯不确定性量化、因果推断与在线序列决策（[多臂老虎机](../强化学习与序列决策/Bandits.md) / RL）衔接在一起。 |
+| **[DATA C102](../统计决策与运筹/Data102.md)** *(跨列 `STAT C102`)* | Data, Inference, and Decisions | 数据、推断与决策 | 若未用于充抵 CID，可作为本系核心决策课修读，将频率学派与贝叶斯不确定性量化、因果推断与在线序列决策（[多臂老虎机](../强化学习与序列决策/Bandits.md) / RL）衔接在一起。 |
 | **`STAT 154`** | Modern Statistical Prediction and Machine Learning | 现代统计预测与机器学习 | 侧重统计学习理论：再生核希尔伯特空间（RKHS）、经验风险最小化、高维正则化、广义可加模型（GAM）、树集成与交叉验证统计性质（入门参考 [ISLP](../机器学习/ISLP.md)）。 |
 | **`IND ENG 142`** *(或 `142A`)* | Introduction to Machine Learning and Data Analytics | 机器学习与数据分析导论 | 工业工程与运筹商业分析视角，面向运营、供应链、金融与医疗决策场景的回归、分类、聚类及时间序列预测应用。 |
 
@@ -194,13 +195,13 @@ HCE 要求修读 **1 门课（3–4 units）**，把数据生产背后的历史�
 
 ### 值得借鉴的设计
 
-* **原生融合主干替代“CS + 统计拼盘”**：许多高校早期的数据科学方案只是把计算机系与统计系既有课程拼在一张表里，容易出现语言割裂（统计用 R、系统用 C++/Java）和概念断层。伯克利自主研发的 `DATA` 核心课链——[DATA C8](../数据科学导论/Data8.md) → [DATA C100](../数据科学导论/Data100.md) → [DATA C140](../概率论/Data140.md) → [DATA 101](../数据库系统/Data101.md) / [DATA C102](../因果推断与实验设计/Data102.md)——开源教材、讲义与作业高度齐备，是自学者最容易成体系跟读的公开主干之一。
-* **统计推断与在线决策的现代化衔接**：从大一即用随机置换检验和 Bootstrap 建立抽样分布直觉，到高年级在 [DATA C102](../因果推断与实验设计/Data102.md) 将多重检验（FDR）、分层贝叶斯、因果推断与多臂老虎机汇合，跳出了只讲经典小样本查表检验的窠臼。
-* **数据工程下限与分层可选**：低年级由 [CS 61A](../编程入门/CS61A.md) 与 [CS 61B](../数据结构与算法/CS61B.md) 保证程序抽象与数据结构基本功，高年级同时提供面向工程管道的 [DATA 101](../数据库系统/Data101.md) 与面向关系数据库内核的 [CS 186](../数据库系统/CS186.md)，贴合现实项目中大量精力耗费在数据清洗、查询性能与管道治理的现状。
+* **原生融合主干替代“CS + 统计拼盘”**：许多高校早期的数据科学方案只是把计算机系与统计系既有课程拼在一张表里，容易出现语言割裂（统计用 R、系统用 C++/Java）和概念断层。伯克利自主研发的 `DATA` 核心课链——[DATA C8](../数据科学导论/Data8.md) → [DATA C100](../数据科学导论/Data100.md) → [DATA C140](../概率论/Data140.md) → [DATA 101](../数据工程与集成/Data101.md) / [DATA C102](../统计决策与运筹/Data102.md)——开源教材、讲义与作业高度齐备，是自学者最容易成体系跟读的公开主干之一。
+* **统计推断与在线决策的现代化衔接**：从大一即用随机置换检验和 Bootstrap 建立抽样分布直觉，到高年级在 [DATA C102](../统计决策与运筹/Data102.md) 将多重检验（FDR）、分层贝叶斯、因果推断与多臂老虎机汇合，跳出了只讲经典小样本查表检验的窠臼。
+* **数据工程下限与分层可选**：低年级由 [CS 61A](../编程入门/CS61A.md) 与 [CS 61B](../数据结构与算法/CS61B.md) 保证程序抽象与数据结构基本功，高年级同时提供面向工程管道的 [DATA 101](../数据工程与集成/Data101.md) 与面向关系数据库内核的 [CS 186](../数据库系统/CS186.md)，贴合现实项目中大量精力耗费在数据清洗、查询性能与管道治理的现状。
 
 ### 局限性与自学可裁剪之处
 
-* **最优化与二阶矩阵理论未列入全员必修**：与 [Stanford B.S.](./Stanford.md) 和 [MIT Course 6-14](./MIT.md) 将最优化单列为独立核心模块不同，伯克利仅将无约束经验风险最小化与梯度下降嵌入 `DATA C100` 和 MLDM 课程，凸优化则放在 CID 选修课 `EECS 127` 中。若自学者面向算法研究、运筹决策或科学计算，建议在伯克利主干外主动补修 [MIT 18.065](../数学进阶/MIT18065.md) 与 [Stanford EE364A](../最优化与运筹/EE364A.md)（或 [MIT 15.053 / MS&E 111](../最优化与运筹/MSE111-15053.md)）。
+* **最优化与二阶矩阵理论未列入全员必修**：与 [Stanford B.S.](./Stanford.md) 和 [MIT Course 6-14](./MIT.md) 将最优化单列为独立核心模块不同，伯克利仅将无约束经验风险最小化与梯度下降嵌入 `DATA C100` 和 MLDM 课程，凸优化则放在 CID 选修课 `EECS 127` 中。若自学者面向算法研究、运筹决策或科学计算，建议在伯克利主干外主动补修 [MIT 18.065](../数学进阶/MIT18065.md) 与 [Stanford EE364A](../最优化与运筹/EE364A.md)（或 [MIT 15.053（对标 MS&E 111）](../统计决策与运筹/MSE111-15053.md)）。
 * **按前置背景跳过过渡环节，灵活组合应用领域**：已具备基础编程与大学微积分背景的读者，不必机械拉长低年级节奏，可直接从 [CS 61A](../编程入门/CS61A.md)/[CS 61B](../数据结构与算法/CS61B.md) 与 [DATA C100](../数据科学导论/Data100.md) 起步；至于校内的 3 门 Domain Emphasis 与通识学分要求，自学者可以借用其“1 门领域导论 + 2 门定量专题”的思路，结合本站的[计算社科](../领域数据科学/MIT14310x.md)、[科学计算](../领域数据科学/MIT18S191.md)、[量化金融](../领域数据科学/MIT18S096.md)或[计算生物学](../领域数据科学/CompBio.md)按兴趣定制。
 
 ---
@@ -209,6 +210,6 @@ HCE 要求修读 **1 门课（3–4 units）**，把数据生产背后的历史�
 
 * **`DATA C8`（*Computational and Inferential Thinking*）**：[data8.org](https://www.data8.org/)
 * **`DATA C100`（*Learning Data Science*）**：[ds100.org](https://ds100.org/)
-* **`DATA C140`（*Probability for Data Science*）**：[prob140.org](https://prob140.org/)
+* **`DATA C140`（*Probability for Data Science*）**：[data140.org](https://data140.org/)
 * **`DATA 101`（*Data Engineering*）**：[data101.org](https://data101.org/)
 * **`DATA C102`（*Data, Inference, and Decisions*）**：[data102.org](https://data102.org/)

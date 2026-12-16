@@ -4,7 +4,7 @@
 
 ## 基本信息
 
-* **先修要求**：[深度学习基础](../深度学习/D2L.md)（或 [UMich EECS 498-007](../深度学习/EECS498.md)）、[软件工程与可复现工作流](../软件工程/Data-SWE-Reproducibility.md)及基础 [Docker 容器化工具](../必学工具/Docker.md)
+* **先修要求**：[深度学习基础](../深度学习/D2L.md)（或 [UMich EECS 498-007](../计算机视觉与生成模型/EECS498.md)）、[软件工程与可复现工作流](../软件工程/Data-SWE-Reproducibility.md)及基础 [Docker 容器化工具](../必学工具/Docker.md)
 * **语言与工具**：`Python / PyTorch / Docker`、实验追踪、自动化测试与云端推理部署工具链
 * **课程难度**：🌟🌟🌟
 * **预计学时**：30～45 小时

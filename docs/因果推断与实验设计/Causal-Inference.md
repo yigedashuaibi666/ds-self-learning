@@ -1,6 +1,6 @@
-# UCB Stat 156 / Brady Neal: Causal Inference
+# 因果推断专题：丁鹏《A First Course in Causal Inference》 / Brady Neal / The Effect / What If
 
-> **内容状态**：`🟡 社区口碑校验` ｜ **最近核验**：2026-12
+> **内容状态**：`🟡 社区口碑校验` ｜ **自学可行性**：`B 级`（组合专题：*The Effect* 与 *What If* 免费全书及代码完整度高；Brady Neal 书稿后半部未完全写完；UCB Stat 156 作业解答锁校内 bCourses） ｜ **最近核验**：2026-12
 
 ## 基本信息
 
@@ -8,14 +8,14 @@
 * **语言与工具**：`R` / `Python`（*The Effect* 同步提供 `R`、`Python`、`Stata` 代码示例；*What If* 社区维护完整 `R` / `Python` 复现）
 * **课程难度**：🌟🌟🌟🌟
 * **预计学时**：50～65 小时（含观看 Brady Neal 全部公开课视频、精读讲义并配合 *The Effect* 或 *What If* 完成实证练习）
-* **推荐自学学期**：常设开放课程与开源教材组合（以 [Brady Neal 因果推断公开课](https://www.bradyneal.com/causal-inference-course) 完整视频与讲义入门，按实证或生物统计取向搭配免费全书 [The Effect](https://theeffectbook.net/) 与哈佛公开教材 [Causal Inference: What If](https://miguelhernan.org/whatifbook)，对标伯克利 `Stat 156` 核心大纲）
-* **核心入口**：[Brady Neal 因果推断课程与讲义](https://www.bradyneal.com/causal-inference-course) ｜ [The Effect 免费全书](https://theeffectbook.net/) ｜ [Hernán & Robins: What If 免费全书](https://miguelhernan.org/whatifbook)
+* **推荐自学学期**：多开源教材与课程组合（区分授课与教材）——统计学主线参考 [UCB Stat 156 (Fall 2024 大纲，Amanda Coston 授课)](https://stat156.berkeley.edu/fall-2024/stat156-syllabus.pdf) 所采用的伯克利教授丁鹏（Peng Ding）开源教材 [*A First Course in Causal Inference*](https://arxiv.org/abs/2305.18793)；CS/ML 入门桥梁参考 [Brady Neal 公开课](https://www.bradyneal.com/causal-inference-course)（注意其配套书稿后半部分章节尚未完结）；实证准实验主读免费全书 [The Effect](https://theeffectbook.net/)，生物统计与严谨识别主读 [Causal Inference: What If](https://miguelhernan.org/whatifbook)
+* **核心入口**：[丁鹏 *A First Course in Causal Inference* (arXiv)](https://arxiv.org/abs/2305.18793) ｜ [UCB Stat 156 Fall 2024 大纲](https://stat156.berkeley.edu/fall-2024/stat156-syllabus.pdf) ｜ [Brady Neal 公开课](https://www.bradyneal.com/causal-inference-course) ｜ [The Effect 免费全书](https://theeffectbook.net/) ｜ [What If 免费全书](https://miguelhernan.org/whatifbook)
 
 ## 课程定位与核心内容
 
 随机对照实验（RCT / A/B Testing）虽然是识别因果效应的理想手段，但在大量现实场景中根本无法实施：我们既不可能随机强迫一半市民吸烟来测肺癌风险，也很难随意对半数用户实施不同价格或公共政策。面对只能依赖历史观测数据的场景，如何剥离混杂偏误（Confounding Bias）与选择偏误，识别真正的干预效应而不是虚假相关，正是因果推断学科的核心命题。
 
-本专题对标加州大学伯克利分校统计系 `Stat 156`（*Causal Inference*）的训练主线，并整合了三份高质量免费公开资源：面向计算机与机器学习学习者的 **Brady Neal 公开课**、面向经济学与实证分析准实验设计的 ***The Effect***，以及哈佛流行病学与生物统计权威教材 ***Causal Inference: What If***。这套组合能帮学习者打通 Donald Rubin 的潜在结果（Potential Outcomes）与 Judea Pearl 的结构因果图（SCM / DAG）两大理论语言。
+本专题整合了四套定位分明的免费公开资源：一是伯克利统计系 `Stat 156`（如 Fall 2024 由 Amanda Coston 讲授，作业解答限校内 bCourses）使用的**丁鹏（Peng Ding）**教授教材 ***A First Course in Causal Inference***（潜在结果与统计理论体系严密）；二是面向计算机与机器学习学习者的 **Brady Neal 公开课**（视频与前半段讲义清晰，但配套书稿后半部分章节尚未全部完稿）；三是面向经济学与实证准实验设计的 ***The Effect***；四是哈佛流行病学与生物统计教材 ***Causal Inference: What If***。四者组合能打通 Donald Rubin 的潜在结果（Potential Outcomes）与 Judea Pearl 的结构因果图（SCM / DAG）两大理论语言。
 
 * **核心模块**：
     * **潜在结果框架与识别假设**：明确反事实结果 $Y(1), Y(0)$、平均处理效应（ATE / ATT / CATE）与因果推断的根本难题，系统审视可交换性（Ignorability）、正值性（Positivity）与稳定单位处理值假设（SUTVA）。
@@ -32,12 +32,12 @@
     * Brady Neal 的免费公开视频与开源讲义被 `r/MachineLearning` 和 `r/statistics` 学习者广泛推荐为 CS / ML 背景最友好的因果入门桥梁，把机器学习视角、潜在结果与结构因果图（DAG）衔接得很顺畅。
     * Nick Huntington-Klein 的 [The Effect](https://theeffectbook.net/) 语言平实、直觉清晰，配有 `R` / `Python` 实操代码，对 DID、IV、RDD 等准实验设计的讲解很实用；[What If](https://miguelhernan.org/whatifbook) 则在生物统计与严谨识别定义上口碑过硬。
 * **常见槽点 / 劝退点**：
-    * Brady Neal 课程定位偏向入门到中级桥梁，部分章节的数学证明和复杂情形（如时变混杂 Time-varying Confounding、复杂纵向干预 g-方法或高阶识别定理）较为简略，深入科研还需衔接 [What If](https://miguelhernan.org/whatifbook) 或 Judea Pearl 的 *Causality*。
+    * Brady Neal 公开课配套书稿后半部分若干章节尚未完结，不能单独当作完备教材使用；深入统计理论与纵向干预识别需切换至[丁鹏 *A First Course in Causal Inference*](https://arxiv.org/abs/2305.18793)、[What If](https://miguelhernan.org/whatifbook) 或 Judea Pearl 的 *Causality*。
     * 因果推断存在统计学、计算机科学与计量经济学三套略有差异的术语体系，同时翻多本教材时若不注意符号对照，容易在概念名称上产生混淆。
 * **同抽屉怎么选**：
     * 完整对比见 [因果推断与实验设计导览](./index.md)。
     * 如果你要从**历史观测数据**（政策、医疗、商业非随机数据）中识别因果效应，主修本专题。
-    * 如果你的工作可以主动分流做线上随机实验，优先学同抽屉的 [在线对照实验与 A/B Testing](./AB-Testing.md)；如果希望先在更广的决策视角下鸟瞰多重检验、因果与多臂老虎机的关系，可先修或搭配 [UCB Data 102](./Data102.md)。
+    * 如果你的工作可以主动分流做线上随机实验，优先学同抽屉的 [在线对照实验与 A/B Testing](./AB-Testing.md)；如果希望先在更广的决策视角下鸟瞰多重检验、因果与多臂老虎机的关系，可先修或搭配 [UCB Data 102](../统计决策与运筹/Data102.md)。
     * 对社会科学和经济学实证分析有浓厚兴趣的读者，可同时对照 [MIT 14.310x 计算社科](../领域数据科学/MIT14310x.md)。
 
 ## 自学建议与避坑
@@ -50,7 +50,9 @@
 
 ## 课程资源
 
-* **Brady Neal: Introduction to Causal Inference（免费视频与开源讲义）**：<https://www.bradyneal.com/causal-inference-course>
+* **丁鹏（Peng Ding）*A First Course in Causal Inference*（arXiv 免费教材预印本）**：<https://arxiv.org/abs/2305.18793>
+* **UCB Stat 156: Causal Inference（Fall 2024 教学大纲参考，Amanda Coston 授课）**：<https://stat156.berkeley.edu/fall-2024/stat156-syllabus.pdf>
+* **Brady Neal: Introduction to Causal Inference（免费视频与开源讲义，后半部书稿未完全写完）**：<https://www.bradyneal.com/causal-inference-course>
 * **The Effect（实战准实验因果推断免费全书，含 R / Python / Stata 代码）**：<https://theeffectbook.net/>
 * **Hernán & Robins: Causal Inference: What If（哈佛免费开源教材）**：<https://miguelhernan.org/whatifbook>
-* **同抽屉与关联参考**：[因果推断与实验设计导览](./index.md) ｜ [UCB Data 102](./Data102.md) ｜ [Statistical Rethinking](../贝叶斯统计/Statistical-Rethinking.md)
+* **同抽屉与关联参考**：[因果推断与实验设计导览](./index.md) ｜ [UCB Data 102](../统计决策与运筹/Data102.md) ｜ [Statistical Rethinking](../贝叶斯统计/Statistical-Rethinking.md)

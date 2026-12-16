@@ -9,7 +9,7 @@
 * **课程难度**：🌟🌟🌟
 * **预计学时**：35～50 小时
 * **推荐自学学期**：持续滚动更新的公开专题路线（整合 UC Berkeley RDI `CS 294 / 194` LLM Agents 公开课、Hamel Husain LLM Evals 实战专栏与 Chip Huyen AI Engineering 工程笔记）
-* **核心入口**：[UCB RDI LLM Agents 公开课](https://rdi.berkeley.edu/llm-agents/) ｜ [Hamel Husain LLM Evals](https://hamel.dev/blog/posts/evals/) ｜ [Mastering LLMs 笔记](https://hamel.dev/blog/posts/mastering-llms/) ｜ [Chip Huyen 专栏](https://huyenchip.com/)
+* **核心入口**：[UCB RDI LLM Agents 公开课](https://rdi.berkeley.edu/llm-agents/) ｜ [Hamel Husain LLM Evals](https://hamel.dev/blog/posts/evals/) ｜ [Mastering LLMs 课程入口](https://hamel.dev/blog/posts/course/) ｜ [Chip Huyen 专栏](https://huyenchip.com/)
 
 ## 课程定位与核心内容
 
@@ -47,6 +47,6 @@
 
 * **UCB CS 294 / 194: Large Language Model Agents（伯克利 RDI 公开课）**：<https://rdi.berkeley.edu/llm-agents/>
 * **Hamel Husain: LLM Evals 实战指南**：<https://hamel.dev/blog/posts/evals/>
-* **Hamel Husain: Mastering LLMs 公开课程资料与笔记**：<https://hamel.dev/blog/posts/mastering-llms/>
+* **Hamel Husain: Mastering LLMs 公开课程资料与笔记**：<https://hamel.dev/blog/posts/course/>
 * **Chip Huyen 个人主页与 AI Engineering 专栏**：<https://huyenchip.com/>
 * **关联底层与系统延伸**：[Stanford CS276：信息检索与搜索引擎](../数据挖掘与信息检索/CS276.md) ｜ [Stanford CS329S：机器学习系统设计](../机器学习系统/CS329S.md)

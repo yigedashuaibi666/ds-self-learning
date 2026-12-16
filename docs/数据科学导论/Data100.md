@@ -1,6 +1,6 @@
 # UCB Data 100: Principles and Techniques of Data Science
 
-> **内容状态**：`🟡 社区口碑校验` ｜ **最近核验**：2026-12
+> **内容状态**：`🟡 社区口碑校验` ｜ **自学可行性**：`B 级`（开源教材、当期讲义与学生版作业骨架免费公开；当期 DataHub 环境、Gradescope 隐藏测试及部分新学期录像受校内平台限制） ｜ **最近核验**：2026-12
 
 ## 基本信息
 
@@ -8,12 +8,12 @@
 * **语言与工具**：`Python`（`NumPy` / `Pandas` / `Matplotlib` / `Seaborn` / `Scikit-Learn`）、`SQL`、正则表达式（`Regex`）
 * **课程难度**：🌟🌟🌟
 * **预计学时**：70～90 小时（含精读教材、独立完成 Lab / Homework 及核心公式推导）
-* **推荐自学学期**：以 [UCB Data 100 课程官网](https://ds100.org/) 公开的近届学期归档为主（官网开放教学日程、Lecture Notes、Discussion 习题与历年真题卷，配合免费开源全书 [Learning Data Science](https://learningds.org/) 及 GitHub [DS-100 仓库](https://github.com/DS-100) 配套代码即可系统自学）
+* **推荐自学学期**：以 [UCB Data 100 课程官网](https://ds100.org/) 公开的近届学期（如 `Spring 2026` / `Fall 2026`）与免费开源全书 [Learning Data Science](https://learningds.org/) 为主干，作业骨架取自 GitHub [DS-100 仓库](https://github.com/DS-100)（如 `sp26-student`）；需注意当期 DataHub 运行环境、Gradescope 隐藏测试用例与部分最新课堂录像受校内认证限制，自学以开源教材精读与本地运行公开测试为主
 * **核心入口**：[UCB Data 100 课程官网](https://ds100.org/) ｜ [开源教材 Learning Data Science](https://learningds.org/) ｜ [GitHub 仓库 (DS-100)](https://github.com/DS-100)
 
 ## 课程定位与核心内容
 
-`Data 100` 是加州大学伯克利分校数据科学本科体系（见 [UC Berkeley 培养方案](../培养方案与学科标准/UC-Berkeley.md)）中承上启下的核心主干课，连接低年级数理编程基础与高年级机器学习（[UCB CS189](../机器学习/CS189.md)）、数据工程（[UCB Data 101](../数据库系统/Data101.md)）和因果决策（[UCB Data 102](../因果推断与实验设计/Data102.md)）。课程由 Joey Gonzalez、Deborah Nolan、Sam Lau 等教师长期建设，目前已沉淀出结构严谨的 O'Reilly 免费开源教科书 [Learning Data Science](https://learningds.org/)。
+`Data 100` 是加州大学伯克利分校数据科学本科体系（见 [UC Berkeley 培养方案](../培养方案与学科标准/UC-Berkeley.md)）中承上启下的核心主干课，连接低年级数理编程基础与高年级机器学习（[UCB CS189](../机器学习/CS189.md)）、数据工程（[UCB Data 101](../数据工程与集成/Data101.md)）和因果决策（[UCB Data 102](../统计决策与运筹/Data102.md)）。课程由 Joey Gonzalez、Deborah Nolan、Sam Lau 等教师长期建设，目前已沉淀出结构严谨的 O'Reilly 免费开源教科书 [Learning Data Science](https://learningds.org/)。
 
 市面上许多数据分析教程把知识拆分成互不相干的模块：前几周背 `Pandas` 接口，中间画图，最后突击调几个 `Scikit-Learn` 模型。`Data 100` 的教学特色在于以一条完整的 **Data Science Lifecycle（数据科学生命周期）** 把工程清洗、统计抽样审视与建模数学统一起来——从质疑数据如何采集开始，历经脏数据规整与探索性分析，最后通过“经验风险最小化（ERM）”框架贯通回归、正则化、梯度优化与分类模型。
 

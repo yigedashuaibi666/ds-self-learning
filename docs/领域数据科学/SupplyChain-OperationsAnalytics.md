@@ -1,10 +1,10 @@
 # 商业定价、需求预测与供应链运筹专题（MITx SC0x + Wharton Operations Analytics）
 
-> **内容状态**：`🟡 社区口碑校验` ｜ **最近核验**：2026-12
+> **内容状态**：`🟡 社区口碑校验` ｜ **自学可行性**：`C 级`（edX 免费旁听带限时窗口且无计分考核，Coursera 已切换为首模块 Course Preview，完整修读需申请 Financial Aid 或付费订阅） ｜ **最近核验**：2026-12
 
 ## 基本信息
 
-* **先修要求**：[基础概率论](../概率论/Stat110.md)、[时间序列分析](../回归与统计建模/Time-Series.md)与[最优化与运筹基础](../最优化与运筹/MSE111-15053.md)（若结合线上促销与价格弹性实验，建议同步了解 [A/B Testing 与实验设计](../因果推断与实验设计/AB-Testing.md)）
+* **先修要求**：[基础概率论](../概率论/Stat110.md)、[时间序列分析](../回归与统计建模/Time-Series.md)与[最优化与运筹基础](../统计决策与运筹/MSE111-15053.md)（若结合线上促销与价格弹性实验，建议同步了解 [A/B Testing 与实验设计](../因果推断与实验设计/AB-Testing.md)）
 * **语言与工具**：课程原型演示以电子表格与求解器为主，建议自学者使用 `Python`（`SciPy` / `PuLP` / `CVXPY`）复现核心优化与仿真模型
 * **课程难度**：🌟🌟🌟
 * **预计学时**：55～80 小时（两门课程合并修读并完成 `Python` 代码复现）
@@ -15,7 +15,7 @@
 
 常规机器学习课程大多止步于“点预测”——在对称平方误差下输出一个期望销量估计值。然而在真实零售、制造与物流运营中，需求本身带有显著随机波动，仓库库容、产线产能与供应商前置期构成硬约束，而多备一件滞销品的持有成本与少备一件导致的缺货损失往往高度不对称。如何把需求预测分布直接送入决策模型，得出最优定价、补货与履约方案，正是传统数据科学训练中容易缺失的“规范性分析（Prescriptive Analytics）”。
 
-本专题整合了两门结构清晰、互补性强的高校公开资源：一是由 MIT 交通与物流中心（CTL）Chris Caplice 等主讲的 **MITx `CTL.SC0x: Supply Chain Analytics`**，系统梳理供应链场景下的概率建模、需求预测、线性/整数规划与网络优化；二是宾夕法尼亚大学沃顿商学院（Wharton）由 Christian Terwiesch、Senthil Veeraraghavan 与 Sergei Savin 联合讲授的 **`Operations Analytics`**，重点拆解描述性/预测性/规范性分析框架、报童模型（Newsvendor Problem）、不确定性下的库存与定价决策以及蒙特卡洛模拟。两者结合能够把站内的 [时间序列分析](../回归与统计建模/Time-Series.md)、[最优化与运筹](../最优化与运筹/MSE111-15053.md) 与 [A/B Testing 与实验设计](../因果推断与实验设计/AB-Testing.md) 衔接到具体商业运营问题上。
+本专题整合了两门结构清晰、互补性强的高校公开资源：一是由 MIT 交通与物流中心（CTL）Chris Caplice 等主讲的 **MITx `CTL.SC0x: Supply Chain Analytics`**，系统梳理供应链场景下的概率建模、需求预测、线性/整数规划与网络优化；二是宾夕法尼亚大学沃顿商学院（Wharton）由 Christian Terwiesch、Senthil Veeraraghavan 与 Sergei Savin 联合讲授的 **`Operations Analytics`**，重点拆解描述性/预测性/规范性分析框架、报童模型（Newsvendor Problem）、不确定性下的库存与定价决策以及蒙特卡洛模拟。两者结合能够把站内的 [时间序列分析](../回归与统计建模/Time-Series.md)、[最优化与运筹](../统计决策与运筹/MSE111-15053.md) 与 [A/B Testing 与实验设计](../因果推断与实验设计/AB-Testing.md) 衔接到具体商业运营问题上。
 
 * **核心模块**：
     * **描述性、预测性与规范性分析框架**：厘清三类分析在企业运营中的分工边界，理解为何“最小化预测误差的均值估计”未必对应“最大化利润或服务水平的运营决策”。
@@ -37,7 +37,7 @@
 * **同抽屉怎么选**：
     * 可先通过 [领域数据科学总览](./index.md) 确认学习路径；与同子方向覆盖广泛商业案例入门的 [MIT 15.071 The Analytics Edge](./MIT15071-AnalyticsEdge.md) 相比，本专题进一步聚焦不确定需求下的预测分布、库存控制、定价与供应链网络优化，更适合希望深入规范性分析与运营调度的读者。
     * 如果你尚未接触过跨行业商业建模案例，建议先看 [MIT 15.071 The Analytics Edge](./MIT15071-AnalyticsEdge.md) 建立整体应用直觉，再切入本专题。
-    * 如果需要分别补强多步预测模型或底层数学规划推导，可对应查阅 [时间序列分析](../回归与统计建模/Time-Series.md) 与 [最优化与运筹](../最优化与运筹/MSE111-15053.md)。
+    * 如果需要分别补强多步预测模型或底层数学规划推导，可对应查阅 [时间序列分析](../回归与统计建模/Time-Series.md) 与 [最优化与运筹](../统计决策与运筹/MSE111-15053.md)。
 
 ## 自学建议与避坑
 
@@ -50,4 +50,4 @@
 * **MITx Supply Chain Management MicroMasters（含 `CTL.SC0x: Supply Chain Analytics`）**：<https://micromasters.mit.edu/scm/>
 * **Wharton Operations Analytics（Coursera 公开课）**：<https://www.coursera.org/learn/wharton-operations-analytics>
 * **方向代表性公开数据入口**：[UCI Machine Learning Repository](https://archive.ics.uci.edu/)（涵盖多份公开零售交易与运营分析数据集；延伸练习亦可公开检索零售需求预测经典基准 M5 Forecasting 数据集）
-* **关联站内课程**：[时间序列分析](../回归与统计建模/Time-Series.md) ｜ [最优化与运筹](../最优化与运筹/MSE111-15053.md) ｜ [A/B Testing 与实验设计](../因果推断与实验设计/AB-Testing.md)
+* **关联站内课程**：[时间序列分析](../回归与统计建模/Time-Series.md) ｜ [最优化与运筹](../统计决策与运筹/MSE111-15053.md) ｜ [A/B Testing 与实验设计](../因果推断与实验设计/AB-Testing.md)

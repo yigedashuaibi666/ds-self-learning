@@ -1,12 +1,13 @@
 # 美东四校数据科学培养方案（NYU · Columbia · Harvard · Cornell）
 
-> **覆盖院校与学位**：NYU `B.A. in Data Science`（CDS）｜ Columbia `B.A. in Data Science` ｜ Harvard `Statistics (Data Science Track)` & SEAS `S.M. in Data Science` ｜ Cornell `Bowers CIS` & `Engineering ORIE` 多轨路径  
+> **覆盖院校与学位**：NYU `B.A. in Data Science`（`Pool A`）｜ Columbia `B.A. in Data Science`（`Pool A`）｜ Harvard `Statistics (Data Science Track)` & SEAS `S.M.`（`Pool B`）｜ Cornell `Bowers CIS` / `ORIE` 多轨与 `Data Science Minor`（`Pool B`）  
+> **核对基准**：NYU 官方 Bulletin 本地快照及各校现行官方本科/硕士目录（2026-12 复核）  
 > **官方直达**：
 >
 > - **NYU**：[CDS 本科主页](https://cds.nyu.edu/undergraduate-program/) ｜ [CAS Bulletin 官方课表](https://bulletins.nyu.edu/undergraduate/arts-science/programs/data-science-ba/) ｜ [本地网页快照](./official_catalogs_html/NYU_BA_Data_Science_Bulletin.html)
 > - **Columbia**：[统计系 DS 主修主页](https://stat.columbia.edu/undergraduate-programs/major-in-data-science/) ｜ [Columbia Bulletin](https://bulletin.columbia.edu/columbia-college/departments-instruction/statistics/#requirementstext)
 > - **Harvard**：[本科统计 DS 方向](https://statistics.fas.harvard.edu/data-science) ｜ [SEAS S.M. in Data Science](https://seas.harvard.edu/applied-computation/graduate-programs/masters-data-science)
-> - **Cornell**：[Statistical Science](https://stat.cornell.edu/academics/undergraduate) ｜ [Information Science & ISST](https://infosci.cornell.edu/undergraduate) ｜ [Courses of Study](https://courses.cornell.edu/)
+> - **Cornell**：[Statistical Science](https://stat.cornell.edu/academics/undergraduate) ｜ [Data Science Minor](https://stat.cornell.edu/data-science-minor) ｜ [Information Science & ISST](https://infosci.cornell.edu/undergraduate) ｜ [Courses of Study](https://courses.cornell.edu/)
 
 ---
 
@@ -51,11 +52,11 @@
     | :--- | :--- | :--- | :--- |
     | `DS-UA 111` | Principles of Data Science I *(原 Data Science for Everyone)* | 数据科学原理 I | 零基础友好的 Python 统计与数据思维入门：清洗摘要、可视化探索、概率直觉、假设检验、回归初探与隐私伦理导引（站内对应：[UCB Data 8](../数据科学导论/Data8.md)） |
     | `DS-UA 112` | Principles of Data Science II *(原 Intro to Data Science)* | 数据科学原理 II | 衔接微积分与线性代数的建模方法：损失函数与梯度下降、多元回归与正则化、分类评估（ROC/AUC/PR）、聚类降维与交叉验证（站内对应：[UCB Data 100](../数据科学导论/Data100.md)） |
-    | `DS-UA 201` | Causal Inference | 因果推断 | 本科全员必修因果专课：潜在结果框架（Rubin Causal Model）与结构因果图（Pearl DAGs）、随机对照试验、倾向得分匹配、工具变量（IV）、断点回归（RDD）与双重差分（DiD）（站内对应：[因果推断](../因果推断与实验设计/Causal-Inference.md) / [UCB Data 102](../因果推断与实验设计/Data102.md)） |
+    | `DS-UA 201` | Causal Inference | 因果推断 | 本科全员必修因果专课：潜在结果框架（Rubin Causal Model）与结构因果图（Pearl DAGs）、随机对照试验、倾向得分匹配、工具变量（IV）、断点回归（RDD）与双重差分（DiD）（站内对应：[因果推断](../因果推断与实验设计/Causal-Inference.md) / [UCB Data 102](../统计决策与运筹/Data102.md)） |
     | `DS-UA 202` | Responsible Data Science | 负责任的数据科学 | 由 Julia Stoyanovich 主创的带编程实验算法审计课：形式化公平性指标及其数学不可能定理、数据生命周期偏见溯源、差分隐私与匿名化攻防、可解释性（LIME/SHAP）及 AI 合规工程 |
     | `DS-UA 205` / `301` / `302`<br>*(高阶选修三选一)* | ML for Climate Change / Advanced Topics in DS / Natural Language Processing | 气候变化机器学习 / 数据科学高级专题 / 自然语言处理 | 高年级定向选修：`301` 按学期轮换深度学习、医疗健康预测建模或大规模分布式实践；`302` 聚焦现代自然语言处理（站内对应：[Stanford CS224N](../自然语言处理与大模型/CS224N.md)）；`205` 面向气候建模应用 |
 
-    *补充映射*：Courant CS 序列中的 `CSCI-UA 102`、`473`、`479` 可分别对照站内 [UCB CS61B](../数据结构与算法/CS61B.md)、[UCB CS189](../机器学习/CS189.md) 与 [UCB Data 101](../数据库系统/Data101.md)。
+    *补充映射*：Courant CS 序列中的 `CSCI-UA 102`、`473`、`479` 可分别对照站内 [UCB CS61B](../数据结构与算法/CS61B.md)、[UCB CS189](../机器学习/CS189.md) 与 [UCB Data 101](../数据工程与集成/Data101.md)。
 
 === "Columbia"
 
@@ -80,8 +81,8 @@
 
     **站内课程映射**
 
-    * 数学与统计核心：[MIT 18.01/18.02](../数学基础/MIT-Calculus.md) & [MIT 18.06](../数学基础/MIT1806.md) → [Harvard Stat 110](../概率论/Stat110.md) → [MIT 18.650](../数理统计/MIT18650.md) + [CMU 36-401/402](../回归与统计建模/CMU36401-402.md) + [统计计算](../数理统计/Statistical-Computing.md) + [Aalto BDA3](../贝叶斯统计/Aalto-BDA3.md)。
-    * 计算机与建模核心：[UCB CS61B](../数据结构与算法/CS61B.md) + [UCB CS70](../数学进阶/CS70.md) → [UCB CS170](../数据结构与算法/CS170-BigDataAlgo.md) + [UCB CS186](../数据库系统/CS186.md) + [ISLP](../机器学习/ISLP.md) / [Stanford CS229](../机器学习/CS229.md)。
+    * 数学与统计核心：[MIT 18.01/18.02](../数学基础/MIT-Calculus.md) & [MIT 18.06](../数学基础/MIT1806.md) → [Harvard Stat 110](../概率论/Stat110.md) → [MIT 18.650](../数理统计/MIT18650.md) + [CMU 36-402](../回归与统计建模/CMU36401-402.md) + [统计计算](../统计计算与模拟/index.md) + [Aalto BDA3](../贝叶斯统计/Aalto-BDA3.md)。
+    * 计算机与建模核心：[UCB CS61B](../数据结构与算法/CS61B.md) + [UCB CS70](../数据结构与算法/CS70.md) → [UCB CS170](../数据结构与算法/CS170-BigDataAlgo.md) + [UCB CS186](../数据库系统/CS186.md) + [ISLP](../机器学习/ISLP.md) / [Stanford CS229](../机器学习/CS229.md)。
 
 === "Harvard"
 
@@ -129,17 +130,17 @@
 
     | 路径名称与归属 | 官方核心模块划分 | 标志性必修与核心课号 | 学科侧重与站内映射 |
     | :--- | :--- | :--- | :--- |
-    | **路径 A：Statistical Science (`B.A.`) / Biometry & Statistics (`B.S.`)**<br>*(Bowers CIS 统计与数据科学系，分别授予文理 / 农生学院学位)* | 1. 数学与编程先修（微积分 I–III、线代 `MATH 2210/2940`、编程 `CS 1110/2110`）<br>2. 概率、线性模型与统计计算三核心<br>3. 5 门高阶统计与 DS 选修（至少 3 门 `STSCI`） | • `STSCI 2100/2200`（导论统计）<br>• `STSCI 3080` (*Probability Models and Inference*，或 `MATH 4710` / `ORIE 3500`)<br>• `STSCI 4030` (*Linear Models with Matrices*)<br>• `STSCI 4520` (*Statistical Computing*)<br>• 高阶选修：`STSCI 4740` (*Data Mining and ML*)、`STSCI 4780` (*Bayesian Data Analysis*)、`CS 4780` (*Intro to ML*，Kilian Weinberger 讲授) | 侧重正统数理统计、矩阵回归、计算统计与贝叶斯推断（站内对应：[统计计算](../数理统计/Statistical-Computing.md)、[CMU 36-401/402](../回归与统计建模/CMU36401-402.md)、[Aalto BDA3](../贝叶斯统计/Aalto-BDA3.md)） |
+    | **路径 A：Statistical Science (`B.A.`) / Biometry & Statistics (`B.S.`)**<br>*(Bowers CIS 统计与数据科学系，分别授予文理 / 农生学院学位)* | 1. 数学与编程先修（微积分 I–III、线代 `MATH 2210/2940`、编程 `CS 1110/2110`）<br>2. 概率、线性模型与统计计算三核心<br>3. 5 门高阶统计与 DS 选修（至少 3 门 `STSCI`） | • `STSCI 2100/2200`（导论统计）<br>• `STSCI 3080` (*Probability Models and Inference*，或 `MATH 4710` / `ORIE 3500`)<br>• `STSCI 4030` (*Linear Models with Matrices*)<br>• `STSCI 4520` (*Statistical Computing*)<br>• 高阶选修：`STSCI 4740` (*Data Mining and ML*)、`STSCI 4780` (*Bayesian Data Analysis*)、`CS 4780` (*Intro to ML*，Kilian Weinberger 讲授) | 侧重正统数理统计、矩阵回归、计算统计与贝叶斯推断（站内对应：[统计计算](../统计计算与模拟/index.md)、[CMU 36-402](../回归与统计建模/CMU36401-402.md)、[Aalto BDA3](../贝叶斯统计/Aalto-BDA3.md)） |
     | **路径 B：Information Science (`B.A. / B.S.`) — Data Science Concentration**<br>*(Bowers CIS 信息科学系)* | 1. 信息科学五大核心（编程、统计、信息伦理与法律、人机交互设计、社会与网络）<br>2. Data Science Concentration 四个子组（数据分析、沟通可视化、大数据系统、伦理） | • `INFO 2950` (*Intro to Data Science*，或数学强化版 `INFO 2951`)<br>• `INFO 3300` (*Data-Driven Web Applications*，D3.js 交互可视化) / `INFO 4310`<br>• `CS 4780` / `STSCI 3740` / `INFO 3350` (*Text Mining for History and Literature*)<br>• `INFO 1260` (*Choices and Consequences in Computing*) / `INFO 4240` (*Designing Technology for Social Impact*) | 侧重以人为中心的数据科学，融合文本挖掘、Web 交互可视化、社交网络与技术伦理（站内对应：[UW CSE 442](../数据可视化/UWCSE442.md)、[MIT 6.C85 / 6.859](../数据可视化/MIT6859.md)、[复杂网络科学](../图数据科学与网络分析/Network-Science.md)） |
-    | **路径 C：ISST (`B.S.`) & `ORIE` 交叉课群**<br>*(Cornell Engineering × Bowers CIS × ORIE 联合)* | 1. 工程数学（`MATH 1910/1920/2940`）+ CS 面向对象与数据结构（`CS 2110`）<br>2. ORIE 工程概率与随机系统核心<br>3. 运筹优化、机器学习与脏数据建模 | • `ENGRD 2700` (*Engineering Probability and Statistics*)<br>• `ORIE 3500` (*Engineering Probability and Statistics II*，马尔可夫链与随机过程)<br>• `ORIE 3120` (*Practical Tools for OR, ML and DS*：SQL、可视化、线性/整数规划求解器与预测流水线)<br>• `ORIE 3741` (*Learning with Big Messy Data*，大规模异构缺失脏数据矩阵补全与现代学习，Madeleine Udell 创立)<br>• `ORIE 4740` (*Statistical Data Mining I*) + `ORIE 3300` (*Optimization I*) | 侧重随机运筹、数学规划决策与真实工业级脏数据建模（站内对应：[MIT 15.053 / MS&E 111](../最优化与运筹/MSE111-15053.md)、[随机过程与信息论](../数学进阶/Stochastic-Information.md)） |
+    | **路径 C：ISST (`B.S.`) & `ORIE` 交叉课群**<br>*(Cornell Engineering × Bowers CIS × ORIE 联合)* | 1. 工程数学（`MATH 1910/1920/2940`）+ CS 面向对象与数据结构（`CS 2110`）<br>2. ORIE 工程概率与随机系统核心<br>3. 运筹优化、机器学习与脏数据建模 | • `ENGRD 2700` (*Engineering Probability and Statistics*)<br>• `ORIE 3500` (*Engineering Probability and Statistics II*，马尔可夫链与随机过程)<br>• `ORIE 3120` (*Practical Tools for OR, ML and DS*：SQL、可视化、线性/整数规划求解器与预测流水线)<br>• `ORIE 3741` (*Learning with Big Messy Data*，大规模异构缺失脏数据矩阵补全与现代学习，Madeleine Udell 创立)<br>• `ORIE 4740` (*Statistical Data Mining I*) + `ORIE 3300` (*Optimization I*) | 侧重随机运筹、数学规划决策与真实工业级脏数据建模（站内对应：[MIT 15.053（对标 MS&E 111）](../统计决策与运筹/MSE111-15053.md)、[随机过程与信息论](../概率论/Stochastic-Information.md)） |
 
 ---
 
 ## 三、 对自学者的参考与取舍
 
 * **值得借鉴的模块与衔接**
-    * **把因果识别与算法治理纳入核心视野**：NYU 将 `DS-UA 201`（因果推断）与带编程审计实验的 `DS-UA 202`（公平性、差分隐私与可解释性）设为全体本科生必修，有助于跳出“只做清洗与分类预测”的窄视角。自学时可在完成 [UCB Data 100](../数据科学导论/Data100.md) 与数理统计后，跟进 [因果推断](../因果推断与实验设计/Causal-Inference.md) 与 [UCB Data 102](../因果推断与实验设计/Data102.md)。
+    * **把因果识别与算法治理纳入核心视野**：NYU 将 `DS-UA 201`（因果推断）与带编程审计实验的 `DS-UA 202`（公平性、差分隐私与可解释性）设为全体本科生必修，有助于跳出“只做清洗与分类预测”的窄视角。自学时可在完成 [UCB Data 100](../数据科学导论/Data100.md) 与数理统计后，跟进 [因果推断](../因果推断与实验设计/Causal-Inference.md) 与 [UCB Data 102](../统计决策与运筹/Data102.md)。
     * **补齐科研与数据项目的软件工程规范**：Harvard 硕士阶段把 [AC 207](../软件工程/Data-SWE-Reproducibility.md) 与 `AM 207` 并列为技术核心，指出了自学者常见短板——会写探索性 Notebook 并不等于能交付可测试、可复现的数据代码库。
-    * **直面缺失异构脏数据与决策求解**：Cornell 的 `ORIE 3741` 与 `ORIE 3120/3300` 提醒学习者，现实数据集普遍存在缺失、混杂与非标准格式，将矩阵补全、预测模型与 [运筹优化求解](../最优化与运筹/MSE111-15053.md) 串联起来，才能更贴近实际决策场景。
+    * **直面缺失异构脏数据与决策求解**：Cornell 的 `ORIE 3741` 与 `ORIE 3120/3300` 提醒学习者，现实数据集普遍存在缺失、混杂与非标准格式，将矩阵补全、预测模型与 [运筹优化求解](../统计决策与运筹/MSE111-15053.md) 串联起来，才能更贴近实际决策场景。
 * **自学时的裁剪与平衡**
     * **不必机械照搬双主修或完整辅修学分**：NYU 单主修强制绑定一个完整 CAS Minor，Columbia 的 18 门课则几乎不设原生数据工程与领域衔接课。自学者在时间有限时，可参照 [UC Berkeley](./UC-Berkeley.md) 的 3 门课 Domain Emphasis 思路选定 1 个垂直领域（如 [计算社科](../领域数据科学/MIT14310x.md)、[量化金融](../领域数据科学/MIT18S096.md) 或 [计算生物学](../领域数据科学/CompBio.md)），并参考 [DS 学习规划](../DS学习规划.md) 按需组合各校公开课。

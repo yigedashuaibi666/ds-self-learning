@@ -1,6 +1,6 @@
 # 推荐系统专题：UMN RecSys (LensKit) 与 Personalized Machine Learning
 
-> **内容状态**：`🟡 社区口碑校验` ｜ **最近核验**：2026-12
+> **内容状态**：`🟡 社区口碑校验` ｜ **自学可行性**：`B 级`（开源教材 *Personalized Machine Learning* 与 Python 版 `LensKit` 完全免费；UMN 专项课托管于 Coursera，受 Course Preview 限制仅首模块免费，完整视频与作业需订阅或申请 Financial Aid） ｜ **最近核验**：2026-12
 
 ## 基本信息
 
@@ -8,7 +8,7 @@
 * **语言与工具**：`Python`（[LensKit](https://lenskit.org/) Python 版 `lkpy`、`NumPy`、`pandas`、`scikit-learn` / 深度学习框架；注：UMN Coursera 主轨以电子表格推演为主，内置 Honors 轨则沿用早期 `Java` 版 LensKit）
 * **课程难度**：🌟🌟🌟
 * **预计学时**：45～65 小时（单修 UMN 概念课配合 Python `LensKit` 本地实验约 35～45 小时；叠加精读 *Personalized Machine Learning* 进阶章节约 65 小时）
-* **推荐自学学期**：双主线滚动开放——以 Coursera 上明尼苏达大学（UMN）*Recommender Systems Specialization* 配合官网开源 Python 版 [LensKit](https://lenskit.org/) 实验，以及 UCSD *Personalized Machine Learning* 公开教材主页（[cseweb.ucsd.edu/~jmcauley/pml](https://cseweb.ucsd.edu/~jmcauley/pml/)）为准
+* **推荐自学学期**：双主线滚动开放——UCSD *Personalized Machine Learning* 公开教材主页（[cseweb.ucsd.edu/~jmcauley/pml](https://cseweb.ucsd.edu/~jmcauley/pml/)）与开源 Python 版 [LensKit](https://lenskit.org/) 长期免费；Coursera 上的明尼苏达大学（UMN）*Recommender Systems Specialization* 受平台 Course Preview 政策限制，仅免费开放每门课第 1 模块，完整修读需付费订阅或逐门申请 Financial Aid
 * **核心入口**：[UMN Coursera 推荐系统专项课](https://www.coursera.org/specializations/recommender-systems) ｜ [LensKit (Python) 开源工具库](https://lenskit.org/) ｜ [Personalized Machine Learning 教材主页](https://cseweb.ucsd.edu/~jmcauley/pml/)
 
 ## 课程定位与核心内容

@@ -105,11 +105,13 @@ David Donoho 在 *50 Years of Data Science* 中系统梳理了 1962 至 2001 年
 | 编号 | 官方英文原名（JCGS 2017 正式版） | 中文译名 | 站内对应代表课程与工具（点击直达） |
 | :---: | :--- | :--- | :--- |
 | **`GDS1`** | Data Gathering, Preparation, and Exploration | 数据收集、准备与探索 | [UCB Data 8](../数据科学导论/Data8.md) · [UCB Data 100](../数据科学导论/Data100.md) |
-| **`GDS2`** | Data Representation and Transformation | 数据表征与变换 | [UCB Data 101](../数据库系统/Data101.md) · [UCB CS186](../数据库系统/CS186.md) · [MIT 18.065](../数学进阶/MIT18065.md) |
+| **`GDS2`** | Data Representation and Transformation | 数据表征与变换 | [UCB Data 101](../数据工程与集成/Data101.md) · [UCB CS186](../数据库系统/CS186.md) · [MIT 18.065](../数学进阶/MIT18065.md) |
 | **`GDS3`** | Computing with Data | 面向数据的计算 | [UCB CS61A](../编程入门/CS61A.md) · [现代大规模数据栈](../并行与分布式数据系统/Modern-Data-Systems.md) · [可复现软件工程](../软件工程/Data-SWE-Reproducibility.md) |
 | **`GDS4`** | Data Modeling | 数据建模 | [MIT 18.650](../数理统计/MIT18650.md) · [ISLP](../机器学习/ISLP.md) · [UCB CS189](../机器学习/CS189.md) · [Stanford CS229](../机器学习/CS229.md) |
 | **`GDS5`** | Data Visualization and Presentation | 数据可视化与呈现 | [UW CSE 442](../数据可视化/UWCSE442.md) · [MIT 6.859](../数据可视化/MIT6859.md) · [Markdown/Quarto](../必学工具/文档与排版.md) |
 | **`GDS6`** | Science about Data Science | 关于数据科学的科学 | [《求真数据科学》](../好书推荐.md) · [LLM 评测与 Data-Centric AI](../自然语言处理与大模型/LLM-Data-Engineering.md) |
+
+*(注：Donoho 2017 正式版 Section 8.1 开头总表将 `GDS4` 列为 Data Modeling、`GDS5` 列为 Data Visualization and Presentation，但在正文分节详述中作者将 4 与 5 的编号互换；本站统一沿用原文开头总表顺序。)*
 
 === "GDS1–GDS3：采集探索、表征变换与面向数据的计算"
 
@@ -209,7 +211,7 @@ Donoho 指出，这三大支柱一旦迁移到结构生物学（例如 CASP 评�
     * **面向真实决策系统的三位一体底座**：
         1. **Statistical Inference（统计推断）**：不止于单点预测，还必须在高并发医疗诊断、金融风控或自动驾驶场景中严格控制**群体假发现率（FDR）**、量化不确定性、识别分布外风险（Out-of-distribution）并处理因果反事实；
         2. **Computational Systems（计算系统）**：能够跨云端与边缘端追踪数据血缘（Provenance）、保障低延迟容错与隐私保护的系统架构；
-        3. **Economics & Incentive Mechanisms（微观经济学、博弈论与激励机制设计）**：这是纯技术课表最容易遗漏的维度。一旦预测系统进入真实人类社会（如地图导航推荐、网约车派单、内容流量分配、稀缺医疗资源匹配），它面对的便不再是静止分布，而是包含稀缺资源与策略博弈的**双边匹配市场（Two-sided Matching Markets）**。若把所有司机都导向同一条“预测最快”的道路，预测本身就会制造拥堵。这一理念已直接融入 [UC Berkeley](./UC-Berkeley.md) 的 [Data 102](../因果推断与实验设计/Data102.md)，并与 [Stanford](./Stanford.md) 和 [MIT Course 6-14](./MIT.md) 的决策路线高度呼应。
+        3. **Economics & Incentive Mechanisms（微观经济学、博弈论与激励机制设计）**：这是纯技术课表最容易遗漏的维度。一旦预测系统进入真实人类社会（如地图导航推荐、网约车派单、内容流量分配、稀缺医疗资源匹配），它面对的便不再是静止分布，而是包含稀缺资源与策略博弈的**双边匹配市场（Two-sided Matching Markets）**。若把所有司机都导向同一条“预测最快”的道路，预测本身就会制造拥堵。这一理念已直接融入 [UC Berkeley](./UC-Berkeley.md) 的 [Data 102](../统计决策与运筹/Data102.md)，并与 [Stanford](./Stanford.md) 和 [MIT Course 6-14](./MIT.md) 的决策路线高度呼应。
 
 ---
 
@@ -217,9 +219,9 @@ Donoho 指出，这三大支柱一旦迁移到结构生物学（例如 CASP 评�
 
 这组奠基文献偏重科学方法论与学科史，对个人制定学习策略有三点直接帮助：
 
-1. **对照 `GDS1–GDS6` 分配时间，避免把精力全部押在 `GDS4`（调模型）上**：许多在线教程和竞赛攻略将绝大多数篇幅放在分类回归算法上，而对真实项目中耗费精力最多的 `GDS1`（数据收集、Tidy Data 整洁化与 EDA）、`GDS2`（SQL 与多模态表征）、`GDS3`（自动化工作流与包封装）及 `GDS5`（感知可视化与动态报告）一笔带过。规划学习顺序时，不妨把 [UCB Data 100](../数据科学导论/Data100.md)、[Data 101](../数据库系统/Data101.md)、[UW CSE 442](../数据可视化/UWCSE442.md) 与 [可复现软件工程](../软件工程/Data-SWE-Reproducibility.md) 放在与 [ISLP](../机器学习/ISLP.md) / [CS189](../机器学习/CS189.md) 同等重要的位置。
-2. **兼修“两种文化”，在项目收尾增加 `PCS` 稳定性自检**：不要陷入“只信统计推断”或“只看测试集预测分”的单一视角。在掌握预测建模的同时，通过 [MIT 18.650](../数理统计/MIT18650.md) 与 [统计计算](../数理统计/Statistical-Computing.md) 建立抽样与不确定性意识，警惕孟晓犁指出的“大数据悖论”；每次完成个人项目时，按郁彬 `PCS` 思路测试几组合理扰动（更换缺失值处理策略、调整特征子集、对比简单基线模型与复杂模型），检查核心结论是否稳定。
-3. **养成 `FR` 复现习惯，并适时补充因果与决策视角**：参考 Donoho (2024) 的无摩擦可复现三支柱，个人作品集项目尽量做到公开数据来源清晰、代码与依赖可一键重跑（配合 [Git](../必学工具/Git.md)、[uv](../必学工具/Python环境管理.md) / [Docker](../必学工具/Docker.md)）且包含透明的基线评测。当分析对象涉及真实用户行为、策略博弈或业务干预时，可进一步学习 [UCB Data 102](../因果推断与实验设计/Data102.md)、[在线对照实验与 A/B Testing](../因果推断与实验设计/AB-Testing.md) 及 [多臂老虎机与在线决策](../强化学习与序列决策/Bandits.md)，呼应 Jordan 提出的决策系统视角。
+1. **对照 `GDS1–GDS6` 分配时间，避免把精力全部押在 `GDS4`（调模型）上**：许多在线教程和竞赛攻略将绝大多数篇幅放在分类回归算法上，而对真实项目中耗费精力最多的 `GDS1`（数据收集、Tidy Data 整洁化与 EDA）、`GDS2`（SQL 与多模态表征）、`GDS3`（自动化工作流与包封装）及 `GDS5`（感知可视化与动态报告）一笔带过。规划学习顺序时，不妨把 [UCB Data 100](../数据科学导论/Data100.md)、[Data 101](../数据工程与集成/Data101.md)、[UW CSE 442](../数据可视化/UWCSE442.md) 与 [可复现软件工程](../软件工程/Data-SWE-Reproducibility.md) 放在与 [ISLP](../机器学习/ISLP.md) / [CS189](../机器学习/CS189.md) 同等重要的位置。
+2. **兼修“两种文化”，在项目收尾增加 `PCS` 稳定性自检**：不要陷入“只信统计推断”或“只看测试集预测分”的单一视角。在掌握预测建模的同时，通过 [MIT 18.650](../数理统计/MIT18650.md) 与 [统计计算](../统计计算与模拟/index.md) 建立抽样与不确定性意识，警惕孟晓犁指出的“大数据悖论”；每次完成个人项目时，按郁彬 `PCS` 思路测试几组合理扰动（更换缺失值处理策略、调整特征子集、对比简单基线模型与复杂模型），检查核心结论是否稳定。
+3. **养成 `FR` 复现习惯，并适时补充因果与决策视角**：参考 Donoho (2024) 的无摩擦可复现三支柱，个人作品集项目尽量做到公开数据来源清晰、代码与依赖可一键重跑（配合 [Git](../必学工具/Git.md)、[uv](../必学工具/Python环境管理.md) / [Docker](../必学工具/Docker.md)）且包含透明的基线评测。当分析对象涉及真实用户行为、策略博弈或业务干预时，可进一步学习 [UCB Data 102](../统计决策与运筹/Data102.md)、[在线对照实验与 A/B Testing](../因果推断与实验设计/AB-Testing.md) 及 [多臂老虎机与在线决策](../强化学习与序列决策/Bandits.md)，呼应 Jordan 提出的决策系统视角。
 
 ---
 

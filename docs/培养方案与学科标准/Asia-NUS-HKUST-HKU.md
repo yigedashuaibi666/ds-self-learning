@@ -1,11 +1,12 @@
 # 亚洲三校数据科学培养方案（NUS · HKUST · HKU）
 
-> **覆盖院校与学位**：NUS `BSc (Hons) Data Science and Analytics (DSA)` & `Data Science and Economics (DSE)` ｜ HKUST `BSc Data Science and Technology (DSCT)` ｜ HKU `SCDS` 双翼：`BEng(DS&E)` & `Bachelor of Statistics (Decision Analytics / Risk & Actuarial)`  
+> **覆盖院校与学位**：NUS `BSc (Hons) DSA / DSAAI` & `DSE`（`Pool A`）｜ HKUST `BSc Data Science and Technology (DSCT)`（`Pool A`）｜ HKU `SCDS`：`BEng(DS&E)` / `BEng(AI&DataSc)` & `Bachelor of Statistics`（`Pool A`）  
+> **核对基准**：NUS `AY2026/27` 演进口径、HKUST 与 HKU SCDS 现行本科目录（2026-12 复核）  
 > **官方直达**：
 >
 > - **NUS**：[DSA 官方培养大纲](https://www.stat.nus.edu.sg/prospective-students/undergraduate-programme/data-science-and-analytics/) ｜ [DSE 跨学科手册](https://www.chs.nus.edu.sg/programmes/dse/) ｜ [全校课表 NUSMods](https://nusmods.com/)
 > - **HKUST**：[DSCT 官方网站](https://dsct.hkust.edu.hk/) ｜ [本科课程目录](https://prog-crs.hkust.edu.hk/ugcourse)
-> - **HKU**：[SCDS 计算与数据科学学院](https://www.cds.hku.hk/) ｜ [工程学院官网](https://www.engg.hku.hk/) ｜ [SAAS 统计精算课程大纲](https://saasweb.hku.hk/current/ug_course.php)
+> - **HKU**：[SCDS 计算与数据科学学院](https://www.cds.hku.hk/) ｜ [SCDS 现行本科项目总览](https://www.cds.hku.hk/prospective-students/undergraduate/) ｜ [工程学院官网](https://www.engg.hku.hk/)
 
 ---
 
@@ -55,7 +56,7 @@
     | ↳ *原生主干* | `DSA3101` | **Data Science in Practice** | 容器化部署（[Docker](../必学工具/Docker.md)）、[Git](../必学工具/Git.md) 团队协作与对接交通、医疗、银行的端到端项目开发（站内参考：[可复现数据科学软件工程](../软件工程/Data-SWE-Reproducibility.md)） |
     | **List A 高阶与行业推理** | `DSA4211` / `DSA4212` | **High-Dimensional Statistical Analysis** / **Optimisation for Large-Scale Data-Driven Inference** | $p \gg n$ 多重检验（FDR）、Lasso/Elastic Net、高维协方差估计；大规模 SGD、坐标下降、ADMM 与矩阵补全（站内对应：[PKU 最优化方法](../最优化与运筹/PKU-Optimization.md)） |
     | ↳ *行业案例（最多计 2 门）* | `DSA4261`–`DSA4266` | **Sense-making Case Analysis**（`4261` 物流交通 / `4262` 医疗健康 / `4263` 商业贸易 / `4264` 公共政策 / `4265` 经济金融 / `4266` 科技） | 不教新公式，专门由行业导师与教授联合训练“把模糊业务痛点形式化为可计算数学/统计问题”的能力 |
-    | **数学与运筹（OR 专修）** | `MA2001` / `2002` / `2104` & `MA3252` | **Linear Algebra I** / **Calculus** / **Multivariable Calculus** & **Linear and Network Optimisation** | 数学系原版底座；`MA3252`（单纯形、对偶、敏感性分析与网络流）为 OR 专修核心（另有 `CS4234` 离散组合优化；站内对应：[MIT 15.053 / MS&E 111](../最优化与运筹/MSE111-15053.md)） |
+    | **数学与运筹（OR 专修）** | `MA2001` / `2002` / `2104` & `MA3252` | **Linear Algebra I** / **Calculus** / **Multivariable Calculus** & **Linear and Network Optimisation** | 数学系原版底座；`MA3252`（单纯形、对偶、敏感性分析与网络流）为 OR 专修核心（另有 `CS4234` 离散组合优化；站内对应：[MIT 15.053（对标 MS&E 111）](../统计决策与运筹/MSE111-15053.md)） |
     | **统计理论（Stat 专修）** | `ST2131` → `ST2132` → `ST3131` & `ST3248`/`4248`/`4234` | **Probability** → **Mathematical Statistics** → **Regression Analysis**；**Statistical Learning I & II** / **Bayesian Statistics** | 三级统计主干链衔接高阶核方法、样条、GAM、树集成与 MCMC 贝叶斯（另有 `ST3236`/`MA3238` 随机过程；站内对应：[MIT 18.650](../数理统计/MIT18650.md)、[ISLP](../机器学习/ISLP.md)、[Aalto BDA3](../贝叶斯统计/Aalto-BDA3.md)） |
     | **计算机与系统（List B2）** | `CS1010S` → `CS2040` → `CS3244` & `CS2102` → `CS4225` | **Programming Methodology** → **DSA** → **ML**；**Database Systems** → **Big Data Systems for DS** | 官方在 `List B2` 中明确标注隐含先修关系：修读 `CS4225`（Hadoop/Spark/分布式图与流处理）前须先修 `CS2102` 数据库（站内对应：[UCB CS186](../数据库系统/CS186.md)、[现代大规模数据栈](../并行与分布式数据系统/Modern-Data-Systems.md)） |
 
@@ -78,8 +79,8 @@
     | 官方模块分类 | 学分参考 | 官方真实课号与课程名称 | 核心教学内容与站内映射 |
     | :--- | :---: | :--- | :--- |
     | **1. Major Pre-requisites**<br>（入系先修） | ~9–10 Cr | • `MATH 1013` **Calculus I** + `MATH 1014` **Calculus II**（或荣誉版 `MATH 1023/1024`）<br>• `COMP 1023` **Intro to Python Programming**（旧版 `COMP 1021`） | 大一学院制（School-based）分流考核核心依据 |
-    | **2. Core Mathematics (`MATH`)**<br>（数学与统计必修） | ~24–25 Cr | • `MATH 2023` **Multivariable Calculus** + `MATH 2121` **Linear Algebra**（或荣誉 `MATH 2131`）<br>• `MATH 2411` **Applied Statistics** + `MATH 2421` **Probability**（或荣誉 `MATH 2431`）<br>• `MATH 3322` **Matrix Computation**（高斯消元扰动、最小二乘正交化、QR 特征值算法与 SVD 计算）<br>• `MATH 3332` **Data Analytic Tools**（数据分析软件工具链）<br>• `MATH 3423` **Statistical Inference**（MLE、UMVUE、Neyman-Pearson 检验）<br>• `MATH 3424` **Regression Analysis**（多元回归、共线性诊断、变量选择与 GLM 导论） | 将 `MATH 3322` 矩阵计算设为全员必修，同时用四门统计课形成清晰递进（站内对应：[数值线性代数与科学计算](../数学进阶/Numerical-Analysis.md)、[MIT 18.650](../数理统计/MIT18650.md)、[CMU 36-401/402](../回归与统计建模/CMU36401-402.md)） |
-    | **3. Core Computer Science (`COMP`)**<br>（计算机工程必修） | ~15 Cr | • `COMP 2011` **Programming with C++**（指针、内存管理、递归）<br>• `COMP 2012` **OOP and Data Structures**（C++ 泛型、多态、树/图数据结构实现）<br>• `COMP 2711` **Discrete Mathematical Structures for CS**（计数、图论与逻辑证明）<br>• `COMP 3711` **Design and Analysis of Algorithms**（分治、贪心、DP、图算法与 NP 完全性） | 与纯 CS 同标准的底层编程与算法训练（站内对应：[UCB CS61B](../数据结构与算法/CS61B.md)、[UCB CS70](../数学进阶/CS70.md)、[UCB CS170](../数据结构与算法/CS170-BigDataAlgo.md)） |
+    | **2. Core Mathematics (`MATH`)**<br>（数学与统计必修） | ~24–25 Cr | • `MATH 2023` **Multivariable Calculus** + `MATH 2121` **Linear Algebra**（或荣誉 `MATH 2131`）<br>• `MATH 2411` **Applied Statistics** + `MATH 2421` **Probability**（或荣誉 `MATH 2431`）<br>• `MATH 3322` **Matrix Computation**（高斯消元扰动、最小二乘正交化、QR 特征值算法与 SVD 计算）<br>• `MATH 3332` **Data Analytic Tools**（数据分析软件工具链）<br>• `MATH 3423` **Statistical Inference**（MLE、UMVUE、Neyman-Pearson 检验）<br>• `MATH 3424` **Regression Analysis**（多元回归、共线性诊断、变量选择与 GLM 导论） | 将 `MATH 3322` 矩阵计算设为全员必修，同时用四门统计课形成清晰递进（站内对应：[数值线性代数与科学计算](../数学进阶/Numerical-Analysis.md)、[MIT 18.650](../数理统计/MIT18650.md)、[CMU 36-402](../回归与统计建模/CMU36401-402.md)） |
+    | **3. Core Computer Science (`COMP`)**<br>（计算机工程必修） | ~15 Cr | • `COMP 2011` **Programming with C++**（指针、内存管理、递归）<br>• `COMP 2012` **OOP and Data Structures**（C++ 泛型、多态、树/图数据结构实现）<br>• `COMP 2711` **Discrete Mathematical Structures for CS**（计数、图论与逻辑证明）<br>• `COMP 3711` **Design and Analysis of Algorithms**（分治、贪心、DP、图算法与 NP 完全性） | 与纯 CS 同标准的底层编程与算法训练（站内对应：[UCB CS61B](../数据结构与算法/CS61B.md)、[UCB CS70](../数据结构与算法/CS70.md)、[UCB CS170](../数据结构与算法/CS170-BigDataAlgo.md)） |
     | **4. Cross-Disciplinary ML & FYP**<br>（核心 ML 与毕设） | 6–9 Cr | • 机器学习二选一：`COMP 4211` **Machine Learning**（偏算法与深度模型）或 `MATH 4432` **Statistical Machine Learning**（偏统计学习理论）<br>• 毕业设计（Capstone FYP）：`COMP 4981` / `4981H` / `4910`（校企带薪实习毕设）或 `MATH 4995` **Capstone Project in Data Science**<br>• `DSCT 4900` **Academic and Professional Development**（贯穿四年的 0 学分必修研讨跟踪课） | 支持按自身取向选择偏 CS 工程或偏统计理论的 ML 主课及毕业课题（站内对应：[UCB CS189](../机器学习/CS189.md) / [ISLP](../机器学习/ISLP.md)） |
     | **5. Data Science Electives**<br>（须兼顾 COMP 与 MATH 配额） | 12 Cr<br>（通常 4 门） | • **COMP 选修池**：`COMP 3311` *Database Management Systems*、`COMP 4331` *Data Mining*、`COMP 4332` *Big Data Mining and Management*、`COMP 4651` *Cloud Computing and Big Data Systems*（虚拟化、Hadoop/Spark）、`COMP 4221` *Intro to NLP*、`COMP 4471` *Deep Learning in CV*<br>• **MATH 选修池**：`MATH 4335` *Intro to Optimization*（线性/非线性规划、凸性与优化算法）、`MATH 4336` *Intro to Math of Image Processing*、`MATH 4424` *Multivariate Analysis*、`MATH 4425` *Introductory Time Series* | 强制在两侧院系均衡选课，补齐数据库、云计算与最优化、多元统计、时序（站内对应：[UCB CS186](../数据库系统/CS186.md)、[现代大规模数据栈](../并行与分布式数据系统/Modern-Data-Systems.md)、[Stanford EE364A](../最优化与运筹/EE364A.md)、[时间序列](../回归与统计建模/Time-Series.md)） |
 
@@ -87,7 +88,7 @@
 
     **学科沿革与定位**
 
-    香港大学近年完成了一项重要院系重组：将原工学院的**计算机科学系**与原理学院的**统计及精算学系（SAAS）**整合进全新的跨学部学院——**计算与数据科学学院（School of Computing and Data Science, SCDS）**。在统一学院之下，HKU 保留了**工科数据系统工程**与**统计决策/精算风险**两条互补的四年制（240 Credits，每门标准课 6 HKU Credits）本科路线。
+    香港大学近年完成了一项重要院系重组：将原工学院的**计算机科学系**与原理学院的**统计及精算学系（SAAS）**整合进全新的跨学部学院——**计算与数据科学学院（School of Computing and Data Science, SCDS）**。在统一学院之下（详见 [SCDS 本科项目总览](https://www.cds.hku.hk/prospective-students/undergraduate/)，现行本科招生亦涵盖 `BEng(AI&DataSc)` 等更新命名学位），HKU 保留了**工科数据系统工程**与**统计决策/精算风险**两条互补的四年制（240 Credits，每门标准课 6 HKU Credits）本科路线。
 
     **1. 工科翼：`BEng in Data Science and Engineering [BEng(DS&E)]`**
 
@@ -132,7 +133,7 @@
 
 * **值得借鉴的培养设计**
     * **在初等线代之后补上“数值矩阵计算”**：NUS `DSA2102`、HKUST `MATH 3322`（以及[英国爱丁堡](./UK-Top-Universities.md)的 `MATH10098`）均将其设为本科全员必修。常规线性代数课只讲抽象定义，容易让人忽视直接求解正规方程 $(X^TX)^{-1}X^Ty$ 在病态共线性下的数值误差风险；自学时建议在学完 [MIT 18.06](../数学基础/MIT1806.md) 后，尽早补修 [MIT 18.065](../数学进阶/MIT18065.md) 或 [数值线性代数与科学计算](../数学进阶/Numerical-Analysis.md)。
-    * **把凸优化与运筹优化前置为标配**：NUS 在大三强制必修凸优化（`DSA3102`）并衔接线性与网络优化（`MA3252`），把预测模型与资源分配决策连在一起，对应站内 [Stanford EE364A](../最优化与运筹/EE364A.md) 与 [MIT 15.053 / MS&E 111](../最优化与运筹/MSE111-15053.md)。
+    * **把凸优化与运筹优化前置为标配**：NUS 在大三强制必修凸优化（`DSA3102`）并衔接线性与网络优化（`MA3252`），把预测模型与资源分配决策连在一起，对应站内 [Stanford EE364A](../最优化与运筹/EE364A.md) 与 [MIT 15.053（对标 MS&E 111）](../统计决策与运筹/MSE111-15053.md)。
     * **重视从模糊现实场景到数学问题的定义训练**：NUS `DSA4261–4266` 行业案例课提醒自学者，除了在清洗好的公开数据集上比拼验证集指标，更需要通过真实业务或科研课题练习口径定义、约束拆解与工程协作（可参考 [DS 学习规划中的端到端项目建议](../DS学习规划.md)）。
 * **自学时的裁剪与平衡**
     * **跳过校级通识学分包袱**：三校四年制学位中包含 30–54 学分不等的校级通识课程，自学者可直接聚焦专业主干。

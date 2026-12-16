@@ -1,6 +1,6 @@
 # UCB CS61B: Data Structures
 
-> **内容状态**：`🟡 社区口碑校验` ｜ **最近核验**：2026-12
+> **内容状态**：`🟡 社区口碑校验` ｜ **自学可行性**：`A 级`（`Spring 2021` 公开讲义、骨架与校外 Gradescope 评测码 `MB7ZPY` 持续可用；部分团队协作或人工检查环节无法校外复刻） ｜ **最近核验**：2026-12
 
 ## 基本信息
 
@@ -8,7 +8,7 @@
 * **语言与工具**：`Java`（含 `IntelliJ IDEA`、`JUnit`、`Git`）
 * **课程难度**：🌟🌟🌟
 * **预计学时**：70～90 小时（含阅读讲义、Lab 练习与大型项目开发调试）
-* **推荐自学学期**：`Spring 2021`（[sp21.datastructur.es](https://sp21.datastructur.es/) 公开了完整的讲义、Lab、项目骨架与开源测试引导，校外自学者常结合 [《CS 自学指南》(csdiy.wiki)](https://csdiy.wiki/) 的配置说明推进）
+* **推荐自学学期**：`Spring 2021`（伯克利后续学期政策页仍确认 [sp21.datastructur.es](https://sp21.datastructur.es/) 开放校外公共 Gradescope 评测，课程注册码为 `MB7ZPY`；需注意部分团队互动或人工 checkoff 环节校外无法复刻，配置细节可结合 [《CS 自学指南》(csdiy.wiki)](https://csdiy.wiki/) 推进）
 * **核心入口**：[UCB CS61B Spring 2021 归档主页](https://sp21.datastructur.es/) ｜ [配置参考：csdiy.wiki](https://csdiy.wiki/) ｜ [关联培养方案：UC Berkeley](../培养方案与学科标准/UC-Berkeley.md)
 
 ## 课程定位与核心内容

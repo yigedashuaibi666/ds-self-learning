@@ -1,15 +1,15 @@
 # UCB Data 140: Probability for Data Science
 
-> **内容状态**：`🟡 社区口碑校验` ｜ **最近核验**：2026-12
+> **内容状态**：`🟡 社区口碑校验` ｜ **自学可行性**：`B 级`（开源互动教材免费公开；嵌入式视频需伯克利 CalNet 校内登录，且官方作业与考卷参考解答不对外公开） ｜ **最近核验**：2026-12
 
 ## 基本信息
 
 * **先修要求**：[单变量与多元微积分](../数学基础/MIT-Calculus.md)、[线性代数](../数学基础/MIT1806.md)、基础 `Python` 编程（如 [UCB CS61A](../编程入门/CS61A.md)）及 [UCB Data 8](../数据科学导论/Data8.md) 数据分析基础
-* **语言与工具**：`Python`（`NumPy` / `SciPy` / `SymPy` 及官方教学演示代码）
+* **语言与工具**：原课教材采用伯克利教学封装包 `prob140`（基于 `Python`）；校外自学推荐迁移使用标准 `NumPy` / `SciPy` / `SymPy`
 * **课程难度**：🌟🌟🌟
 * **预计学时**：65～80 小时
-* **推荐自学学期**：以官方持续维护的最新公开学期与开源互动教材为准（完整章节、公式推导、数值算例与习题思路长期开放于 [prob140.org](https://prob140.org/)）
-* **核心入口**：[UCB Data 140 课程官网](https://prob140.org/) ｜ [免费开源互动教材](https://prob140.org/textbook/) ｜ [关联培养方案：UC Berkeley](../培养方案与学科标准/UC-Berkeley.md)
+* **推荐自学学期**：常设公开课程与开源互动教材（官网已启用 [data140.org](https://data140.org/)，完整章节与推导长期免费开放；官方说明嵌入式视频需校内 CalNet 登录，且无对外公开习题答案）
+* **核心入口**：[UCB Data 140 课程官网](https://data140.org/) ｜ [免费开源互动教材](https://data140.org/textbook/content/README.html) ｜ [关联培养方案：UC Berkeley](../培养方案与学科标准/UC-Berkeley.md)
 
 ## 课程定位与核心内容
 
@@ -29,11 +29,11 @@
 > 以下整理自 Reddit `r/berkeley` 等公开学习社区的常见反馈，供选课前权衡：
 
 * **常见好评**：
-    * 官方开源互动教材 [*Probability for Data Science*](https://prob140.org/textbook/)（Ani Adhikari & Jim Pitman）质量评价很高，文字清晰、例题贴切，把严密推导和 `Python` 数值模拟结合得非常顺手。
+    * 官方开源互动教材 [*Probability for Data Science*](https://data140.org/textbook/content/README.html)（Ani Adhikari & Jim Pitman）质量评价很高，文字清晰、例题贴切，把严密推导和 `Python` 数值模拟结合得非常顺手。
     * 后半程对多元正态、条件期望投影与马尔可夫链的深入训练，被不少学生评价为后续攻读机器学习、统计学与量化分析的扎实底子。
 * **常见槽点 / 劝退点**：
     * 课程节奏快、每周推导题与计算作业量偏大；校内学习高度依赖讨论课（Discussion）与助教答疑来消化难点。
-    * 校外自学者缺少完整同步课堂录像与助教支撑，进入连续联合密度、雅可比变换与多元高斯章节时学习坡度较陡。
+    * 校外自学者无法访问需 CalNet 登录的嵌入式课堂视频，且官网不提供对外公开的作业与考卷参考解答；初次独立自学建议以 [Harvard Stat 110](./Stat110.md) 为首选，将本课作为偏 Python 的免费教材对照。
 * **同抽屉怎么选**：
     * 先对照 [概率论抽屉导览](./index.md) 选定一门主修：若正在走伯克利培养路线，偏好理论推导与 `Python` 模拟并重，本课契合度最高。
     * 若希望跟着完整公开视频课学习、更侧重概率直觉和故事证明训练，优先选 [Harvard Stat 110](./Stat110.md)。
@@ -41,12 +41,12 @@
 
 ## 自学建议与避坑
 
-* **以开源教材精读为主线，辅以视频破冰**：由于校外没有完整公开录像，建议逐章精读 [Probability for Data Science](https://prob140.org/textbook/) 并把文中关键推导自己抄推一遍；遇到条件期望或联合密度卡壳时，可局部查阅 [Harvard Stat 110](./Stat110.md) 对应录像换个角度理解。
+* **以开源教材精读为主线，辅以视频破冰**：由于教材内嵌视频需校内 CalNet 登录，建议逐章精读 [Probability for Data Science](https://data140.org/textbook/content/README.html) 并把文中关键推导自己抄推一遍；遇到条件期望或联合密度卡壳时，可局部查阅 [Harvard Stat 110](./Stat110.md) 对应录像换个角度理解。
 * **用通用科学计算库复现教材实验**：教材部分示例使用了伯克利教学封装包，本地自学不必执着于复刻旧环境，改用标准的 `NumPy`、`SciPy.stats` 与 `SymPy` 重写分布绘图和马尔可夫链稳态求解，既省心也更贴合日常工作流。
 * **把后半程当作核心投入区**：前半程的古典计数与常见离散分布如果已有基础可适当提速，把主要精力留给第 15 章之后的连续联合密度、条件期望最优预测、贝叶斯更新与多元正态分布。
 
 ## 课程资源
 
-* **UCB Data 140 课程官网**：<https://prob140.org/>
-* **官方免费开源教材 *Probability for Data Science***：<https://prob140.org/textbook/>
+* **UCB Data 140 课程官网**：<https://data140.org/>
+* **官方免费开源教材 *Probability for Data Science***：<https://data140.org/textbook/content/README.html>
 * **关联培养体系**：[UC Berkeley 培养方案](../培养方案与学科标准/UC-Berkeley.md)

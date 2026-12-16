@@ -4,7 +4,7 @@
 
 ## 基本信息
 
-* **先修要求**：扎实的[微积分](../数学基础/MIT-Calculus.md)、[线性代数](../数学基础/MIT1806.md)、[概率论](../概率论/index.md)与[数理统计](../数理统计/MIT18650.md)；强烈建议先完成 [Statistical Rethinking](./Statistical-Rethinking.md) 建立建模直觉，并具备基础[统计计算](../数理统计/Statistical-Computing.md)经验
+* **先修要求**：扎实的[微积分](../数学基础/MIT-Calculus.md)、[线性代数](../数学基础/MIT1806.md)、[概率论](../概率论/index.md)与[数理统计](../数理统计/MIT18650.md)；强烈建议先完成 [Statistical Rethinking](./Statistical-Rethinking.md) 建立建模直觉，并具备基础[统计计算](../统计计算与模拟/index.md)经验
 * **语言与工具**：`R` 或 `Python` + `Stan`（`cmdstanr` / `CmdStanPy`）
 * **课程难度**：🌟🌟🌟🌟
 * **预计学时**：65～80 小时（含精读 *BDA3* 重点章节、观看录像与独立完成 `Stan` 建模作业）
@@ -37,7 +37,7 @@ Andrew Gelman、John Carlin、Hal Stern、David Dunson、Aki Vehtari 与 Donald 
 * **同抽屉怎么选**：
     * 完整对比与路线请参阅 [贝叶斯统计导览](./index.md)。
     * **强烈建议先修完 [Statistical Rethinking](./Statistical-Rethinking.md) 再衔接本课**：前者帮你建立生成式建模直觉与因果图思维，后者帮你夯实数理细节、原生 `Stan` 编程、现代收敛诊断与模型评估体系，二者衔接效果最好。
-    * 如果你的研究或工作偏向深度学习中的变分自编码器、扩散模型等大规模隐变量近似推断，学完本课的 MCMC 与近似推断基础后，可进一步查看 [Stanford CS236 深度生成模型](../计算机视觉与生成模型/CS236.md)。
+    * 如果你的研究或工作偏向深度学习中的变分自编码器、扩散模型等大规模隐变量近似推断，学完本课的 MCMC 与近似推断基础后，可进一步查看 [Stanford CS236 深度生成模型](../深度学习/CS236.md)。
 
 ## 自学建议与避坑
 
@@ -49,4 +49,4 @@ Andrew Gelman、John Carlin、Hal Stern、David Dunson、Aki Vehtari 与 Donald 
 
 * **Aalto Bayesian Data Analysis 官方开源课程主页（含录像、阅读指南与作业）**：<https://avehtari.github.io/BDA_course_Aalto/>
 * **Bayesian Data Analysis (3rd Ed., BDA3) 官方免费非商用 PDF**：<https://sites.stat.columbia.edu/gelman/book/>
-* **同抽屉与关联参考**：[贝叶斯统计导览](./index.md) ｜ [Statistical Rethinking](./Statistical-Rethinking.md) ｜ [统计计算](../数理统计/Statistical-Computing.md)
+* **同抽屉与关联参考**：[贝叶斯统计导览](./index.md) ｜ [Statistical Rethinking](./Statistical-Rethinking.md) ｜ [统计计算](../统计计算与模拟/index.md)
